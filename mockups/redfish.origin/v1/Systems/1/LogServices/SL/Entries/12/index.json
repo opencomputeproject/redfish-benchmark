@@ -1,0 +1,35 @@
+{
+    "@odata.context": "/redfish/v1/$metadata#LogEntry.LogEntry",
+    "@odata.etag": "W/\"BEEE4BB1\"",
+    "@odata.id": "/redfish/v1/Systems/1/LogServices/SL/Entries/12",
+    "@odata.type": "#LogEntry.v1_11_0.LogEntry",
+    "Id": "12",
+    "Created": "2024-08-07T04:46:43Z",
+    "EntryType": "Oem",
+    "Message": "SPDM device at location PCI-E Slot 3 could not be authenticated (reason SPDM GET_VERSION Unsupported)",
+    "MessageArgs": [],
+    "MessageId": "55.629",
+    "Name": "Security Log",
+    "Oem": {
+        "Hpe": {
+            "@odata.context": "/redfish/v1/$metadata#HpeLogEntry.HpeLogEntry",
+            "@odata.type": "#HpeLogEntry.v2_4_0.HpeLogEntry",
+            "Categories": [
+                "Security",
+                "Hardware",
+                "Firmware"
+            ],
+            "Class": 55,
+            "ClassDescription": "Security Configuration",
+            "Code": 629,
+            "Count": 1,
+            "EventNumber": 5617,
+            "RecommendedAction": "1. Upgrade the FW of the adapter.\n2. Remove the un-authenticated adapter from the server.",
+            "Severity": "Caution",
+            "Updated": "2024-08-07T04:46:43Z",
+            "UserAction": "None"
+        }
+    },
+    "OemRecordFormat": "Hpe-SL",
+    "Severity": "Warning"
+}

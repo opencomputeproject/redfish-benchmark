@@ -1,0 +1,20 @@
+{
+    "@odata.context": "/redfish/v1/$metadata#LogEntry.LogEntry",
+    "@odata.etag": "W/\"EA0927B3\"",
+    "@odata.id": "/redfish/v1/Systems/1/LogServices/Event/Entries/87",
+    "@odata.type": "#LogEntry.v1_11_0.LogEntry",
+    "Id": "87",
+    "Created": "2024-08-11T23:23:17Z",
+    "EntryType": "Oem",
+    "EventId": "f6d888be-ac1d-5619-84a4-56bbc248a678",
+    "EventTimestamp": "2024-08-11T23:23:17Z",
+    "Links": {
+        "OriginOfCondition": {
+            "@odata.id": "/redfish/v1/Systems/1"
+        }
+    },
+    "MessageId": "iLOResourceEvents.1.3.ServerResetDetected",
+    "Name": "Event",
+    "OemRecordFormat": "Hpe-Event",
+    "Severity": "Warning"
+}

@@ -1,0 +1,165 @@
+{
+    "@odata.context": "/redfish/v1/$metadata#ComputerSystem.ComputerSystem",
+    "@odata.etag": "W/\"0F7DE6DF\"",
+    "@odata.id": "/redfish/v1/Systems/1",
+    "@odata.type": "#ComputerSystem.v1_17_0.ComputerSystem",
+    "Id": "1",
+    "Actions": {
+        "#ComputerSystem.Reset": {
+            "ResetType@Redfish.AllowableValues": [
+                "On",
+                "ForceOff",
+                "GracefulShutdown",
+                "ForceRestart",
+                "Nmi",
+                "PushPowerButton",
+                "GracefulRestart"
+            ],
+            "target": "/redfish/v1/Systems/1/Actions/ComputerSystem.Reset"
+        }
+    },
+    "AssetTag": "",
+    "Bios": {
+        "@odata.id": "/redfish/v1/systems/1/bios"
+    },
+    "BiosVersion": "A55 v1.56 (12/08/2023)",
+    "Boot": {
+        "BootOptions": {
+            "@odata.id": "/redfish/v1/Systems/1/BootOptions"
+        },
+        "BootOrder": [
+            "Boot001B",
+            "Boot001A",
+            "Boot0016",
+            "Boot000E",
+            "Boot000F",
+            "Boot0017",
+            "Boot0002",
+            "Boot0018",
+            "Boot0019",
+            "Boot0014",
+            "Boot0015",
+            "Boot0012",
+            "Boot0013",
+            "Boot0010",
+            "Boot0011"
+        ],
+        "BootSourceOverrideEnabled": "Disabled",
+        "BootSourceOverrideMode": "UEFI",
+        "BootSourceOverrideTarget": "None",
+        "BootSourceOverrideTarget@Redfish.AllowableValues": [
+            "None",
+            "Cd",
+            "Hdd",
+            "Usb",
+            "SDCard",
+            "Utilities",
+            "Diags",
+            "BiosSetup",
+            "Pxe",
+            "UefiShell",
+            "UefiHttp",
+            "UefiTarget"
+        ],
+        "UefiTargetBootSourceOverride": "None",
+        "UefiTargetBootSourceOverride@Redfish.AllowableValues": [
+            "HD(1,GPT,743D0C27-8A00-4868-A34F-DCEED6D71877,0x2B220800,0x12C000)/\\EFI\\redhat\\shimx64.efi",
+            "HD(1,GPT,D325FD35-CB4D-4536-84A1-9E62607E8B1D,0x800,0x32000)/\\EFI\\redhat\\shimx64.efi",
+            "HD(1,GPT,D325FD35-CB4D-4536-84A1-9E62607E8B1D,0x800,0x32000)/\\EFI\\Microsoft\\Boot\\bootmgfw.efi",
+            "UsbClass(0xFFFF,0xFFFF,0xFF,0xFF,0xFF)",
+            "PciRoot(0x0)/Pci(0x7,0x2)/Pci(0x0,0x1)/Sata(0x6,0x0,0x0)",
+            "HD(1,GPT,FA81F935-57D9-4590-B5EA-DC288BB611CB,0x800,0x32000)/\\EFI\\sles\\shim.efi",
+            "Fv(CDBB7B35-6833-4ED6-9AB2-57D2ACDDF6F0)/FvFile(C57AD6B7-0515-40A8-9D21-551652854E37)",
+            "PciRoot(0x3)/Pci(0x1,0x1)/Pci(0x0,0x0)/MAC(9CDC71C3BB0A,0x1)/IPv4(0.0.0.0)/Uri()",
+            "PciRoot(0x3)/Pci(0x1,0x1)/Pci(0x0,0x0)/MAC(9CDC71C3BB0A,0x1)/IPv4(0.0.0.0)",
+            "PciRoot(0x3)/Pci(0x1,0x1)/Pci(0x0,0x0)/MAC(9CDC71C3BB0A,0x1)/IPv6(0000:0000:0000:0000:0000:0000:0000:0000)",
+            "PciRoot(0x3)/Pci(0x1,0x1)/Pci(0x0,0x0)/MAC(9CDC71C3BB0A,0x1)/IPv6(0000:0000:0000:0000:0000:0000:0000:0000)/Uri()",
+            "PciRoot(0x1)/Pci(0x1,0x1)/Pci(0x0,0x0)/MAC(B02628669450,0x1)/IPv4(0.0.0.0)/Uri()",
+            "PciRoot(0x1)/Pci(0x1,0x1)/Pci(0x0,0x0)/MAC(B02628669450,0x1)/IPv4(0.0.0.0)",
+            "PciRoot(0x1)/Pci(0x1,0x1)/Pci(0x0,0x0)/MAC(B02628669450,0x1)/IPv6(0000:0000:0000:0000:0000:0000:0000:0000)",
+            "PciRoot(0x1)/Pci(0x1,0x1)/Pci(0x0,0x0)/MAC(B02628669450,0x1)/IPv6(0000:0000:0000:0000:0000:0000:0000:0000)/Uri()"
+        ]
+    },
+    "EthernetInterfaces": {
+        "@odata.id": "/redfish/v1/Systems/1/EthernetInterfaces"
+    },
+    "HostName": "WIN-BBAV206VJ86",
+    "Links": {
+        "ManagedBy": [
+            {
+                "@odata.id": "/redfish/v1/Managers/1"
+            }
+        ],
+        "Chassis": [
+            {
+                "@odata.id": "/redfish/v1/Chassis/1"
+            }
+        ]
+    },
+    "LocationIndicatorActive": null,
+    "LogServices": {
+        "@odata.id": "/redfish/v1/Systems/1/LogServices"
+    },
+    "Manufacturer": "HPE",
+    "Memory": {
+        "@odata.id": "/redfish/v1/Systems/1/Memory"
+    },
+    "MemoryDomains": {
+        "@odata.id": "/redfish/v1/Systems/1/MemoryDomains"
+    },
+    "MemorySummary": {
+        "Status": {
+            "HealthRollup": "OK"
+        },
+        "TotalSystemMemoryGiB": 16,
+        "TotalSystemPersistentMemoryGiB": 0
+    },
+    "Model": "ProLiant DL385 Gen11",
+    "Name": "Computer System",
+    "NetworkInterfaces": {
+        "@odata.id": "/redfish/v1/Systems/1/NetworkInterfaces"
+    },
+    "PowerState": "On",
+    "ProcessorSummary": {
+        "Count": 1,
+        "Model": "AMD Eng Sample: 100-000000897-03               ",
+        "Status": {
+            "HealthRollup": "OK"
+        }
+    },
+    "Processors": {
+        "@odata.id": "/redfish/v1/Systems/1/Processors"
+    },
+    "SKU": "G11",
+    "SecureBoot": {
+        "@odata.id": "/redfish/v1/Systems/1/SecureBoot"
+    },
+    "SerialNumber": "DL3x5GEN11",
+    "Status": {
+        "Health": "OK",
+        "HealthRollup": "OK",
+        "State": "Enabled"
+    },
+    "Storage": {
+        "@odata.id": "/redfish/v1/Systems/1/Storage"
+    },
+    "SystemType": "Physical",
+    "TrustedModules": [
+        {
+            "FirmwareVersion": "1.512",
+            "InterfaceType": "TPM2_0",
+            "Oem": {
+                "Hpe": {
+                    "@odata.context": "/redfish/v1/$metadata#HpeTrustedModuleExt.HpeTrustedModuleExt",
+                    "@odata.type": "#HpeTrustedModuleExt.v2_0_0.HpeTrustedModuleExt",
+                    "VendorName": "STMicro"
+                }
+            },
+            "Status": {
+                "Health": "OK",
+                "State": "Enabled"
+            }
+        }
+    ],
+    "UUID": "00313147-0000-4C44-3378-3547454E3131"
+}

@@ -1,0 +1,36 @@
+{
+    "@odata.context": "/redfish/v1/$metadata#HpeServerDevice.HpeServerDevice",
+    "@odata.etag": "W/\"AD723830\"",
+    "@odata.id": "/redfish/v1/Chassis/1/Devices/4",
+    "@odata.type": "#HpeServerDevice.v2_1_0.HpeServerDevice",
+    "Id": "4",
+    "ComponentIntegrityStatus": "Unsupported",
+    "DeviceInstances": [
+        {
+            "@odata.id": "/redfish/v1/Systems/1/PCIDevices/4"
+        }
+    ],
+    "DeviceType": "LOM/NIC",
+    "FirmwareVersion": {
+        "Current": {
+            "VersionString": "4.50 (0x8001D8BB)"
+        }
+    },
+    "Links": {
+        "PCISlot": {
+            "@odata.id": "/redfish/v1/Systems/1/PCISlots/1"
+        }
+    },
+    "Location": "PCI-E Slot 3",
+    "MCTPProtocolDisabled": false,
+    "Manufacturer": "INTEL",
+    "Name": "Intel(R) Eth E810-XXVDA4T",
+    "PartNumber": "N/A",
+    "ProductPartNumber": "P41638-001",
+    "ProductVersion": "",
+    "SerialNumber": "507C6F0A93EC",
+    "Status": {
+        "Health": "OK",
+        "State": "Enabled"
+    }
+}

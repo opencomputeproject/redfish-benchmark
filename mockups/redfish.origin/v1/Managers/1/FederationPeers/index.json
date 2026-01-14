@@ -1,0 +1,17 @@
+{
+    "@odata.context": "/redfish/v1/$metadata#HpeiLOFederationPeersCollection.HpeiLOFederationPeersCollection",
+    "@odata.etag": "W/\"570254F2\"",
+    "@odata.id": "/redfish/v1/Managers/1/FederationPeers",
+    "@odata.type": "#HpeiLOFederationPeersCollection.HpeiLOFederationPeersCollection",
+    "Description": " FederationPeers view",
+    "Name": "FederationPeers",
+    "Members": [
+        {
+            "@odata.id": "/redfish/v1/Managers/1/FederationPeers/DEFAULT"
+        },
+        {
+            "@odata.id": "/redfish/v1/Managers/1/FederationPeers/latest"
+        }
+    ],
+    "Members@odata.count": 2
+}

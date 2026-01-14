@@ -1,0 +1,25 @@
+{
+    "@odata.context": "/redfish/v1/$metadata#LogEntry.LogEntry",
+    "@odata.etag": "W/\"5FD94550\"",
+    "@odata.id": "/redfish/v1/Systems/1/LogServices/Event/Entries/93",
+    "@odata.type": "#LogEntry.v1_11_0.LogEntry",
+    "Id": "93",
+    "Created": "2024-08-11T23:23:32Z",
+    "EntryType": "Oem",
+    "EventId": "689f73e6-04c8-353a-ee54-41c90dfc7496",
+    "EventTimestamp": "2024-08-11T23:23:32Z",
+    "Links": {
+        "OriginOfCondition": {
+            "@odata.id": "/redfish/v1/Systems/1"
+        }
+    },
+    "MessageArgs": [
+        "NoAMS",
+        "vAuxDeviceDiscoveryComplete",
+        "Busy"
+    ],
+    "MessageId": "iLOResourceEvents.1.3.DeviceDiscoveryStatusV2",
+    "Name": "Event",
+    "OemRecordFormat": "Hpe-Event",
+    "Severity": "OK"
+}

@@ -1,0 +1,32 @@
+{
+    "@odata.context": "/redfish/v1/$metadata#LogEntry.LogEntry",
+    "@odata.etag": "W/\"23F9B9BD\"",
+    "@odata.id": "/redfish/v1/Managers/1/LogServices/IEL/Entries/58",
+    "@odata.type": "#LogEntry.v1_11_0.LogEntry",
+    "Id": "58",
+    "Created": "2024-08-11T23:23:40Z",
+    "EntryType": "Oem",
+    "Message": "Server power restored.",
+    "MessageArgs": [],
+    "MessageId": "35.3",
+    "Name": "iLO Event Log",
+    "Oem": {
+        "Hpe": {
+            "@odata.context": "/redfish/v1/$metadata#HpeLogEntry.HpeLogEntry",
+            "@odata.type": "#HpeLogEntry.v2_4_0.HpeLogEntry",
+            "Categories": [
+                "Maintenance",
+                "Administration"
+            ],
+            "Class": 35,
+            "ClassDescription": "iLO 6",
+            "Code": 3,
+            "Count": 1,
+            "EventNumber": 47894,
+            "Severity": "Informational",
+            "Updated": "2024-08-11T23:23:40Z"
+        }
+    },
+    "OemRecordFormat": "Hpe-iLOEventLog",
+    "Severity": "OK"
+}

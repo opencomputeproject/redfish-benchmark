@@ -1,0 +1,20 @@
+{
+    "@odata.etag": "W/\"BFCCDDA8\"",
+    "@odata.id": "/redfish/v1/Chassis/1/PCIeDevices/DE082000/PCIeFunctions/3",
+    "@odata.type": "#PCIeFunction.v1_5_0.PCIeFunction",
+    "Id": "3",
+    "ClassCode": "0x020000",
+    "DeviceClass": "NetworkController",
+    "DeviceId": "0x1593",
+    "FunctionId": 3,
+    "FunctionType": "Physical",
+    "Name": "E810",
+    "RevisionId": "0x02",
+    "Status": {
+        "State": "Enabled",
+        "HealthRollup": "OK"
+    },
+    "SubsystemId": "0x000E",
+    "SubsystemVendorId": "0x8086",
+    "VendorId": "0x8086"
+}

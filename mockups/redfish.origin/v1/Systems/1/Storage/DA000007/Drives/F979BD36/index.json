@@ -1,0 +1,51 @@
+{
+    "@odata.context": "/redfish/v1/$metadata#Drive.Drive",
+    "@odata.etag": "W/\"376F19D9\"",
+    "@odata.id": "/redfish/v1/Systems/1/Storage/DA000007/Drives/F979BD36/",
+    "@odata.type": "#Drive.v1_16_0.Drive",
+    "Id": "F979BD36",
+    "Actions": {
+        "#Drive.Reset": {
+            "ResetValue@Redfish.AllowableValues": [
+                "ForceOff",
+                "ForceOn",
+                "PowerCycle"
+            ],
+            "target": "/redfish/v1/Systems/1/Storage/DA000007/Drives/F979BD36/Actions/Drive.Reset/"
+        }
+    },
+    "CapacityBytes": 1000204886016,
+    "Identifiers": [],
+    "Location": [
+        {
+            "Info": "Embedded:Port=1A:Box=3:Bay=3",
+            "InfoFormat": "BayNumber"
+        }
+    ],
+    "LocationIndicatorActive": false,
+    "MediaType": "HDD",
+    "Model": "MB001000GWFGF",
+    "Name": "Secondary Storage Device",
+    "Oem": {
+        "Hpe": {
+            "@odata.context": "/redfish/v1/$metadata#HpeiLODriveExt.HpeiLODriveExt",
+            "@odata.type": "#HpeiLODriveExt.v2_0_1.HpeiLODriveExt",
+            "DriveStatus": {},
+            "TemperatureStatus": {}
+        }
+    },
+    "Operations": [],
+    "PhysicalLocation": {
+        "PartLocation": {
+            "LocationOrdinalValue": 3,
+            "LocationType": "Bay",
+            "ServiceLabel": "Embedded:Port=1A:Box=3:Bay=3"
+        }
+    },
+    "Revision": "HPG3",
+    "SerialNumber": "ZFA1684S",
+    "Status": {
+        "Health": "OK",
+        "State": "Enabled"
+    }
+}

@@ -1,0 +1,14 @@
+{
+    "@odata.context": "/redfish/v1/$metadata#HpeInvalidImageCollection.HpeInvalidImageCollection",
+    "@odata.etag": "W/\"AA6D42B0\"",
+    "@odata.id": "/redfish/v1/UpdateService/InvalidImageRepository",
+    "@odata.type": "#HpeInvalidImageCollection.HpeInvalidImageCollection",
+    "Description": "Invalid Image Collection",
+    "Name": "Invalid Image Collection",
+    "Members": [
+        {
+            "@odata.id": "/redfish/v1/UpdateService/InvalidImageRepository/9f9ebbd5"
+        }
+    ],
+    "Members@odata.count": 1
+}

@@ -1,0 +1,32 @@
+{
+    "@odata.context": "/redfish/v1/$metadata#LogEntry.LogEntry",
+    "@odata.etag": "W/\"1DD7FCBC\"",
+    "@odata.id": "/redfish/v1/Managers/1/LogServices/IEL/Entries/21",
+    "@odata.type": "#LogEntry.v1_11_0.LogEntry",
+    "Id": "21",
+    "Created": "2024-08-07T04:57:05Z",
+    "EntryType": "Oem",
+    "Message": "Firmware update failed   with reason: PLDM CC (FFh):Device in slot 3  has unexpected error with cmd(16h), completion code (FFh), rc(x0104).  Send AHS log to iLO Supp",
+    "MessageArgs": [],
+    "MessageId": "35.1096",
+    "Name": "iLO Event Log",
+    "Oem": {
+        "Hpe": {
+            "@odata.context": "/redfish/v1/$metadata#HpeLogEntry.HpeLogEntry",
+            "@odata.type": "#HpeLogEntry.v2_4_0.HpeLogEntry",
+            "Categories": [
+                "Firmware",
+                "Administration"
+            ],
+            "Class": 35,
+            "ClassDescription": "iLO 6",
+            "Code": 1096,
+            "Count": 1,
+            "EventNumber": 47857,
+            "Severity": "Caution",
+            "Updated": "2024-08-07T04:57:05Z"
+        }
+    },
+    "OemRecordFormat": "Hpe-iLOEventLog",
+    "Severity": "Warning"
+}

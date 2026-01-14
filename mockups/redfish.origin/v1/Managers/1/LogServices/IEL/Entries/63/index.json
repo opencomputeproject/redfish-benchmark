@@ -1,0 +1,32 @@
+{
+    "@odata.context": "/redfish/v1/$metadata#LogEntry.LogEntry",
+    "@odata.etag": "W/\"F033EEC3\"",
+    "@odata.id": "/redfish/v1/Managers/1/LogServices/IEL/Entries/63",
+    "@odata.type": "#LogEntry.v1_11_0.LogEntry",
+    "Id": "63",
+    "Created": "2024-08-11T23:26:18Z",
+    "EntryType": "Oem",
+    "Message": "On-board clock set; was (dd/mm/yyyy) 11/08/2024  21:26:18.",
+    "MessageArgs": [],
+    "MessageId": "35.10",
+    "Name": "iLO Event Log",
+    "Oem": {
+        "Hpe": {
+            "@odata.context": "/redfish/v1/$metadata#HpeLogEntry.HpeLogEntry",
+            "@odata.type": "#HpeLogEntry.v2_4_0.HpeLogEntry",
+            "Categories": [
+                "Administration",
+                "Configuration"
+            ],
+            "Class": 35,
+            "ClassDescription": "iLO 6",
+            "Code": 10,
+            "Count": 1,
+            "EventNumber": 47899,
+            "Severity": "Informational",
+            "Updated": "2024-08-11T23:26:18Z"
+        }
+    },
+    "OemRecordFormat": "Hpe-iLOEventLog",
+    "Severity": "OK"
+}

@@ -1,0 +1,34 @@
+{
+    "@odata.context": "/redfish/v1/$metadata#SessionCollection.SessionCollection",
+    "@odata.etag": "W/\"0055E810\"",
+    "@odata.id": "/redfish/v1/SessionService/Sessions",
+    "@odata.type": "#SessionCollection.SessionCollection",
+    "Description": "Manager User Sessions",
+    "Name": "Sessions",
+    "Oem": {
+        "Hpe": {
+            "@odata.context": "/redfish/v1/$metadata#HpeiLOSessionsSummary.HpeiLOSessionsSummary",
+            "@odata.type": "#HpeiLOSessionsSummary.v2_0_0.HpeiLOSessionsSummary",
+            "Links": {
+                "MySession": {
+                    "@odata.id": "/redfish/v1/SessionService/Sessions/root0000000066b94ee6389374b"
+                }
+            }
+        }
+    },
+    "Members": [
+        {
+            "@odata.id": "/redfish/v1/SessionService/Sessions/%5bnone%5d0000000066b945d002d0e56"
+        },
+        {
+            "@odata.id": "/redfish/v1/SessionService/Sessions/%5bnone%5d0000000066b947eb2000000"
+        },
+        {
+            "@odata.id": "/redfish/v1/SessionService/Sessions/%5bnone%5d0000000066b94e4be418937"
+        },
+        {
+            "@odata.id": "/redfish/v1/SessionService/Sessions/root0000000066b94ee6389374b"
+        }
+    ],
+    "Members@odata.count": 4
+}

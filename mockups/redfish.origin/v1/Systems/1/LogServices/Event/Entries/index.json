@@ -1,0 +1,2689 @@
+{
+    "@odata.context": "/redfish/v1/$metadata#LogEntryCollection.LogEntryCollection",
+    "@odata.etag": "W/\"A7335697\"",
+    "@odata.id": "/redfish/v1/Systems/1/LogServices/Event/Entries",
+    "@odata.type": "#LogEntryCollection.LogEntryCollection",
+    "Description": "Event View",
+    "Name": "Event View",
+    "Members": [
+        {
+            "@odata.context": "/redfish/v1/$metadata#LogEntry.LogEntry",
+            "@odata.id": "/redfish/v1/Systems/1/LogServices/Event/Entries/1",
+            "@odata.type": "#LogEntry.v1_11_0.LogEntry",
+            "Id": "1",
+            "Created": "2024-08-07T04:38:02Z",
+            "EntryType": "Oem",
+            "EventId": "bdd07fe8-e281-c8a8-3778-3fbfdd8bfbf7",
+            "EventTimestamp": "2024-08-07T04:38:02Z",
+            "Links": {
+                "OriginOfCondition": {
+                    "@odata.id": "/redfish/v1/Managers/1"
+                }
+            },
+            "MessageArgs": [
+                "1.59 pass 22",
+                "2024-04-17"
+            ],
+            "MessageId": "iLOResourceEvents.1.3.iLORestServicesStarted",
+            "Name": "Event",
+            "OemRecordFormat": "Hpe-Event",
+            "Severity": "OK"
+        },
+        {
+            "@odata.context": "/redfish/v1/$metadata#LogEntry.LogEntry",
+            "@odata.id": "/redfish/v1/Systems/1/LogServices/Event/Entries/2",
+            "@odata.type": "#LogEntry.v1_11_0.LogEntry",
+            "Id": "2",
+            "Created": "2024-08-07T04:38:04Z",
+            "EntryType": "Oem",
+            "EventId": "e5dc60b5-80fd-39f5-6c72-1e7360fc4a1f",
+            "EventTimestamp": "2024-08-07T04:38:04Z",
+            "Links": {
+                "OriginOfCondition": {
+                    "@odata.id": "/redfish/v1/Managers/1/SecurityService/"
+                }
+            },
+            "MessageArgs": [
+                "iLO",
+                "PCR0"
+            ],
+            "MessageId": "iLOEvents.6.7.PCRChanged",
+            "Name": "Event",
+            "OemRecordFormat": "Hpe-Event",
+            "Severity": "Warning"
+        },
+        {
+            "@odata.context": "/redfish/v1/$metadata#LogEntry.LogEntry",
+            "@odata.id": "/redfish/v1/Systems/1/LogServices/Event/Entries/3",
+            "@odata.type": "#LogEntry.v1_11_0.LogEntry",
+            "Id": "3",
+            "Created": "2024-08-07T04:38:05Z",
+            "EntryType": "Oem",
+            "EventId": "7e9448a9-9341-8963-ef1d-e85166218480",
+            "EventTimestamp": "2024-08-07T04:38:05Z",
+            "Links": {
+                "OriginOfCondition": {
+                    "@odata.id": "/redfish/v1/Managers/1/SecurityService/"
+                }
+            },
+            "MessageArgs": [
+                "iLO",
+                "PCR0"
+            ],
+            "MessageId": "iLOEvents.6.7.PCRChanged",
+            "Name": "Event",
+            "OemRecordFormat": "Hpe-Event",
+            "Severity": "Warning"
+        },
+        {
+            "@odata.context": "/redfish/v1/$metadata#LogEntry.LogEntry",
+            "@odata.id": "/redfish/v1/Systems/1/LogServices/Event/Entries/4",
+            "@odata.type": "#LogEntry.v1_11_0.LogEntry",
+            "Id": "4",
+            "Created": "2024-08-07T04:38:05Z",
+            "EntryType": "Oem",
+            "EventId": "be9c152e-0f79-8c37-9181-145e48c1fcc3",
+            "EventTimestamp": "2024-08-07T04:38:05Z",
+            "Links": {
+                "OriginOfCondition": {
+                    "@odata.id": "/redfish/v1/Managers/1/SecurityService/"
+                }
+            },
+            "MessageArgs": [
+                "iLO",
+                "PCR0"
+            ],
+            "MessageId": "iLOEvents.6.7.PCRChanged",
+            "Name": "Event",
+            "OemRecordFormat": "Hpe-Event",
+            "Severity": "Warning"
+        },
+        {
+            "@odata.context": "/redfish/v1/$metadata#LogEntry.LogEntry",
+            "@odata.id": "/redfish/v1/Systems/1/LogServices/Event/Entries/5",
+            "@odata.type": "#LogEntry.v1_11_0.LogEntry",
+            "Id": "5",
+            "Created": "2024-08-07T04:38:07Z",
+            "EntryType": "Oem",
+            "EventId": "86d4ec7f-cfd8-649b-78e1-1ccd3051f24f",
+            "EventTimestamp": "2024-08-07T04:38:07Z",
+            "Links": {
+                "OriginOfCondition": {
+                    "@odata.id": "/redfish/v1/Managers/1/SecurityService/"
+                }
+            },
+            "MessageArgs": [
+                "iLO",
+                "PCR8"
+            ],
+            "MessageId": "iLOEvents.6.7.PCRChanged",
+            "Name": "Event",
+            "OemRecordFormat": "Hpe-Event",
+            "Severity": "Warning"
+        },
+        {
+            "@odata.context": "/redfish/v1/$metadata#LogEntry.LogEntry",
+            "@odata.id": "/redfish/v1/Systems/1/LogServices/Event/Entries/6",
+            "@odata.type": "#LogEntry.v1_11_0.LogEntry",
+            "Id": "6",
+            "Created": "2024-08-07T04:38:08Z",
+            "EntryType": "Oem",
+            "EventId": "92449575-1761-29bb-e3ad-1319ca2120b8",
+            "EventTimestamp": "2024-08-07T04:38:08Z",
+            "Links": {
+                "OriginOfCondition": {
+                    "@odata.id": "/redfish/v1/Managers/1/SecurityService/"
+                }
+            },
+            "MessageArgs": [
+                "iLO",
+                "PCR8"
+            ],
+            "MessageId": "iLOEvents.6.7.PCRChanged",
+            "Name": "Event",
+            "OemRecordFormat": "Hpe-Event",
+            "Severity": "Warning"
+        },
+        {
+            "@odata.context": "/redfish/v1/$metadata#LogEntry.LogEntry",
+            "@odata.id": "/redfish/v1/Systems/1/LogServices/Event/Entries/7",
+            "@odata.type": "#LogEntry.v1_11_0.LogEntry",
+            "Id": "7",
+            "Created": "2024-08-07T04:38:08Z",
+            "EntryType": "Oem",
+            "EventId": "203fe737-3cd4-1e0b-93bb-8e060bc52e2d",
+            "EventTimestamp": "2024-08-07T04:38:08Z",
+            "Links": {
+                "OriginOfCondition": {
+                    "@odata.id": "/redfish/v1/Managers/1/SecurityService/"
+                }
+            },
+            "MessageArgs": [
+                "iLO",
+                "PCR8"
+            ],
+            "MessageId": "iLOEvents.6.7.PCRChanged",
+            "Name": "Event",
+            "OemRecordFormat": "Hpe-Event",
+            "Severity": "Warning"
+        },
+        {
+            "@odata.context": "/redfish/v1/$metadata#LogEntry.LogEntry",
+            "@odata.id": "/redfish/v1/Systems/1/LogServices/Event/Entries/8",
+            "@odata.type": "#LogEntry.v1_11_0.LogEntry",
+            "Id": "8",
+            "Created": "2024-08-07T04:38:09Z",
+            "EntryType": "Oem",
+            "EventId": "cdbf68b1-a640-6642-ccd0-920d0ab402f9",
+            "EventTimestamp": "2024-08-07T04:38:09Z",
+            "Links": {
+                "OriginOfCondition": {
+                    "@odata.id": "/redfish/v1/Systems/1"
+                }
+            },
+            "MessageArgs": [
+                "NoAMS",
+                "vAuxDeviceDiscoveryComplete",
+                "Initial"
+            ],
+            "MessageId": "iLOResourceEvents.1.3.DeviceDiscoveryStatusV2",
+            "Name": "Event",
+            "OemRecordFormat": "Hpe-Event",
+            "Severity": "OK"
+        },
+        {
+            "@odata.context": "/redfish/v1/$metadata#LogEntry.LogEntry",
+            "@odata.id": "/redfish/v1/Systems/1/LogServices/Event/Entries/9",
+            "@odata.type": "#LogEntry.v1_11_0.LogEntry",
+            "Id": "9",
+            "Created": "2024-08-07T04:38:18Z",
+            "EntryType": "Oem",
+            "EventId": "7eedefbf-1507-b4f1-d45f-8355dae5a80a",
+            "EventTimestamp": "2024-08-07T04:38:18Z",
+            "Links": {
+                "OriginOfCondition": {
+                    "@odata.id": "/redfish/v1/Systems/1"
+                }
+            },
+            "MessageArgs": [
+                "Warning",
+                "OK",
+                "Redundant",
+                "Warning",
+                "Unknown",
+                " ",
+                " ",
+                "OK",
+                "OK"
+            ],
+            "MessageId": "iLOResourceEvents.1.3.AggregateHealthStatusChange",
+            "Name": "Event",
+            "OemRecordFormat": "Hpe-Event",
+            "Severity": "OK"
+        },
+        {
+            "@odata.context": "/redfish/v1/$metadata#LogEntry.LogEntry",
+            "@odata.id": "/redfish/v1/Systems/1/LogServices/Event/Entries/10",
+            "@odata.type": "#LogEntry.v1_11_0.LogEntry",
+            "Id": "10",
+            "Created": "2024-08-07T04:38:18Z",
+            "EntryType": "Oem",
+            "EventId": "13fa6a82-4fb0-c276-c6b6-51915ee011d8",
+            "EventTimestamp": "2024-08-07T04:38:18Z",
+            "Links": {
+                "OriginOfCondition": {
+                    "@odata.id": "/redfish/v1/Systems/1"
+                }
+            },
+            "MessageId": "iLOResourceEvents.1.3.ProcessorsHealthOk",
+            "Name": "Event",
+            "OemRecordFormat": "Hpe-Event",
+            "Severity": "OK"
+        },
+        {
+            "@odata.context": "/redfish/v1/$metadata#LogEntry.LogEntry",
+            "@odata.id": "/redfish/v1/Systems/1/LogServices/Event/Entries/11",
+            "@odata.type": "#LogEntry.v1_11_0.LogEntry",
+            "Id": "11",
+            "Created": "2024-08-07T04:38:18Z",
+            "EntryType": "Oem",
+            "EventId": "a2f5bc44-753f-b7c6-76c3-cb63a085204d",
+            "EventTimestamp": "2024-08-07T04:38:18Z",
+            "Links": {
+                "OriginOfCondition": {
+                    "@odata.id": "/redfish/v1/Systems/1"
+                }
+            },
+            "MessageId": "iLOResourceEvents.1.3.StorageHealthOk",
+            "Name": "Event",
+            "OemRecordFormat": "Hpe-Event",
+            "Severity": "OK"
+        },
+        {
+            "@odata.context": "/redfish/v1/$metadata#LogEntry.LogEntry",
+            "@odata.id": "/redfish/v1/Systems/1/LogServices/Event/Entries/12",
+            "@odata.type": "#LogEntry.v1_11_0.LogEntry",
+            "Id": "12",
+            "Created": "2024-08-07T04:38:18Z",
+            "EntryType": "Oem",
+            "EventId": "426547a8-c572-e0da-6eb0-a41e50229fc2",
+            "EventTimestamp": "2024-08-07T04:38:18Z",
+            "Links": {
+                "OriginOfCondition": {
+                    "@odata.id": "/redfish/v1/Managers/1/SecurityService/SecurityDashboard/SecurityParams/8"
+                }
+            },
+            "MessageArgs": [
+                "Risk",
+                "Enabled",
+                "False"
+            ],
+            "MessageId": "iLOSecurityEvents.6.1.SNMPv1AtRisk",
+            "Name": "Event",
+            "OemRecordFormat": "Hpe-Event",
+            "Severity": "Critical"
+        },
+        {
+            "@odata.context": "/redfish/v1/$metadata#LogEntry.LogEntry",
+            "@odata.id": "/redfish/v1/Systems/1/LogServices/Event/Entries/13",
+            "@odata.type": "#LogEntry.v1_11_0.LogEntry",
+            "Id": "13",
+            "Created": "2024-08-07T04:38:18Z",
+            "EntryType": "Oem",
+            "EventId": "4d6b58ca-d9a3-fc17-bfff-ee8fb696143e",
+            "EventTimestamp": "2024-08-07T04:38:18Z",
+            "Links": {
+                "OriginOfCondition": {
+                    "@odata.id": "/redfish/v1/Managers/1/SecurityService/SecurityDashboard/SecurityParams/10"
+                }
+            },
+            "MessageArgs": [
+                "OK",
+                "Enabled",
+                "False"
+            ],
+            "MessageId": "iLOSecurityEvents.6.1.GlobalComponentIntegrityAtOK",
+            "Name": "Event",
+            "OemRecordFormat": "Hpe-Event",
+            "Severity": "OK"
+        },
+        {
+            "@odata.context": "/redfish/v1/$metadata#LogEntry.LogEntry",
+            "@odata.id": "/redfish/v1/Systems/1/LogServices/Event/Entries/14",
+            "@odata.type": "#LogEntry.v1_11_0.LogEntry",
+            "Id": "14",
+            "Created": "2024-08-07T04:38:18Z",
+            "EntryType": "Oem",
+            "EventId": "d22708bb-e4db-5872-46aa-d082cdc773c1",
+            "EventTimestamp": "2024-08-07T04:38:18Z",
+            "Links": {
+                "OriginOfCondition": {
+                    "@odata.id": "/redfish/v1/Managers/1/SecurityService/SecurityDashboard"
+                }
+            },
+            "MessageId": "iLOEvents.6.7.OverallSecStateAtRisk",
+            "Name": "Event",
+            "OemRecordFormat": "Hpe-Event",
+            "Severity": "Warning"
+        },
+        {
+            "@odata.context": "/redfish/v1/$metadata#LogEntry.LogEntry",
+            "@odata.id": "/redfish/v1/Systems/1/LogServices/Event/Entries/15",
+            "@odata.type": "#LogEntry.v1_11_0.LogEntry",
+            "Id": "15",
+            "Created": "2024-08-07T04:38:20Z",
+            "EntryType": "Oem",
+            "EventId": "3a3ad0ec-dd50-6f34-a1a7-5ba693386050",
+            "EventTimestamp": "2024-08-07T04:38:20Z",
+            "Links": {
+                "OriginOfCondition": {
+                    "@odata.id": "/redfish/v1/Systems/1"
+                }
+            },
+            "MessageArgs": [
+                "NoAMS",
+                "vAuxDeviceDiscoveryComplete",
+                "Initial"
+            ],
+            "MessageId": "iLOResourceEvents.1.3.DeviceDiscoveryStatusV2",
+            "Name": "Event",
+            "OemRecordFormat": "Hpe-Event",
+            "Severity": "OK"
+        },
+        {
+            "@odata.context": "/redfish/v1/$metadata#LogEntry.LogEntry",
+            "@odata.id": "/redfish/v1/Systems/1/LogServices/Event/Entries/16",
+            "@odata.type": "#LogEntry.v1_11_0.LogEntry",
+            "Id": "16",
+            "Created": "2024-08-07T04:39:23Z",
+            "EntryType": "Oem",
+            "EventId": "36b7f7b8-173e-ee47-39d9-100495a98506",
+            "EventTimestamp": "2024-08-07T04:39:23Z",
+            "Links": {
+                "OriginOfCondition": {
+                    "@odata.id": "/redfish/v1/Chassis/1/NetworkAdapters/DE07A000/Ports/1"
+                }
+            },
+            "MessageArgs": [
+                "DE07A000",
+                "1",
+                "all"
+            ],
+            "MessageId": "NetworkDevice.1.0.ConnectionEstablished",
+            "Name": "Event",
+            "OemRecordFormat": "Hpe-Event",
+            "Severity": "OK"
+        },
+        {
+            "@odata.context": "/redfish/v1/$metadata#LogEntry.LogEntry",
+            "@odata.id": "/redfish/v1/Systems/1/LogServices/Event/Entries/17",
+            "@odata.type": "#LogEntry.v1_11_0.LogEntry",
+            "Id": "17",
+            "Created": "2024-08-07T04:39:23Z",
+            "EntryType": "Oem",
+            "EventId": "2286ab5d-a8a2-4d7f-69f2-27e54b673176",
+            "EventTimestamp": "2024-08-07T04:39:23Z",
+            "Links": {
+                "OriginOfCondition": {
+                    "@odata.id": "/redfish/v1/Chassis/1/NetworkAdapters/DE07A000/Ports/1"
+                }
+            },
+            "MessageArgs": [
+                "DE07A000",
+                "1",
+                "all"
+            ],
+            "MessageId": "NetworkDevice.1.0.ConnectionDropped",
+            "Name": "Event",
+            "OemRecordFormat": "Hpe-Event",
+            "Severity": "OK"
+        },
+        {
+            "@odata.context": "/redfish/v1/$metadata#LogEntry.LogEntry",
+            "@odata.id": "/redfish/v1/Systems/1/LogServices/Event/Entries/18",
+            "@odata.type": "#LogEntry.v1_11_0.LogEntry",
+            "Id": "18",
+            "Created": "2024-08-07T04:39:23Z",
+            "EntryType": "Oem",
+            "EventId": "b48f325e-33bd-d98c-fc09-b5f1ee93b6a3",
+            "EventTimestamp": "2024-08-07T04:39:23Z",
+            "Links": {
+                "OriginOfCondition": {
+                    "@odata.id": "/redfish/v1/Chassis/1/NetworkAdapters/DE07A000/Ports/1"
+                }
+            },
+            "MessageArgs": [
+                "DE07A000",
+                "1",
+                "all"
+            ],
+            "MessageId": "NetworkDevice.1.0.ConnectionEstablished",
+            "Name": "Event",
+            "OemRecordFormat": "Hpe-Event",
+            "Severity": "OK"
+        },
+        {
+            "@odata.context": "/redfish/v1/$metadata#LogEntry.LogEntry",
+            "@odata.id": "/redfish/v1/Systems/1/LogServices/Event/Entries/19",
+            "@odata.type": "#LogEntry.v1_11_0.LogEntry",
+            "Id": "19",
+            "Created": "2024-08-07T04:39:23Z",
+            "EntryType": "Oem",
+            "EventId": "3ebbd994-edf3-9df1-dd78-a97c0715cf4b",
+            "EventTimestamp": "2024-08-07T04:39:23Z",
+            "Links": {
+                "OriginOfCondition": {
+                    "@odata.id": "/redfish/v1/Chassis/1/NetworkAdapters/DE07A000/Ports/1"
+                }
+            },
+            "MessageArgs": [
+                "DE07A000",
+                "1",
+                "all"
+            ],
+            "MessageId": "NetworkDevice.1.0.ConnectionDropped",
+            "Name": "Event",
+            "OemRecordFormat": "Hpe-Event",
+            "Severity": "OK"
+        },
+        {
+            "@odata.context": "/redfish/v1/$metadata#LogEntry.LogEntry",
+            "@odata.id": "/redfish/v1/Systems/1/LogServices/Event/Entries/20",
+            "@odata.type": "#LogEntry.v1_11_0.LogEntry",
+            "Id": "20",
+            "Created": "2024-08-07T04:39:24Z",
+            "EntryType": "Oem",
+            "EventId": "7a5b062c-108f-ca79-e902-b3130aa2d7c6",
+            "EventTimestamp": "2024-08-07T04:39:24Z",
+            "Links": {
+                "OriginOfCondition": {
+                    "@odata.id": "/redfish/v1/Chassis/1/NetworkAdapters/DE07A000/Ports/1"
+                }
+            },
+            "MessageArgs": [
+                "DE07A000",
+                "1",
+                "all"
+            ],
+            "MessageId": "NetworkDevice.1.0.ConnectionEstablished",
+            "Name": "Event",
+            "OemRecordFormat": "Hpe-Event",
+            "Severity": "OK"
+        },
+        {
+            "@odata.context": "/redfish/v1/$metadata#LogEntry.LogEntry",
+            "@odata.id": "/redfish/v1/Systems/1/LogServices/Event/Entries/21",
+            "@odata.type": "#LogEntry.v1_11_0.LogEntry",
+            "Id": "21",
+            "Created": "2024-08-07T04:39:24Z",
+            "EntryType": "Oem",
+            "EventId": "eff29dfd-ef78-bfa2-2451-098499409995",
+            "EventTimestamp": "2024-08-07T04:39:24Z",
+            "Links": {
+                "OriginOfCondition": {
+                    "@odata.id": "/redfish/v1/Chassis/1/NetworkAdapters/DE07A000/Ports/0"
+                }
+            },
+            "MessageArgs": [
+                "BCM 57504 10/25GbE 4p SFP28 OCP3 Adptr",
+                "1",
+                "21"
+            ],
+            "MessageId": "NetworkDevice.1.0.ConnectionEstablished",
+            "Name": "Event",
+            "OemRecordFormat": "Hpe-Event",
+            "Severity": "OK"
+        },
+        {
+            "@odata.context": "/redfish/v1/$metadata#LogEntry.LogEntry",
+            "@odata.id": "/redfish/v1/Systems/1/LogServices/Event/Entries/22",
+            "@odata.type": "#LogEntry.v1_11_0.LogEntry",
+            "Id": "22",
+            "Created": "2024-08-07T04:39:25Z",
+            "EntryType": "Oem",
+            "EventId": "e0e7b318-2bd5-2008-abde-b63650189292",
+            "EventTimestamp": "2024-08-07T04:39:25Z",
+            "Links": {
+                "OriginOfCondition": {
+                    "@odata.id": "/redfish/v1/Systems/1"
+                }
+            },
+            "MessageArgs": [
+                "Warning",
+                "OK",
+                "Redundant",
+                "Warning",
+                "OK",
+                " ",
+                " ",
+                "OK",
+                "OK"
+            ],
+            "MessageId": "iLOResourceEvents.1.3.AggregateHealthStatusChange",
+            "Name": "Event",
+            "OemRecordFormat": "Hpe-Event",
+            "Severity": "OK"
+        },
+        {
+            "@odata.context": "/redfish/v1/$metadata#LogEntry.LogEntry",
+            "@odata.id": "/redfish/v1/Systems/1/LogServices/Event/Entries/23",
+            "@odata.type": "#LogEntry.v1_11_0.LogEntry",
+            "Id": "23",
+            "Created": "2024-08-07T04:39:25Z",
+            "EntryType": "Oem",
+            "EventId": "04ef80b9-8b0c-23dc-4d42-fe4331b80ad5",
+            "EventTimestamp": "2024-08-07T04:39:25Z",
+            "Links": {
+                "OriginOfCondition": {
+                    "@odata.id": "/redfish/v1/Systems/1"
+                }
+            },
+            "MessageId": "iLOResourceEvents.1.3.NetworkHealthOk",
+            "Name": "Event",
+            "OemRecordFormat": "Hpe-Event",
+            "Severity": "OK"
+        },
+        {
+            "@odata.context": "/redfish/v1/$metadata#LogEntry.LogEntry",
+            "@odata.id": "/redfish/v1/Systems/1/LogServices/Event/Entries/24",
+            "@odata.type": "#LogEntry.v1_11_0.LogEntry",
+            "Id": "24",
+            "Created": "2024-08-07T04:41:04Z",
+            "EntryType": "Oem",
+            "EventId": "74a365bd-d385-d6b7-5a89-6d000cd73e60",
+            "EventTimestamp": "2024-08-07T04:41:04Z",
+            "Links": {
+                "OriginOfCondition": {
+                    "@odata.id": "/redfish/v1/Systems/1"
+                }
+            },
+            "MessageArgs": [
+                "NoAMS",
+                "vAuxDeviceDiscoveryComplete",
+                "Initial"
+            ],
+            "MessageId": "iLOResourceEvents.1.3.DeviceDiscoveryStatusV2",
+            "Name": "Event",
+            "OemRecordFormat": "Hpe-Event",
+            "Severity": "OK"
+        },
+        {
+            "@odata.context": "/redfish/v1/$metadata#LogEntry.LogEntry",
+            "@odata.id": "/redfish/v1/Systems/1/LogServices/Event/Entries/25",
+            "@odata.type": "#LogEntry.v1_11_0.LogEntry",
+            "Id": "25",
+            "Created": "2024-08-07T04:42:36Z",
+            "EntryType": "Oem",
+            "EventId": "2bc7f8cb-5782-3c9c-a461-b1973b7b5ae6",
+            "EventTimestamp": "2024-08-07T04:42:36Z",
+            "Links": {
+                "OriginOfCondition": {
+                    "@odata.id": "/redfish/v1/Chassis/1/NetworkAdapters/DE07A000/Ports/1"
+                }
+            },
+            "MessageArgs": [
+                "DE07A000",
+                "1",
+                "all"
+            ],
+            "MessageId": "NetworkDevice.1.0.ConnectionDropped",
+            "Name": "Event",
+            "OemRecordFormat": "Hpe-Event",
+            "Severity": "OK"
+        },
+        {
+            "@odata.context": "/redfish/v1/$metadata#LogEntry.LogEntry",
+            "@odata.id": "/redfish/v1/Systems/1/LogServices/Event/Entries/26",
+            "@odata.type": "#LogEntry.v1_11_0.LogEntry",
+            "Id": "26",
+            "Created": "2024-08-07T04:42:41Z",
+            "EntryType": "Oem",
+            "EventId": "1068660c-4b39-bce2-c03e-4a197367095e",
+            "EventTimestamp": "2024-08-07T04:42:41Z",
+            "Links": {
+                "OriginOfCondition": {
+                    "@odata.id": "/redfish/v1/Chassis/1/NetworkAdapters/DE07A000/Ports/1"
+                }
+            },
+            "MessageArgs": [
+                "DE07A000",
+                "1",
+                "all"
+            ],
+            "MessageId": "NetworkDevice.1.0.ConnectionEstablished",
+            "Name": "Event",
+            "OemRecordFormat": "Hpe-Event",
+            "Severity": "OK"
+        },
+        {
+            "@odata.context": "/redfish/v1/$metadata#LogEntry.LogEntry",
+            "@odata.id": "/redfish/v1/Systems/1/LogServices/Event/Entries/27",
+            "@odata.type": "#LogEntry.v1_11_0.LogEntry",
+            "Id": "27",
+            "Created": "2024-08-07T04:46:24Z",
+            "EntryType": "Oem",
+            "EventId": "55b2ce86-c2c5-6da2-8c08-3707749c54b1",
+            "EventTimestamp": "2024-08-07T04:46:24Z",
+            "Links": {
+                "OriginOfCondition": {
+                    "@odata.id": "/redfish/v1/Systems/1"
+                }
+            },
+            "MessageId": "iLOResourceEvents.1.3.ServerResetDetected",
+            "Name": "Event",
+            "OemRecordFormat": "Hpe-Event",
+            "Severity": "Warning"
+        },
+        {
+            "@odata.context": "/redfish/v1/$metadata#LogEntry.LogEntry",
+            "@odata.id": "/redfish/v1/Systems/1/LogServices/Event/Entries/28",
+            "@odata.type": "#LogEntry.v1_11_0.LogEntry",
+            "Id": "28",
+            "Created": "2024-08-07T04:46:28Z",
+            "EntryType": "Oem",
+            "EventId": "39a3a244-827b-0432-0978-9767bdcc7ab7",
+            "EventTimestamp": "2024-08-07T04:46:28Z",
+            "Links": {
+                "OriginOfCondition": {
+                    "@odata.id": "/redfish/v1/Systems/1"
+                }
+            },
+            "MessageId": "iLOResourceEvents.1.3.ServerPoweredOn",
+            "Name": "Event",
+            "OemRecordFormat": "Hpe-Event",
+            "Severity": "OK"
+        },
+        {
+            "@odata.context": "/redfish/v1/$metadata#LogEntry.LogEntry",
+            "@odata.id": "/redfish/v1/Systems/1/LogServices/Event/Entries/29",
+            "@odata.type": "#LogEntry.v1_11_0.LogEntry",
+            "Id": "29",
+            "Created": "2024-08-07T04:46:43Z",
+            "EntryType": "Oem",
+            "EventId": "cdb62b56-1382-9340-8d85-234d2cbadda3",
+            "EventTimestamp": "2024-08-07T04:46:43Z",
+            "Links": {
+                "OriginOfCondition": {
+                    "@odata.id": "/redfish/v1/Managers/1/SecurityService/"
+                }
+            },
+            "MessageArgs": [
+                "PCI-E Slot 3",
+                "SPDM GET_VERSION Unsupported"
+            ],
+            "MessageId": "iLOEvents.6.7.SPDMAuthFailure",
+            "Name": "Event",
+            "OemRecordFormat": "Hpe-Event",
+            "Severity": "Warning"
+        },
+        {
+            "@odata.context": "/redfish/v1/$metadata#LogEntry.LogEntry",
+            "@odata.id": "/redfish/v1/Systems/1/LogServices/Event/Entries/30",
+            "@odata.type": "#LogEntry.v1_11_0.LogEntry",
+            "Id": "30",
+            "Created": "2024-08-07T04:46:44Z",
+            "EntryType": "Oem",
+            "EventId": "e6738d5d-dbee-a4f6-e8a1-e3b252844db7",
+            "EventTimestamp": "2024-08-07T04:46:44Z",
+            "Links": {
+                "OriginOfCondition": {
+                    "@odata.id": "/redfish/v1/Systems/1"
+                }
+            },
+            "MessageArgs": [
+                "NoAMS",
+                "Busy",
+                "Initial"
+            ],
+            "MessageId": "iLOResourceEvents.1.3.DeviceDiscoveryStatusV2",
+            "Name": "Event",
+            "OemRecordFormat": "Hpe-Event",
+            "Severity": "OK"
+        },
+        {
+            "@odata.context": "/redfish/v1/$metadata#LogEntry.LogEntry",
+            "@odata.id": "/redfish/v1/Systems/1/LogServices/Event/Entries/31",
+            "@odata.type": "#LogEntry.v1_11_0.LogEntry",
+            "Id": "31",
+            "Created": "2024-08-07T04:47:27Z",
+            "EntryType": "Oem",
+            "EventId": "3317c8ff-d362-8044-b0d1-85cfd75fa392",
+            "EventTimestamp": "2024-08-07T04:47:27Z",
+            "Links": {
+                "OriginOfCondition": {
+                    "@odata.id": "/redfish/v1/Systems/1/LogServices/IML"
+                }
+            },
+            "MessageId": "iLOEvents.6.7.POSTErrorsOccurred",
+            "Name": "Event",
+            "OemRecordFormat": "Hpe-Event",
+            "Severity": "Warning"
+        },
+        {
+            "@odata.context": "/redfish/v1/$metadata#LogEntry.LogEntry",
+            "@odata.id": "/redfish/v1/Systems/1/LogServices/Event/Entries/32",
+            "@odata.type": "#LogEntry.v1_11_0.LogEntry",
+            "Id": "32",
+            "Created": "2024-08-07T02:47:35Z",
+            "EntryType": "Oem",
+            "EventId": "52e6250a-97bd-92fd-0acf-1727c002f983",
+            "EventTimestamp": "2024-08-07T02:47:35Z",
+            "Links": {
+                "OriginOfCondition": {
+                    "@odata.id": "/redfish/v1/Managers/1/SecurityService/"
+                }
+            },
+            "MessageArgs": [
+                "OCP 3.0 Slot 21"
+            ],
+            "MessageId": "iLOEvents.6.7.SPDMAuthSuccess",
+            "Name": "Event",
+            "OemRecordFormat": "Hpe-Event",
+            "Severity": "OK"
+        },
+        {
+            "@odata.context": "/redfish/v1/$metadata#LogEntry.LogEntry",
+            "@odata.id": "/redfish/v1/Systems/1/LogServices/Event/Entries/33",
+            "@odata.type": "#LogEntry.v1_11_0.LogEntry",
+            "Id": "33",
+            "Created": "2024-08-07T02:47:35Z",
+            "EntryType": "Oem",
+            "EventId": "a8dba721-32e4-333d-d631-1999c88d1130",
+            "EventTimestamp": "2024-08-07T02:47:35Z",
+            "Links": {
+                "OriginOfCondition": {
+                    "@odata.id": "/redfish/v1/Managers/1/SecurityService/"
+                }
+            },
+            "MessageArgs": [
+                "PCI-E Slot 3",
+                "SPDM GET_VERSION Unsupported"
+            ],
+            "MessageId": "iLOEvents.6.7.SPDMAuthFailure",
+            "Name": "Event",
+            "OemRecordFormat": "Hpe-Event",
+            "Severity": "Warning"
+        },
+        {
+            "@odata.context": "/redfish/v1/$metadata#LogEntry.LogEntry",
+            "@odata.id": "/redfish/v1/Systems/1/LogServices/Event/Entries/34",
+            "@odata.type": "#LogEntry.v1_11_0.LogEntry",
+            "Id": "34",
+            "Created": "2024-08-07T02:47:37Z",
+            "EntryType": "Oem",
+            "EventId": "4e702093-9145-a8a0-3b72-47c9f0bf283f",
+            "EventTimestamp": "2024-08-07T02:47:37Z",
+            "Links": {
+                "OriginOfCondition": {
+                    "@odata.id": "/redfish/v1/Managers/1/SecurityService/"
+                }
+            },
+            "MessageArgs": [
+                "PCI-E Slot 3",
+                "SPDM GET_VERSION Unsupported"
+            ],
+            "MessageId": "iLOEvents.6.7.SPDMAuthFailure",
+            "Name": "Event",
+            "OemRecordFormat": "Hpe-Event",
+            "Severity": "Warning"
+        },
+        {
+            "@odata.context": "/redfish/v1/$metadata#LogEntry.LogEntry",
+            "@odata.id": "/redfish/v1/Systems/1/LogServices/Event/Entries/35",
+            "@odata.type": "#LogEntry.v1_11_0.LogEntry",
+            "Id": "35",
+            "Created": "2024-08-07T02:48:03Z",
+            "EntryType": "Oem",
+            "EventId": "a7060eaf-ff01-88c8-a816-4703757a3088",
+            "EventTimestamp": "2024-08-07T02:48:03Z",
+            "Links": {
+                "OriginOfCondition": {
+                    "@odata.id": "/redfish/v1/Systems/1"
+                }
+            },
+            "MessageArgs": [
+                "Warning",
+                "OK",
+                "Redundant",
+                "OK",
+                "Warning",
+                "OK",
+                "False",
+                "OK",
+                "OK"
+            ],
+            "MessageId": "iLOResourceEvents.1.3.AggregateHealthStatusChange",
+            "Name": "Event",
+            "OemRecordFormat": "Hpe-Event",
+            "Severity": "OK"
+        },
+        {
+            "@odata.context": "/redfish/v1/$metadata#LogEntry.LogEntry",
+            "@odata.id": "/redfish/v1/Systems/1/LogServices/Event/Entries/36",
+            "@odata.type": "#LogEntry.v1_11_0.LogEntry",
+            "Id": "36",
+            "Created": "2024-08-07T02:48:03Z",
+            "EntryType": "Oem",
+            "EventId": "cbf2db51-5f38-8b9d-4a97-8f115736a8cb",
+            "EventTimestamp": "2024-08-07T02:48:03Z",
+            "Links": {
+                "OriginOfCondition": {
+                    "@odata.id": "/redfish/v1/Systems/1"
+                }
+            },
+            "MessageId": "iLOResourceEvents.1.3.FansHealthOk",
+            "Name": "Event",
+            "OemRecordFormat": "Hpe-Event",
+            "Severity": "OK"
+        },
+        {
+            "@odata.context": "/redfish/v1/$metadata#LogEntry.LogEntry",
+            "@odata.id": "/redfish/v1/Systems/1/LogServices/Event/Entries/37",
+            "@odata.type": "#LogEntry.v1_11_0.LogEntry",
+            "Id": "37",
+            "Created": "2024-08-07T02:48:03Z",
+            "EntryType": "Oem",
+            "EventId": "cbf2db51-5f38-8b9d-4a97-8f115736a8cb",
+            "EventTimestamp": "2024-08-07T02:48:03Z",
+            "Links": {
+                "OriginOfCondition": {
+                    "@odata.id": "/redfish/v1/Systems/1"
+                }
+            },
+            "MessageId": "iLOResourceEvents.1.3.PowerSuppliesHealthOk",
+            "Name": "Event",
+            "OemRecordFormat": "Hpe-Event",
+            "Severity": "OK"
+        },
+        {
+            "@odata.context": "/redfish/v1/$metadata#LogEntry.LogEntry",
+            "@odata.id": "/redfish/v1/Systems/1/LogServices/Event/Entries/38",
+            "@odata.type": "#LogEntry.v1_11_0.LogEntry",
+            "Id": "38",
+            "Created": "2024-08-07T02:48:15Z",
+            "EntryType": "Oem",
+            "EventId": "b1c289fd-ec99-fee7-7ab4-96103af95b75",
+            "EventTimestamp": "2024-08-07T02:48:15Z",
+            "Links": {
+                "OriginOfCondition": {
+                    "@odata.id": "/redfish/v1/Managers/1/SecurityService/"
+                }
+            },
+            "MessageArgs": [
+                "OCP 3.0 Slot 21"
+            ],
+            "MessageId": "iLOEvents.6.7.SPDMAuthSuccess",
+            "Name": "Event",
+            "OemRecordFormat": "Hpe-Event",
+            "Severity": "OK"
+        },
+        {
+            "@odata.context": "/redfish/v1/$metadata#LogEntry.LogEntry",
+            "@odata.id": "/redfish/v1/Systems/1/LogServices/Event/Entries/39",
+            "@odata.type": "#LogEntry.v1_11_0.LogEntry",
+            "Id": "39",
+            "Created": "2024-08-07T02:48:15Z",
+            "EntryType": "Oem",
+            "EventId": "6c16785d-0a40-1fb3-d996-1027dd3f2ad9",
+            "EventTimestamp": "2024-08-07T02:48:15Z",
+            "Links": {
+                "OriginOfCondition": {
+                    "@odata.id": "/redfish/v1/Managers/1/SecurityService/"
+                }
+            },
+            "MessageArgs": [
+                "PCI-E Slot 3",
+                "SPDM GET_VERSION Unsupported"
+            ],
+            "MessageId": "iLOEvents.6.7.SPDMAuthFailure",
+            "Name": "Event",
+            "OemRecordFormat": "Hpe-Event",
+            "Severity": "Warning"
+        },
+        {
+            "@odata.context": "/redfish/v1/$metadata#LogEntry.LogEntry",
+            "@odata.id": "/redfish/v1/Systems/1/LogServices/Event/Entries/40",
+            "@odata.type": "#LogEntry.v1_11_0.LogEntry",
+            "Id": "40",
+            "Created": "2024-08-07T02:48:17Z",
+            "EntryType": "Oem",
+            "EventId": "df15fc85-aa6f-dfd9-97ee-f490cea82162",
+            "EventTimestamp": "2024-08-07T02:48:17Z",
+            "Links": {
+                "OriginOfCondition": {
+                    "@odata.id": "/redfish/v1/Managers/1/SecurityService/"
+                }
+            },
+            "MessageArgs": [
+                "PCI-E Slot 3",
+                "SPDM GET_VERSION Unsupported"
+            ],
+            "MessageId": "iLOEvents.6.7.SPDMAuthFailure",
+            "Name": "Event",
+            "OemRecordFormat": "Hpe-Event",
+            "Severity": "Warning"
+        },
+        {
+            "@odata.context": "/redfish/v1/$metadata#LogEntry.LogEntry",
+            "@odata.id": "/redfish/v1/Systems/1/LogServices/Event/Entries/41",
+            "@odata.type": "#LogEntry.v1_11_0.LogEntry",
+            "Id": "41",
+            "Created": "2024-08-07T02:48:19Z",
+            "EntryType": "Oem",
+            "EventId": "29fa6b6b-105e-61f6-3e0c-92b787e100b8",
+            "EventTimestamp": "2024-08-07T02:48:19Z",
+            "Links": {
+                "OriginOfCondition": {
+                    "@odata.id": "/redfish/v1/Systems/1"
+                }
+            },
+            "MessageArgs": [
+                "NoAMS",
+                "vMainDeviceDiscoveryComplete",
+                "Initial"
+            ],
+            "MessageId": "iLOResourceEvents.1.3.DeviceDiscoveryStatusV2",
+            "Name": "Event",
+            "OemRecordFormat": "Hpe-Event",
+            "Severity": "OK"
+        },
+        {
+            "@odata.context": "/redfish/v1/$metadata#LogEntry.LogEntry",
+            "@odata.id": "/redfish/v1/Systems/1/LogServices/Event/Entries/42",
+            "@odata.type": "#LogEntry.v1_11_0.LogEntry",
+            "Id": "42",
+            "Created": "2024-08-07T02:48:19Z",
+            "EntryType": "Oem",
+            "EventId": "62f10fef-5b7c-3096-9e43-8675ee2b0185",
+            "EventTimestamp": "2024-08-07T02:48:19Z",
+            "Links": {
+                "OriginOfCondition": {
+                    "@odata.id": "/redfish/v1/Systems/1"
+                }
+            },
+            "MessageId": "iLOEvents.6.7.ServerFirmwareInventoryComplete",
+            "Name": "Event",
+            "OemRecordFormat": "Hpe-Event",
+            "Severity": "OK"
+        },
+        {
+            "@odata.context": "/redfish/v1/$metadata#LogEntry.LogEntry",
+            "@odata.id": "/redfish/v1/Systems/1/LogServices/Event/Entries/43",
+            "@odata.type": "#LogEntry.v1_11_0.LogEntry",
+            "Id": "43",
+            "Created": "2024-08-07T02:48:19Z",
+            "EntryType": "Oem",
+            "EventId": "90e9dc60-9770-e5fa-ba1f-2dd42915a3e9",
+            "EventTimestamp": "2024-08-07T02:48:19Z",
+            "Links": {
+                "OriginOfCondition": {
+                    "@odata.id": "/redfish/v1/Systems/1"
+                }
+            },
+            "MessageArgs": [
+                "NoAMS",
+                "vMainDeviceDiscoveryComplete",
+                "Initial"
+            ],
+            "MessageId": "iLOResourceEvents.1.3.DeviceDiscoveryStatusV2",
+            "Name": "Event",
+            "OemRecordFormat": "Hpe-Event",
+            "Severity": "OK"
+        },
+        {
+            "@odata.context": "/redfish/v1/$metadata#LogEntry.LogEntry",
+            "@odata.id": "/redfish/v1/Systems/1/LogServices/Event/Entries/44",
+            "@odata.type": "#LogEntry.v1_11_0.LogEntry",
+            "Id": "44",
+            "Created": "2024-08-07T04:48:21Z",
+            "EntryType": "Oem",
+            "EventId": "01b002f0-99d2-b037-7341-a5c86ac8d265",
+            "EventTimestamp": "2024-08-07T04:48:21Z",
+            "Links": {
+                "OriginOfCondition": {
+                    "@odata.id": "/redfish/v1/Systems/1"
+                }
+            },
+            "MessageArgs": [
+                "Warning",
+                "OK",
+                "Redundant",
+                "OK",
+                "Warning",
+                "Unknown",
+                "OK",
+                "False",
+                "OK",
+                "OK",
+                "OK"
+            ],
+            "MessageId": "iLOResourceEvents.1.3.AggregateHealthStatusChange",
+            "Name": "Event",
+            "OemRecordFormat": "Hpe-Event",
+            "Severity": "OK"
+        },
+        {
+            "@odata.context": "/redfish/v1/$metadata#LogEntry.LogEntry",
+            "@odata.id": "/redfish/v1/Systems/1/LogServices/Event/Entries/45",
+            "@odata.type": "#LogEntry.v1_11_0.LogEntry",
+            "Id": "45",
+            "Created": "2024-08-07T04:48:21Z",
+            "EntryType": "Oem",
+            "EventId": "b3982154-1f99-a95b-c5b3-4ca68d0d3c1d",
+            "EventTimestamp": "2024-08-07T04:48:21Z",
+            "Links": {
+                "OriginOfCondition": {
+                    "@odata.id": "/redfish/v1/Systems/1"
+                }
+            },
+            "MessageId": "iLOResourceEvents.1.3.TemperatureHealthOk",
+            "Name": "Event",
+            "OemRecordFormat": "Hpe-Event",
+            "Severity": "OK"
+        },
+        {
+            "@odata.context": "/redfish/v1/$metadata#LogEntry.LogEntry",
+            "@odata.id": "/redfish/v1/Systems/1/LogServices/Event/Entries/46",
+            "@odata.type": "#LogEntry.v1_11_0.LogEntry",
+            "Id": "46",
+            "Created": "2024-08-07T04:48:22Z",
+            "EntryType": "Oem",
+            "EventId": "e472975e-c1c3-71c4-c054-98710920f356",
+            "EventTimestamp": "2024-08-07T04:48:22Z",
+            "Links": {
+                "OriginOfCondition": {
+                    "@odata.id": "/redfish/v1/Systems/1"
+                }
+            },
+            "MessageArgs": [
+                "NoAMS",
+                "vMainDeviceDiscoveryComplete",
+                "Busy"
+            ],
+            "MessageId": "iLOResourceEvents.1.3.DeviceDiscoveryStatusV2",
+            "Name": "Event",
+            "OemRecordFormat": "Hpe-Event",
+            "Severity": "OK"
+        },
+        {
+            "@odata.context": "/redfish/v1/$metadata#LogEntry.LogEntry",
+            "@odata.id": "/redfish/v1/Systems/1/LogServices/Event/Entries/47",
+            "@odata.type": "#LogEntry.v1_11_0.LogEntry",
+            "Id": "47",
+            "Created": "2024-08-07T04:48:22Z",
+            "EntryType": "Oem",
+            "EventId": "ad1d42fa-4838-e128-ff98-bd970322c724",
+            "EventTimestamp": "2024-08-07T04:48:22Z",
+            "Links": {
+                "OriginOfCondition": {
+                    "@odata.id": "/redfish/v1/Systems/1"
+                }
+            },
+            "MessageId": "iLOResourceEvents.1.3.ServerPostDiscoveryComplete",
+            "Name": "Event",
+            "OemRecordFormat": "Hpe-Event",
+            "Severity": "OK"
+        },
+        {
+            "@odata.context": "/redfish/v1/$metadata#LogEntry.LogEntry",
+            "@odata.id": "/redfish/v1/Systems/1/LogServices/Event/Entries/48",
+            "@odata.type": "#LogEntry.v1_11_0.LogEntry",
+            "Id": "48",
+            "Created": "2024-08-07T04:48:29Z",
+            "EntryType": "Oem",
+            "EventId": "4cdd1afc-87aa-61c9-d396-dcea80c0981f",
+            "EventTimestamp": "2024-08-07T04:48:29Z",
+            "Links": {
+                "OriginOfCondition": {
+                    "@odata.id": "/redfish/v1/Managers/1/SecurityService/"
+                }
+            },
+            "MessageArgs": [
+                "BIOS",
+                "PCR1"
+            ],
+            "MessageId": "iLOEvents.6.7.PCRChanged",
+            "Name": "Event",
+            "OemRecordFormat": "Hpe-Event",
+            "Severity": "Warning"
+        },
+        {
+            "@odata.context": "/redfish/v1/$metadata#LogEntry.LogEntry",
+            "@odata.id": "/redfish/v1/Systems/1/LogServices/Event/Entries/49",
+            "@odata.type": "#LogEntry.v1_11_0.LogEntry",
+            "Id": "49",
+            "Created": "2024-08-07T04:48:29Z",
+            "EntryType": "Oem",
+            "EventId": "8d7d1546-269c-d084-f3f2-b2ff0195dca8",
+            "EventTimestamp": "2024-08-07T04:48:29Z",
+            "Links": {
+                "OriginOfCondition": {
+                    "@odata.id": "/redfish/v1/Systems/1"
+                }
+            },
+            "MessageId": "iLOResourceEvents.1.3.ServerPostComplete",
+            "Name": "Event",
+            "OemRecordFormat": "Hpe-Event",
+            "Severity": "OK"
+        },
+        {
+            "@odata.context": "/redfish/v1/$metadata#LogEntry.LogEntry",
+            "@odata.id": "/redfish/v1/Systems/1/LogServices/Event/Entries/50",
+            "@odata.type": "#LogEntry.v1_11_0.LogEntry",
+            "Id": "50",
+            "Created": "2024-08-07T04:48:32Z",
+            "EntryType": "Oem",
+            "EventId": "40897205-3f21-9ca9-69e6-e49de6d46b9a",
+            "EventTimestamp": "2024-08-07T04:48:32Z",
+            "Links": {
+                "OriginOfCondition": {
+                    "@odata.id": "/redfish/v1/Systems/1"
+                }
+            },
+            "MessageArgs": [
+                "NoAMS",
+                "vMainDeviceDiscoveryComplete",
+                "Busy"
+            ],
+            "MessageId": "iLOResourceEvents.1.3.DeviceDiscoveryStatusV2",
+            "Name": "Event",
+            "OemRecordFormat": "Hpe-Event",
+            "Severity": "OK"
+        },
+        {
+            "@odata.context": "/redfish/v1/$metadata#LogEntry.LogEntry",
+            "@odata.id": "/redfish/v1/Systems/1/LogServices/Event/Entries/51",
+            "@odata.type": "#LogEntry.v1_11_0.LogEntry",
+            "Id": "51",
+            "Created": "2024-08-07T04:48:33Z",
+            "EntryType": "Oem",
+            "EventId": "8e14430a-6470-3b85-8b20-5b3ed601c241",
+            "EventTimestamp": "2024-08-07T04:48:33Z",
+            "Links": {
+                "OriginOfCondition": {
+                    "@odata.id": "/redfish/v1/Chassis/1/NetworkAdapters//Ports/0"
+                }
+            },
+            "MessageArgs": [
+                "BCM 57504 10/25GbE 4p SFP28 OCP3 Adptr",
+                "1",
+                "21"
+            ],
+            "MessageId": "NetworkDevice.1.0.ConnectionEstablished",
+            "Name": "Event",
+            "OemRecordFormat": "Hpe-Event",
+            "Severity": "OK"
+        },
+        {
+            "@odata.context": "/redfish/v1/$metadata#LogEntry.LogEntry",
+            "@odata.id": "/redfish/v1/Systems/1/LogServices/Event/Entries/52",
+            "@odata.type": "#LogEntry.v1_11_0.LogEntry",
+            "Id": "52",
+            "Created": "2024-08-07T04:48:33Z",
+            "EntryType": "Oem",
+            "EventId": "a7ad4c99-991f-5d3a-c3d5-abff1db60cff",
+            "EventTimestamp": "2024-08-07T04:48:33Z",
+            "Links": {
+                "OriginOfCondition": {
+                    "@odata.id": "/redfish/v1/Chassis/1/NetworkAdapters//Ports/0"
+                }
+            },
+            "MessageArgs": [
+                "Intel(R) Eth E810-XXVDA4T",
+                "1",
+                "3"
+            ],
+            "MessageId": "NetworkDevice.1.0.ConnectionEstablished",
+            "Name": "Event",
+            "OemRecordFormat": "Hpe-Event",
+            "Severity": "OK"
+        },
+        {
+            "@odata.context": "/redfish/v1/$metadata#LogEntry.LogEntry",
+            "@odata.id": "/redfish/v1/Systems/1/LogServices/Event/Entries/53",
+            "@odata.type": "#LogEntry.v1_11_0.LogEntry",
+            "Id": "53",
+            "Created": "2024-08-07T04:48:35Z",
+            "EntryType": "Oem",
+            "EventId": "87740a38-1689-9e6c-bdd5-77c1a5377b45",
+            "EventTimestamp": "2024-08-07T04:48:35Z",
+            "Links": {
+                "OriginOfCondition": {
+                    "@odata.id": "/redfish/v1/Systems/1"
+                }
+            },
+            "MessageArgs": [
+                "Warning",
+                "OK",
+                "Redundant",
+                "OK",
+                "Warning",
+                "OK",
+                "OK",
+                "False",
+                "OK",
+                "OK",
+                "OK"
+            ],
+            "MessageId": "iLOResourceEvents.1.3.AggregateHealthStatusChange",
+            "Name": "Event",
+            "OemRecordFormat": "Hpe-Event",
+            "Severity": "OK"
+        },
+        {
+            "@odata.context": "/redfish/v1/$metadata#LogEntry.LogEntry",
+            "@odata.id": "/redfish/v1/Systems/1/LogServices/Event/Entries/54",
+            "@odata.type": "#LogEntry.v1_11_0.LogEntry",
+            "Id": "54",
+            "Created": "2024-08-07T04:48:35Z",
+            "EntryType": "Oem",
+            "EventId": "245e64e3-21fb-7498-62d5-e07ecec16b99",
+            "EventTimestamp": "2024-08-07T04:48:35Z",
+            "Links": {
+                "OriginOfCondition": {
+                    "@odata.id": "/redfish/v1/Systems/1"
+                }
+            },
+            "MessageId": "iLOResourceEvents.1.3.NetworkHealthOk",
+            "Name": "Event",
+            "OemRecordFormat": "Hpe-Event",
+            "Severity": "OK"
+        },
+        {
+            "@odata.context": "/redfish/v1/$metadata#LogEntry.LogEntry",
+            "@odata.id": "/redfish/v1/Systems/1/LogServices/Event/Entries/55",
+            "@odata.type": "#LogEntry.v1_11_0.LogEntry",
+            "Id": "55",
+            "Created": "2024-08-07T04:53:00Z",
+            "EntryType": "Oem",
+            "EventId": "6c16785d-0a40-1fb3-d996-1027dd3f2ad9",
+            "EventTimestamp": "2024-08-07T04:53:00Z",
+            "Links": {
+                "OriginOfCondition": {
+                    "@odata.id": "/redfish/v1/Managers/1"
+                }
+            },
+            "MessageArgs": [
+                "Started"
+            ],
+            "MessageId": "iLOResourceEvents.1.3.FirmwareFlashStatusChanged",
+            "Name": "Event",
+            "OemRecordFormat": "Hpe-Event",
+            "Severity": "OK"
+        },
+        {
+            "@odata.context": "/redfish/v1/$metadata#LogEntry.LogEntry",
+            "@odata.id": "/redfish/v1/Systems/1/LogServices/Event/Entries/56",
+            "@odata.type": "#LogEntry.v1_11_0.LogEntry",
+            "Id": "56",
+            "Created": "2024-08-07T04:53:00Z",
+            "EntryType": "Oem",
+            "EventId": "e8f3a0e9-d165-9f81-fc26-e547611a6351",
+            "EventTimestamp": "2024-08-07T04:53:00Z",
+            "Links": {
+                "OriginOfCondition": {
+                    "@odata.id": "/redfish/v1/Systems/1"
+                }
+            },
+            "MessageArgs": [
+                "Blinking"
+            ],
+            "MessageId": "iLOResourceEvents.1.3.IndicatorLEDStateChanged",
+            "Name": "Event",
+            "OemRecordFormat": "Hpe-Event",
+            "Severity": "OK"
+        },
+        {
+            "@odata.context": "/redfish/v1/$metadata#LogEntry.LogEntry",
+            "@odata.id": "/redfish/v1/Systems/1/LogServices/Event/Entries/57",
+            "@odata.type": "#LogEntry.v1_11_0.LogEntry",
+            "Id": "57",
+            "Created": "2024-08-07T04:54:17Z",
+            "EntryType": "Oem",
+            "EventId": "c9e080e5-e273-b59a-1a56-2292905ea3b6",
+            "EventTimestamp": "2024-08-07T04:54:17Z",
+            "Links": {
+                "OriginOfCondition": {
+                    "@odata.id": "/redfish/v1/Managers/1"
+                }
+            },
+            "MessageArgs": [
+                "Finished"
+            ],
+            "MessageId": "iLOResourceEvents.1.3.FirmwareFlashStatusChanged",
+            "Name": "Event",
+            "OemRecordFormat": "Hpe-Event",
+            "Severity": "OK"
+        },
+        {
+            "@odata.context": "/redfish/v1/$metadata#LogEntry.LogEntry",
+            "@odata.id": "/redfish/v1/Systems/1/LogServices/Event/Entries/58",
+            "@odata.type": "#LogEntry.v1_11_0.LogEntry",
+            "Id": "58",
+            "Created": "2024-08-07T04:54:18Z",
+            "EntryType": "Oem",
+            "EventId": "386e278c-9648-948e-1f51-3cc6df9e0522",
+            "EventTimestamp": "2024-08-07T04:54:18Z",
+            "Links": {
+                "OriginOfCondition": {
+                    "@odata.id": "/redfish/v1/Systems/1"
+                }
+            },
+            "MessageArgs": [
+                "Off"
+            ],
+            "MessageId": "iLOResourceEvents.1.3.IndicatorLEDStateChanged",
+            "Name": "Event",
+            "OemRecordFormat": "Hpe-Event",
+            "Severity": "OK"
+        },
+        {
+            "@odata.context": "/redfish/v1/$metadata#LogEntry.LogEntry",
+            "@odata.id": "/redfish/v1/Systems/1/LogServices/Event/Entries/59",
+            "@odata.type": "#LogEntry.v1_11_0.LogEntry",
+            "Id": "59",
+            "Created": "2024-08-07T04:55:52Z",
+            "EntryType": "Oem",
+            "EventId": "59b9c475-b2a4-295f-38ad-de9d03f4b7f1",
+            "EventTimestamp": "2024-08-07T04:55:52Z",
+            "Links": {
+                "OriginOfCondition": {
+                    "@odata.id": "/redfish/v1/Managers/1"
+                }
+            },
+            "MessageArgs": [
+                "Started"
+            ],
+            "MessageId": "iLOResourceEvents.1.3.FirmwareFlashStatusChanged",
+            "Name": "Event",
+            "OemRecordFormat": "Hpe-Event",
+            "Severity": "OK"
+        },
+        {
+            "@odata.context": "/redfish/v1/$metadata#LogEntry.LogEntry",
+            "@odata.id": "/redfish/v1/Systems/1/LogServices/Event/Entries/60",
+            "@odata.type": "#LogEntry.v1_11_0.LogEntry",
+            "Id": "60",
+            "Created": "2024-08-07T04:55:52Z",
+            "EntryType": "Oem",
+            "EventId": "1ae0555f-0c55-59ed-2608-9fc8870502bb",
+            "EventTimestamp": "2024-08-07T04:55:52Z",
+            "Links": {
+                "OriginOfCondition": {
+                    "@odata.id": "/redfish/v1/Systems/1"
+                }
+            },
+            "MessageArgs": [
+                "Blinking"
+            ],
+            "MessageId": "iLOResourceEvents.1.3.IndicatorLEDStateChanged",
+            "Name": "Event",
+            "OemRecordFormat": "Hpe-Event",
+            "Severity": "OK"
+        },
+        {
+            "@odata.context": "/redfish/v1/$metadata#LogEntry.LogEntry",
+            "@odata.id": "/redfish/v1/Systems/1/LogServices/Event/Entries/61",
+            "@odata.type": "#LogEntry.v1_11_0.LogEntry",
+            "Id": "61",
+            "Created": "2024-08-07T04:57:09Z",
+            "EntryType": "Oem",
+            "EventId": "2d0883a9-75ea-f7b3-2115-a6f1e8699270",
+            "EventTimestamp": "2024-08-07T04:57:09Z",
+            "Links": {
+                "OriginOfCondition": {
+                    "@odata.id": "/redfish/v1/Managers/1"
+                }
+            },
+            "MessageArgs": [
+                "Finished"
+            ],
+            "MessageId": "iLOResourceEvents.1.3.FirmwareFlashStatusChanged",
+            "Name": "Event",
+            "OemRecordFormat": "Hpe-Event",
+            "Severity": "OK"
+        },
+        {
+            "@odata.context": "/redfish/v1/$metadata#LogEntry.LogEntry",
+            "@odata.id": "/redfish/v1/Systems/1/LogServices/Event/Entries/62",
+            "@odata.type": "#LogEntry.v1_11_0.LogEntry",
+            "Id": "62",
+            "Created": "2024-08-07T04:57:09Z",
+            "EntryType": "Oem",
+            "EventId": "c1a8356b-399a-ad63-d0c1-5dbba5285a22",
+            "EventTimestamp": "2024-08-07T04:57:09Z",
+            "Links": {
+                "OriginOfCondition": {
+                    "@odata.id": "/redfish/v1/Systems/1"
+                }
+            },
+            "MessageArgs": [
+                "Off"
+            ],
+            "MessageId": "iLOResourceEvents.1.3.IndicatorLEDStateChanged",
+            "Name": "Event",
+            "OemRecordFormat": "Hpe-Event",
+            "Severity": "OK"
+        },
+        {
+            "@odata.context": "/redfish/v1/$metadata#LogEntry.LogEntry",
+            "@odata.id": "/redfish/v1/Systems/1/LogServices/Event/Entries/63",
+            "@odata.type": "#LogEntry.v1_11_0.LogEntry",
+            "Id": "63",
+            "Created": "2024-08-07T04:57:26Z",
+            "EntryType": "Oem",
+            "EventId": "721d8066-f82f-0ea3-ae87-e6feb5fbe797",
+            "EventTimestamp": "2024-08-07T04:57:26Z",
+            "Links": {
+                "OriginOfCondition": {
+                    "@odata.id": "/redfish/v1/Managers/1"
+                }
+            },
+            "MessageArgs": [
+                "Started"
+            ],
+            "MessageId": "iLOResourceEvents.1.3.FirmwareFlashStatusChanged",
+            "Name": "Event",
+            "OemRecordFormat": "Hpe-Event",
+            "Severity": "OK"
+        },
+        {
+            "@odata.context": "/redfish/v1/$metadata#LogEntry.LogEntry",
+            "@odata.id": "/redfish/v1/Systems/1/LogServices/Event/Entries/64",
+            "@odata.type": "#LogEntry.v1_11_0.LogEntry",
+            "Id": "64",
+            "Created": "2024-08-07T04:57:26Z",
+            "EntryType": "Oem",
+            "EventId": "5856004f-46d7-16eb-6276-44a3a653b4a8",
+            "EventTimestamp": "2024-08-07T04:57:26Z",
+            "Links": {
+                "OriginOfCondition": {
+                    "@odata.id": "/redfish/v1/Systems/1"
+                }
+            },
+            "MessageArgs": [
+                "Blinking"
+            ],
+            "MessageId": "iLOResourceEvents.1.3.IndicatorLEDStateChanged",
+            "Name": "Event",
+            "OemRecordFormat": "Hpe-Event",
+            "Severity": "OK"
+        },
+        {
+            "@odata.context": "/redfish/v1/$metadata#LogEntry.LogEntry",
+            "@odata.id": "/redfish/v1/Systems/1/LogServices/Event/Entries/65",
+            "@odata.type": "#LogEntry.v1_11_0.LogEntry",
+            "Id": "65",
+            "Created": "2024-08-07T04:57:27Z",
+            "EntryType": "Oem",
+            "EventId": "5dfb6252-ea37-17a9-deae-1d38dd4648dd",
+            "EventTimestamp": "2024-08-07T04:57:27Z",
+            "Links": {
+                "OriginOfCondition": {
+                    "@odata.id": "/redfish/v1/Managers/1"
+                }
+            },
+            "MessageArgs": [
+                "Finished"
+            ],
+            "MessageId": "iLOResourceEvents.1.3.FirmwareFlashStatusChanged",
+            "Name": "Event",
+            "OemRecordFormat": "Hpe-Event",
+            "Severity": "OK"
+        },
+        {
+            "@odata.context": "/redfish/v1/$metadata#LogEntry.LogEntry",
+            "@odata.id": "/redfish/v1/Systems/1/LogServices/Event/Entries/66",
+            "@odata.type": "#LogEntry.v1_11_0.LogEntry",
+            "Id": "66",
+            "Created": "2024-08-07T04:57:28Z",
+            "EntryType": "Oem",
+            "EventId": "d32a26cb-08f5-93b7-9410-37e85e500d44",
+            "EventTimestamp": "2024-08-07T04:57:28Z",
+            "Links": {
+                "OriginOfCondition": {
+                    "@odata.id": "/redfish/v1/Systems/1"
+                }
+            },
+            "MessageArgs": [
+                "Off"
+            ],
+            "MessageId": "iLOResourceEvents.1.3.IndicatorLEDStateChanged",
+            "Name": "Event",
+            "OemRecordFormat": "Hpe-Event",
+            "Severity": "OK"
+        },
+        {
+            "@odata.context": "/redfish/v1/$metadata#LogEntry.LogEntry",
+            "@odata.id": "/redfish/v1/Systems/1/LogServices/Event/Entries/67",
+            "@odata.type": "#LogEntry.v1_11_0.LogEntry",
+            "Id": "67",
+            "Created": "2024-08-07T04:57:46Z",
+            "EntryType": "Oem",
+            "EventId": "63fa2de3-6168-337c-8f1c-684fd608e061",
+            "EventTimestamp": "2024-08-07T04:57:46Z",
+            "Links": {
+                "OriginOfCondition": {
+                    "@odata.id": "/redfish/v1/Managers/1"
+                }
+            },
+            "MessageArgs": [
+                "Started"
+            ],
+            "MessageId": "iLOResourceEvents.1.3.FirmwareFlashStatusChanged",
+            "Name": "Event",
+            "OemRecordFormat": "Hpe-Event",
+            "Severity": "OK"
+        },
+        {
+            "@odata.context": "/redfish/v1/$metadata#LogEntry.LogEntry",
+            "@odata.id": "/redfish/v1/Systems/1/LogServices/Event/Entries/68",
+            "@odata.type": "#LogEntry.v1_11_0.LogEntry",
+            "Id": "68",
+            "Created": "2024-08-07T04:57:47Z",
+            "EntryType": "Oem",
+            "EventId": "62f10fef-5b7c-3096-9e43-8675ee2b0185",
+            "EventTimestamp": "2024-08-07T04:57:47Z",
+            "Links": {
+                "OriginOfCondition": {
+                    "@odata.id": "/redfish/v1/Managers/1"
+                }
+            },
+            "MessageArgs": [
+                "Finished"
+            ],
+            "MessageId": "iLOResourceEvents.1.3.FirmwareFlashStatusChanged",
+            "Name": "Event",
+            "OemRecordFormat": "Hpe-Event",
+            "Severity": "OK"
+        },
+        {
+            "@odata.context": "/redfish/v1/$metadata#LogEntry.LogEntry",
+            "@odata.id": "/redfish/v1/Systems/1/LogServices/Event/Entries/69",
+            "@odata.type": "#LogEntry.v1_11_0.LogEntry",
+            "Id": "69",
+            "Created": "2024-08-07T04:57:47Z",
+            "EntryType": "Oem",
+            "EventId": "deb2375f-23a2-b064-c1b7-5b9571063afd",
+            "EventTimestamp": "2024-08-07T04:57:47Z",
+            "Links": {
+                "OriginOfCondition": {
+                    "@odata.id": "/redfish/v1/Systems/1"
+                }
+            },
+            "MessageArgs": [
+                "Off"
+            ],
+            "MessageId": "iLOResourceEvents.1.3.IndicatorLEDStateChanged",
+            "Name": "Event",
+            "OemRecordFormat": "Hpe-Event",
+            "Severity": "OK"
+        },
+        {
+            "@odata.context": "/redfish/v1/$metadata#LogEntry.LogEntry",
+            "@odata.id": "/redfish/v1/Systems/1/LogServices/Event/Entries/70",
+            "@odata.type": "#LogEntry.v1_11_0.LogEntry",
+            "Id": "70",
+            "Created": "2024-08-07T04:58:15Z",
+            "EntryType": "Oem",
+            "EventId": "f13326bb-ecbd-395a-2588-7d258b711243",
+            "EventTimestamp": "2024-08-07T04:58:15Z",
+            "Links": {
+                "OriginOfCondition": {
+                    "@odata.id": "/redfish/v1/Managers/1"
+                }
+            },
+            "MessageArgs": [
+                "Started"
+            ],
+            "MessageId": "iLOResourceEvents.1.3.FirmwareFlashStatusChanged",
+            "Name": "Event",
+            "OemRecordFormat": "Hpe-Event",
+            "Severity": "OK"
+        },
+        {
+            "@odata.context": "/redfish/v1/$metadata#LogEntry.LogEntry",
+            "@odata.id": "/redfish/v1/Systems/1/LogServices/Event/Entries/71",
+            "@odata.type": "#LogEntry.v1_11_0.LogEntry",
+            "Id": "71",
+            "Created": "2024-08-07T04:58:15Z",
+            "EntryType": "Oem",
+            "EventId": "13411c8e-a252-a2b9-5986-84f83b048588",
+            "EventTimestamp": "2024-08-07T04:58:15Z",
+            "Links": {
+                "OriginOfCondition": {
+                    "@odata.id": "/redfish/v1/Systems/1"
+                }
+            },
+            "MessageArgs": [
+                "Blinking"
+            ],
+            "MessageId": "iLOResourceEvents.1.3.IndicatorLEDStateChanged",
+            "Name": "Event",
+            "OemRecordFormat": "Hpe-Event",
+            "Severity": "OK"
+        },
+        {
+            "@odata.context": "/redfish/v1/$metadata#LogEntry.LogEntry",
+            "@odata.id": "/redfish/v1/Systems/1/LogServices/Event/Entries/72",
+            "@odata.type": "#LogEntry.v1_11_0.LogEntry",
+            "Id": "72",
+            "Created": "2024-08-07T04:59:42Z",
+            "EntryType": "Oem",
+            "EventId": "a7ad4c99-991f-5d3a-c3d5-abff1db60cff",
+            "EventTimestamp": "2024-08-07T04:59:42Z",
+            "Links": {
+                "OriginOfCondition": {
+                    "@odata.id": "/redfish/v1/Systems/1"
+                }
+            },
+            "MessageArgs": [
+                "NoAMS",
+                "vMainDeviceDiscoveryComplete",
+                "Busy"
+            ],
+            "MessageId": "iLOResourceEvents.1.3.DeviceDiscoveryStatusV2",
+            "Name": "Event",
+            "OemRecordFormat": "Hpe-Event",
+            "Severity": "OK"
+        },
+        {
+            "@odata.context": "/redfish/v1/$metadata#LogEntry.LogEntry",
+            "@odata.id": "/redfish/v1/Systems/1/LogServices/Event/Entries/73",
+            "@odata.type": "#LogEntry.v1_11_0.LogEntry",
+            "Id": "73",
+            "Created": "2024-08-07T04:59:47Z",
+            "EntryType": "Oem",
+            "EventId": "05807215-5b59-da22-f46f-8245b9b365b7",
+            "EventTimestamp": "2024-08-07T04:59:47Z",
+            "Links": {
+                "OriginOfCondition": {
+                    "@odata.id": "/redfish/v1/Systems/1"
+                }
+            },
+            "MessageArgs": [
+                "NoAMS",
+                "vMainDeviceDiscoveryComplete",
+                "Busy"
+            ],
+            "MessageId": "iLOResourceEvents.1.3.DeviceDiscoveryStatusV2",
+            "Name": "Event",
+            "OemRecordFormat": "Hpe-Event",
+            "Severity": "OK"
+        },
+        {
+            "@odata.context": "/redfish/v1/$metadata#LogEntry.LogEntry",
+            "@odata.id": "/redfish/v1/Systems/1/LogServices/Event/Entries/74",
+            "@odata.type": "#LogEntry.v1_11_0.LogEntry",
+            "Id": "74",
+            "Created": "2024-08-07T05:00:19Z",
+            "EntryType": "Oem",
+            "EventId": "f6cf2e46-195f-6717-613d-cb17e34f823e",
+            "EventTimestamp": "2024-08-07T05:00:19Z",
+            "Links": {
+                "OriginOfCondition": {
+                    "@odata.id": "/redfish/v1/Managers/1"
+                }
+            },
+            "MessageId": "iLOEvents.6.7.RefreshSystemInventory",
+            "Name": "Event",
+            "OemRecordFormat": "Hpe-Event",
+            "Severity": "OK"
+        },
+        {
+            "@odata.context": "/redfish/v1/$metadata#LogEntry.LogEntry",
+            "@odata.id": "/redfish/v1/Systems/1/LogServices/Event/Entries/75",
+            "@odata.type": "#LogEntry.v1_11_0.LogEntry",
+            "Id": "75",
+            "Created": "2024-08-07T05:00:19Z",
+            "EntryType": "Oem",
+            "EventId": "05b5dbb3-4a60-3294-b666-aea54e7d64eb",
+            "EventTimestamp": "2024-08-07T05:00:19Z",
+            "Links": {
+                "OriginOfCondition": {
+                    "@odata.id": "/redfish/v1/Managers/1"
+                }
+            },
+            "MessageArgs": [
+                "Finished"
+            ],
+            "MessageId": "iLOResourceEvents.1.3.FirmwareFlashStatusChanged",
+            "Name": "Event",
+            "OemRecordFormat": "Hpe-Event",
+            "Severity": "OK"
+        },
+        {
+            "@odata.context": "/redfish/v1/$metadata#LogEntry.LogEntry",
+            "@odata.id": "/redfish/v1/Systems/1/LogServices/Event/Entries/76",
+            "@odata.type": "#LogEntry.v1_11_0.LogEntry",
+            "Id": "76",
+            "Created": "2024-08-07T05:00:19Z",
+            "EntryType": "Oem",
+            "EventId": "197d9039-a188-2a79-50d0-05cd47631b72",
+            "EventTimestamp": "2024-08-07T05:00:19Z",
+            "Links": {
+                "OriginOfCondition": {
+                    "@odata.id": "/redfish/v1/Chassis/1/NetworkAdapters/DE082000/Ports/0"
+                }
+            },
+            "MessageArgs": [
+                "DE082000",
+                "0",
+                "0"
+            ],
+            "MessageId": "NetworkDevice.1.0.ConnectionEstablished",
+            "Name": "Event",
+            "OemRecordFormat": "Hpe-Event",
+            "Severity": "OK"
+        },
+        {
+            "@odata.context": "/redfish/v1/$metadata#LogEntry.LogEntry",
+            "@odata.id": "/redfish/v1/Systems/1/LogServices/Event/Entries/77",
+            "@odata.type": "#LogEntry.v1_11_0.LogEntry",
+            "Id": "77",
+            "Created": "2024-08-07T05:00:19Z",
+            "EntryType": "Oem",
+            "EventId": "629768d9-f59a-0508-9de5-cf719667ddfc",
+            "EventTimestamp": "2024-08-07T05:00:19Z",
+            "Links": {
+                "OriginOfCondition": {
+                    "@odata.id": "/redfish/v1/Systems/1"
+                }
+            },
+            "MessageArgs": [
+                "Off"
+            ],
+            "MessageId": "iLOResourceEvents.1.3.IndicatorLEDStateChanged",
+            "Name": "Event",
+            "OemRecordFormat": "Hpe-Event",
+            "Severity": "OK"
+        },
+        {
+            "@odata.context": "/redfish/v1/$metadata#LogEntry.LogEntry",
+            "@odata.id": "/redfish/v1/Systems/1/LogServices/Event/Entries/78",
+            "@odata.type": "#LogEntry.v1_11_0.LogEntry",
+            "Id": "78",
+            "Created": "2024-08-07T06:47:31Z",
+            "EntryType": "Oem",
+            "EventId": "1da7c374-e4d4-80d7-d35c-9a6aed12d232",
+            "EventTimestamp": "2024-08-07T06:47:31Z",
+            "Links": {
+                "OriginOfCondition": {
+                    "@odata.id": "/redfish/v1/Systems/1"
+                }
+            },
+            "MessageArgs": [
+                "OK",
+                "OK",
+                "Redundant",
+                "OK",
+                "OK",
+                "OK",
+                "OK",
+                "False",
+                "OK",
+                "OK",
+                "OK"
+            ],
+            "MessageId": "iLOResourceEvents.1.3.AggregateHealthStatusChange",
+            "Name": "Event",
+            "OemRecordFormat": "Hpe-Event",
+            "Severity": "OK"
+        },
+        {
+            "@odata.context": "/redfish/v1/$metadata#LogEntry.LogEntry",
+            "@odata.id": "/redfish/v1/Systems/1/LogServices/Event/Entries/79",
+            "@odata.type": "#LogEntry.v1_11_0.LogEntry",
+            "Id": "79",
+            "Created": "2024-08-07T06:47:31Z",
+            "EntryType": "Oem",
+            "EventId": "5e939016-440c-83ab-5ac0-c678ceb24a75",
+            "EventTimestamp": "2024-08-07T06:47:31Z",
+            "Links": {
+                "OriginOfCondition": {
+                    "@odata.id": "/redfish/v1/Systems/1"
+                }
+            },
+            "MessageId": "iLOResourceEvents.1.3.MemoryHealthOk",
+            "Name": "Event",
+            "OemRecordFormat": "Hpe-Event",
+            "Severity": "OK"
+        },
+        {
+            "@odata.context": "/redfish/v1/$metadata#LogEntry.LogEntry",
+            "@odata.id": "/redfish/v1/Systems/1/LogServices/Event/Entries/80",
+            "@odata.type": "#LogEntry.v1_11_0.LogEntry",
+            "Id": "80",
+            "Created": "2024-08-08T02:45:07Z",
+            "EntryType": "Oem",
+            "EventId": "55ac923a-6e57-d301-d23e-49005d46e431",
+            "EventTimestamp": "2024-08-08T02:45:07Z",
+            "Links": {
+                "OriginOfCondition": {
+                    "@odata.id": "/redfish/v1/Systems/1"
+                }
+            },
+            "MessageArgs": [
+                "Blinking"
+            ],
+            "MessageId": "iLOResourceEvents.1.3.IndicatorLEDStateChanged",
+            "Name": "Event",
+            "OemRecordFormat": "Hpe-Event",
+            "Severity": "OK"
+        },
+        {
+            "@odata.context": "/redfish/v1/$metadata#LogEntry.LogEntry",
+            "@odata.id": "/redfish/v1/Systems/1/LogServices/Event/Entries/81",
+            "@odata.type": "#LogEntry.v1_11_0.LogEntry",
+            "Id": "81",
+            "Created": "2024-08-08T02:45:07Z",
+            "EntryType": "Oem",
+            "EventId": "048fd9bf-4475-2fae-a970-cccb659f8510",
+            "EventTimestamp": "2024-08-08T02:45:07Z",
+            "Links": {
+                "OriginOfCondition": {
+                    "@odata.id": "/redfish/v1/Systems/1"
+                }
+            },
+            "MessageArgs": [
+                "Blinking"
+            ],
+            "MessageId": "iLOResourceEvents.1.3.IndicatorLEDStateChanged",
+            "Name": "Event",
+            "OemRecordFormat": "Hpe-Event",
+            "Severity": "OK"
+        },
+        {
+            "@odata.context": "/redfish/v1/$metadata#LogEntry.LogEntry",
+            "@odata.id": "/redfish/v1/Systems/1/LogServices/Event/Entries/82",
+            "@odata.type": "#LogEntry.v1_11_0.LogEntry",
+            "Id": "82",
+            "Created": "2024-08-08T03:33:24Z",
+            "EntryType": "Oem",
+            "EventId": "c54d7b6e-ddfb-cb3d-4bf9-3634dbffee73",
+            "EventTimestamp": "2024-08-08T03:33:24Z",
+            "Links": {
+                "OriginOfCondition": {
+                    "@odata.id": "/redfish/v1/Systems/1"
+                }
+            },
+            "MessageArgs": [
+                "Off"
+            ],
+            "MessageId": "iLOResourceEvents.1.3.IndicatorLEDStateChanged",
+            "Name": "Event",
+            "OemRecordFormat": "Hpe-Event",
+            "Severity": "OK"
+        },
+        {
+            "@odata.context": "/redfish/v1/$metadata#LogEntry.LogEntry",
+            "@odata.id": "/redfish/v1/Systems/1/LogServices/Event/Entries/83",
+            "@odata.type": "#LogEntry.v1_11_0.LogEntry",
+            "Id": "83",
+            "Created": "2024-08-11T23:17:41Z",
+            "EntryType": "Oem",
+            "EventId": "bc9b0330-f54e-5805-4d51-e51eff79a361",
+            "EventTimestamp": "2024-08-11T23:17:41Z",
+            "Links": {
+                "OriginOfCondition": {
+                    "@odata.id": "/redfish/v1/Managers/1"
+                }
+            },
+            "MessageArgs": [
+                "Started"
+            ],
+            "MessageId": "iLOResourceEvents.1.3.FirmwareFlashStatusChanged",
+            "Name": "Event",
+            "OemRecordFormat": "Hpe-Event",
+            "Severity": "OK"
+        },
+        {
+            "@odata.context": "/redfish/v1/$metadata#LogEntry.LogEntry",
+            "@odata.id": "/redfish/v1/Systems/1/LogServices/Event/Entries/84",
+            "@odata.type": "#LogEntry.v1_11_0.LogEntry",
+            "Id": "84",
+            "Created": "2024-08-11T23:17:41Z",
+            "EntryType": "Oem",
+            "EventId": "5e39cd00-de46-571c-747e-2b735bee27ec",
+            "EventTimestamp": "2024-08-11T23:17:41Z",
+            "Links": {
+                "OriginOfCondition": {
+                    "@odata.id": "/redfish/v1/Systems/1"
+                }
+            },
+            "MessageArgs": [
+                "Blinking"
+            ],
+            "MessageId": "iLOResourceEvents.1.3.IndicatorLEDStateChanged",
+            "Name": "Event",
+            "OemRecordFormat": "Hpe-Event",
+            "Severity": "OK"
+        },
+        {
+            "@odata.context": "/redfish/v1/$metadata#LogEntry.LogEntry",
+            "@odata.id": "/redfish/v1/Systems/1/LogServices/Event/Entries/85",
+            "@odata.type": "#LogEntry.v1_11_0.LogEntry",
+            "Id": "85",
+            "Created": "2024-08-11T23:19:41Z",
+            "EntryType": "Oem",
+            "EventId": "80389891-3977-73ef-2609-758a54b0bf53",
+            "EventTimestamp": "2024-08-11T23:19:41Z",
+            "Links": {
+                "OriginOfCondition": {
+                    "@odata.id": "/redfish/v1/Managers/1"
+                }
+            },
+            "MessageId": "iLOEvents.6.7.RefreshSystemInventory",
+            "Name": "Event",
+            "OemRecordFormat": "Hpe-Event",
+            "Severity": "OK"
+        },
+        {
+            "@odata.context": "/redfish/v1/$metadata#LogEntry.LogEntry",
+            "@odata.id": "/redfish/v1/Systems/1/LogServices/Event/Entries/86",
+            "@odata.type": "#LogEntry.v1_11_0.LogEntry",
+            "Id": "86",
+            "Created": "2024-08-11T23:19:42Z",
+            "EntryType": "Oem",
+            "EventId": "81296c6b-f92d-0a7f-a379-d5ea9de0e576",
+            "EventTimestamp": "2024-08-11T23:19:42Z",
+            "Links": {
+                "OriginOfCondition": {
+                    "@odata.id": "/redfish/v1/Systems/1"
+                }
+            },
+            "MessageArgs": [
+                "Off"
+            ],
+            "MessageId": "iLOResourceEvents.1.3.IndicatorLEDStateChanged",
+            "Name": "Event",
+            "OemRecordFormat": "Hpe-Event",
+            "Severity": "OK"
+        },
+        {
+            "@odata.context": "/redfish/v1/$metadata#LogEntry.LogEntry",
+            "@odata.id": "/redfish/v1/Systems/1/LogServices/Event/Entries/87",
+            "@odata.type": "#LogEntry.v1_11_0.LogEntry",
+            "Id": "87",
+            "Created": "2024-08-11T23:23:17Z",
+            "EntryType": "Oem",
+            "EventId": "f6d888be-ac1d-5619-84a4-56bbc248a678",
+            "EventTimestamp": "2024-08-11T23:23:17Z",
+            "Links": {
+                "OriginOfCondition": {
+                    "@odata.id": "/redfish/v1/Systems/1"
+                }
+            },
+            "MessageId": "iLOResourceEvents.1.3.ServerResetDetected",
+            "Name": "Event",
+            "OemRecordFormat": "Hpe-Event",
+            "Severity": "Warning"
+        },
+        {
+            "@odata.context": "/redfish/v1/$metadata#LogEntry.LogEntry",
+            "@odata.id": "/redfish/v1/Systems/1/LogServices/Event/Entries/88",
+            "@odata.type": "#LogEntry.v1_11_0.LogEntry",
+            "Id": "88",
+            "Created": "2024-08-11T23:23:17Z",
+            "EntryType": "Oem",
+            "EventId": "9d6cff2b-ea5b-6e1d-6c66-054d2ebee3ab",
+            "EventTimestamp": "2024-08-11T23:23:17Z",
+            "Links": {
+                "OriginOfCondition": {
+                    "@odata.id": "/redfish/v1/Systems/1"
+                }
+            },
+            "MessageArgs": [
+                "NoAMS",
+                "Busy",
+                "Busy"
+            ],
+            "MessageId": "iLOResourceEvents.1.3.DeviceDiscoveryStatusV2",
+            "Name": "Event",
+            "OemRecordFormat": "Hpe-Event",
+            "Severity": "OK"
+        },
+        {
+            "@odata.context": "/redfish/v1/$metadata#LogEntry.LogEntry",
+            "@odata.id": "/redfish/v1/Systems/1/LogServices/Event/Entries/89",
+            "@odata.type": "#LogEntry.v1_11_0.LogEntry",
+            "Id": "89",
+            "Created": "2024-08-11T23:23:24Z",
+            "EntryType": "Oem",
+            "EventId": "b52024ba-1f09-90d2-a31a-3a0e75722d85",
+            "EventTimestamp": "2024-08-11T23:23:24Z",
+            "Links": {
+                "OriginOfCondition": {
+                    "@odata.id": "/redfish/v1/Systems/1"
+                }
+            },
+            "MessageArgs": [
+                "Blinking"
+            ],
+            "MessageId": "iLOResourceEvents.1.3.IndicatorLEDStateChanged",
+            "Name": "Event",
+            "OemRecordFormat": "Hpe-Event",
+            "Severity": "OK"
+        },
+        {
+            "@odata.context": "/redfish/v1/$metadata#LogEntry.LogEntry",
+            "@odata.id": "/redfish/v1/Systems/1/LogServices/Event/Entries/90",
+            "@odata.type": "#LogEntry.v1_11_0.LogEntry",
+            "Id": "90",
+            "Created": "2024-08-11T23:23:24Z",
+            "EntryType": "Oem",
+            "EventId": "bc9b0330-f54e-5805-4d51-e51eff79a361",
+            "EventTimestamp": "2024-08-11T23:23:24Z",
+            "Links": {
+                "OriginOfCondition": {
+                    "@odata.id": "/redfish/v1/Systems/1"
+                }
+            },
+            "MessageArgs": [
+                "Blinking"
+            ],
+            "MessageId": "iLOResourceEvents.1.3.IndicatorLEDStateChanged",
+            "Name": "Event",
+            "OemRecordFormat": "Hpe-Event",
+            "Severity": "OK"
+        },
+        {
+            "@odata.context": "/redfish/v1/$metadata#LogEntry.LogEntry",
+            "@odata.id": "/redfish/v1/Systems/1/LogServices/Event/Entries/91",
+            "@odata.type": "#LogEntry.v1_11_0.LogEntry",
+            "Id": "91",
+            "Created": "2024-08-11T23:23:28Z",
+            "EntryType": "Oem",
+            "EventId": "84fe06c2-11f6-99d8-b741-7149babd73cb",
+            "EventTimestamp": "2024-08-11T23:23:28Z",
+            "Links": {
+                "OriginOfCondition": {
+                    "@odata.id": "/redfish/v1/Systems/1"
+                }
+            },
+            "MessageArgs": [
+                "NoAMS",
+                "Busy",
+                "Busy"
+            ],
+            "MessageId": "iLOResourceEvents.1.3.DeviceDiscoveryStatusV2",
+            "Name": "Event",
+            "OemRecordFormat": "Hpe-Event",
+            "Severity": "OK"
+        },
+        {
+            "@odata.context": "/redfish/v1/$metadata#LogEntry.LogEntry",
+            "@odata.id": "/redfish/v1/Systems/1/LogServices/Event/Entries/92",
+            "@odata.type": "#LogEntry.v1_11_0.LogEntry",
+            "Id": "92",
+            "Created": "2024-08-11T23:23:32Z",
+            "EntryType": "Oem",
+            "EventId": "1949279b-b280-eeeb-aaf6-da6db2991c3f",
+            "EventTimestamp": "2024-08-11T23:23:32Z",
+            "Links": {
+                "OriginOfCondition": {
+                    "@odata.id": "/redfish/v1/Systems/1"
+                }
+            },
+            "MessageId": "iLOResourceEvents.1.3.ServerPoweredOff",
+            "Name": "Event",
+            "OemRecordFormat": "Hpe-Event",
+            "Severity": "OK"
+        },
+        {
+            "@odata.context": "/redfish/v1/$metadata#LogEntry.LogEntry",
+            "@odata.id": "/redfish/v1/Systems/1/LogServices/Event/Entries/93",
+            "@odata.type": "#LogEntry.v1_11_0.LogEntry",
+            "Id": "93",
+            "Created": "2024-08-11T23:23:32Z",
+            "EntryType": "Oem",
+            "EventId": "689f73e6-04c8-353a-ee54-41c90dfc7496",
+            "EventTimestamp": "2024-08-11T23:23:32Z",
+            "Links": {
+                "OriginOfCondition": {
+                    "@odata.id": "/redfish/v1/Systems/1"
+                }
+            },
+            "MessageArgs": [
+                "NoAMS",
+                "vAuxDeviceDiscoveryComplete",
+                "Busy"
+            ],
+            "MessageId": "iLOResourceEvents.1.3.DeviceDiscoveryStatusV2",
+            "Name": "Event",
+            "OemRecordFormat": "Hpe-Event",
+            "Severity": "OK"
+        },
+        {
+            "@odata.context": "/redfish/v1/$metadata#LogEntry.LogEntry",
+            "@odata.id": "/redfish/v1/Systems/1/LogServices/Event/Entries/94",
+            "@odata.type": "#LogEntry.v1_11_0.LogEntry",
+            "Id": "94",
+            "Created": "2024-08-11T23:23:37Z",
+            "EntryType": "Oem",
+            "EventId": "b3254d07-7466-115b-50eb-2f0b7a9b5fda",
+            "EventTimestamp": "2024-08-11T23:23:37Z",
+            "Links": {
+                "OriginOfCondition": {
+                    "@odata.id": "/redfish/v1/Systems/1"
+                }
+            },
+            "MessageId": "iLOResourceEvents.1.3.ServerResetDetected",
+            "Name": "Event",
+            "OemRecordFormat": "Hpe-Event",
+            "Severity": "Warning"
+        },
+        {
+            "@odata.context": "/redfish/v1/$metadata#LogEntry.LogEntry",
+            "@odata.id": "/redfish/v1/Systems/1/LogServices/Event/Entries/95",
+            "@odata.type": "#LogEntry.v1_11_0.LogEntry",
+            "Id": "95",
+            "Created": "2024-08-11T23:23:40Z",
+            "EntryType": "Oem",
+            "EventId": "d5cb5683-68d1-01bb-1d18-c21e009ad3b8",
+            "EventTimestamp": "2024-08-11T23:23:40Z",
+            "Links": {
+                "OriginOfCondition": {
+                    "@odata.id": "/redfish/v1/Systems/1"
+                }
+            },
+            "MessageId": "iLOResourceEvents.1.3.ServerPoweredOn",
+            "Name": "Event",
+            "OemRecordFormat": "Hpe-Event",
+            "Severity": "OK"
+        },
+        {
+            "@odata.context": "/redfish/v1/$metadata#LogEntry.LogEntry",
+            "@odata.id": "/redfish/v1/Systems/1/LogServices/Event/Entries/96",
+            "@odata.type": "#LogEntry.v1_11_0.LogEntry",
+            "Id": "96",
+            "Created": "2024-08-11T23:23:55Z",
+            "EntryType": "Oem",
+            "EventId": "bb385a0a-8a81-2990-771a-4c23a3d89ffd",
+            "EventTimestamp": "2024-08-11T23:23:55Z",
+            "Links": {
+                "OriginOfCondition": {
+                    "@odata.id": "/redfish/v1/Managers/1/SecurityService/"
+                }
+            },
+            "MessageArgs": [
+                "PCI-E Slot 3",
+                "SPDM GET_VERSION Unsupported"
+            ],
+            "MessageId": "iLOEvents.6.7.SPDMAuthFailure",
+            "Name": "Event",
+            "OemRecordFormat": "Hpe-Event",
+            "Severity": "Warning"
+        },
+        {
+            "@odata.context": "/redfish/v1/$metadata#LogEntry.LogEntry",
+            "@odata.id": "/redfish/v1/Systems/1/LogServices/Event/Entries/97",
+            "@odata.type": "#LogEntry.v1_11_0.LogEntry",
+            "Id": "97",
+            "Created": "2024-08-11T23:24:49Z",
+            "EntryType": "Oem",
+            "EventId": "c61912b4-0af3-72b0-8902-26d44635ef3f",
+            "EventTimestamp": "2024-08-11T23:24:49Z",
+            "Links": {
+                "OriginOfCondition": {
+                    "@odata.id": "/redfish/v1/Systems/1/LogServices/IML"
+                }
+            },
+            "MessageId": "iLOEvents.6.7.POSTErrorsOccurred",
+            "Name": "Event",
+            "OemRecordFormat": "Hpe-Event",
+            "Severity": "Warning"
+        },
+        {
+            "@odata.context": "/redfish/v1/$metadata#LogEntry.LogEntry",
+            "@odata.id": "/redfish/v1/Systems/1/LogServices/Event/Entries/98",
+            "@odata.type": "#LogEntry.v1_11_0.LogEntry",
+            "Id": "98",
+            "Created": "2024-08-11T21:25:07Z",
+            "EntryType": "Oem",
+            "EventId": "0ef57fa5-86f7-0dcc-232a-e22117add3b9",
+            "EventTimestamp": "2024-08-11T21:25:07Z",
+            "Links": {
+                "OriginOfCondition": {
+                    "@odata.id": "/redfish/v1/Managers/1/SecurityService/"
+                }
+            },
+            "MessageArgs": [
+                "OCP 3.0 Slot 21"
+            ],
+            "MessageId": "iLOEvents.6.7.SPDMAuthSuccess",
+            "Name": "Event",
+            "OemRecordFormat": "Hpe-Event",
+            "Severity": "OK"
+        },
+        {
+            "@odata.context": "/redfish/v1/$metadata#LogEntry.LogEntry",
+            "@odata.id": "/redfish/v1/Systems/1/LogServices/Event/Entries/99",
+            "@odata.type": "#LogEntry.v1_11_0.LogEntry",
+            "Id": "99",
+            "Created": "2024-08-11T21:25:07Z",
+            "EntryType": "Oem",
+            "EventId": "76eef2ab-f7f5-95d1-ac33-5f34a2a371c6",
+            "EventTimestamp": "2024-08-11T21:25:07Z",
+            "Links": {
+                "OriginOfCondition": {
+                    "@odata.id": "/redfish/v1/Managers/1/SecurityService/"
+                }
+            },
+            "MessageArgs": [
+                "PCI-E Slot 3",
+                "SPDM GET_VERSION Unsupported"
+            ],
+            "MessageId": "iLOEvents.6.7.SPDMAuthFailure",
+            "Name": "Event",
+            "OemRecordFormat": "Hpe-Event",
+            "Severity": "Warning"
+        },
+        {
+            "@odata.context": "/redfish/v1/$metadata#LogEntry.LogEntry",
+            "@odata.id": "/redfish/v1/Systems/1/LogServices/Event/Entries/100",
+            "@odata.type": "#LogEntry.v1_11_0.LogEntry",
+            "Id": "100",
+            "Created": "2024-08-11T21:25:09Z",
+            "EntryType": "Oem",
+            "EventId": "23c7363b-e326-0897-caa6-1b3ff9556900",
+            "EventTimestamp": "2024-08-11T21:25:09Z",
+            "Links": {
+                "OriginOfCondition": {
+                    "@odata.id": "/redfish/v1/Managers/1/SecurityService/"
+                }
+            },
+            "MessageArgs": [
+                "PCI-E Slot 3",
+                "SPDM GET_VERSION Unsupported"
+            ],
+            "MessageId": "iLOEvents.6.7.SPDMAuthFailure",
+            "Name": "Event",
+            "OemRecordFormat": "Hpe-Event",
+            "Severity": "Warning"
+        },
+        {
+            "@odata.context": "/redfish/v1/$metadata#LogEntry.LogEntry",
+            "@odata.id": "/redfish/v1/Systems/1/LogServices/Event/Entries/101",
+            "@odata.type": "#LogEntry.v1_11_0.LogEntry",
+            "Id": "101",
+            "Created": "2024-08-11T21:26:17Z",
+            "EntryType": "Oem",
+            "EventId": "b60e28eb-4634-d416-118e-b786fd29cc3c",
+            "EventTimestamp": "2024-08-11T21:26:17Z",
+            "Links": {
+                "OriginOfCondition": {
+                    "@odata.id": "/redfish/v1/Systems/1"
+                }
+            },
+            "MessageArgs": [
+                "OK",
+                "OK",
+                "Redundant",
+                "OK",
+                "OK",
+                "Unknown",
+                "OK",
+                "False",
+                "OK",
+                "OK",
+                "OK"
+            ],
+            "MessageId": "iLOResourceEvents.1.3.AggregateHealthStatusChange",
+            "Name": "Event",
+            "OemRecordFormat": "Hpe-Event",
+            "Severity": "OK"
+        },
+        {
+            "@odata.context": "/redfish/v1/$metadata#LogEntry.LogEntry",
+            "@odata.id": "/redfish/v1/Systems/1/LogServices/Event/Entries/102",
+            "@odata.type": "#LogEntry.v1_11_0.LogEntry",
+            "Id": "102",
+            "Created": "2024-08-11T23:26:23Z",
+            "EntryType": "Oem",
+            "EventId": "632e969d-338b-7009-3513-93b06bd3df94",
+            "EventTimestamp": "2024-08-11T23:26:23Z",
+            "Links": {
+                "OriginOfCondition": {
+                    "@odata.id": "/redfish/v1/Managers/1/SecurityService/"
+                }
+            },
+            "MessageArgs": [
+                "OCP 3.0 Slot 21"
+            ],
+            "MessageId": "iLOEvents.6.7.SPDMAuthSuccess",
+            "Name": "Event",
+            "OemRecordFormat": "Hpe-Event",
+            "Severity": "OK"
+        },
+        {
+            "@odata.context": "/redfish/v1/$metadata#LogEntry.LogEntry",
+            "@odata.id": "/redfish/v1/Systems/1/LogServices/Event/Entries/103",
+            "@odata.type": "#LogEntry.v1_11_0.LogEntry",
+            "Id": "103",
+            "Created": "2024-08-11T23:26:24Z",
+            "EntryType": "Oem",
+            "EventId": "ac861536-ee64-7627-8369-143c2eb6c5a7",
+            "EventTimestamp": "2024-08-11T23:26:24Z",
+            "Links": {
+                "OriginOfCondition": {
+                    "@odata.id": "/redfish/v1/Managers/1/SecurityService/"
+                }
+            },
+            "MessageArgs": [
+                "PCI-E Slot 3",
+                "SPDM GET_VERSION Unsupported"
+            ],
+            "MessageId": "iLOEvents.6.7.SPDMAuthFailure",
+            "Name": "Event",
+            "OemRecordFormat": "Hpe-Event",
+            "Severity": "Warning"
+        },
+        {
+            "@odata.context": "/redfish/v1/$metadata#LogEntry.LogEntry",
+            "@odata.id": "/redfish/v1/Systems/1/LogServices/Event/Entries/104",
+            "@odata.type": "#LogEntry.v1_11_0.LogEntry",
+            "Id": "104",
+            "Created": "2024-08-11T23:26:24Z",
+            "EntryType": "Oem",
+            "EventId": "a7ad4c99-991f-5d3a-c3d5-abff1db60cff",
+            "EventTimestamp": "2024-08-11T23:26:24Z",
+            "Links": {
+                "OriginOfCondition": {
+                    "@odata.id": "/redfish/v1/Systems/1"
+                }
+            },
+            "MessageId": "iLOResourceEvents.1.3.ServerPostDiscoveryComplete",
+            "Name": "Event",
+            "OemRecordFormat": "Hpe-Event",
+            "Severity": "OK"
+        },
+        {
+            "@odata.context": "/redfish/v1/$metadata#LogEntry.LogEntry",
+            "@odata.id": "/redfish/v1/Systems/1/LogServices/Event/Entries/105",
+            "@odata.type": "#LogEntry.v1_11_0.LogEntry",
+            "Id": "105",
+            "Created": "2024-08-11T23:26:25Z",
+            "EntryType": "Oem",
+            "EventId": "a54aa38f-2d52-2ec5-d19d-1220c11409b6",
+            "EventTimestamp": "2024-08-11T23:26:25Z",
+            "Links": {
+                "OriginOfCondition": {
+                    "@odata.id": "/redfish/v1/Managers/1/SecurityService/"
+                }
+            },
+            "MessageArgs": [
+                "PCI-E Slot 3",
+                "SPDM GET_VERSION Unsupported"
+            ],
+            "MessageId": "iLOEvents.6.7.SPDMAuthFailure",
+            "Name": "Event",
+            "OemRecordFormat": "Hpe-Event",
+            "Severity": "Warning"
+        },
+        {
+            "@odata.context": "/redfish/v1/$metadata#LogEntry.LogEntry",
+            "@odata.id": "/redfish/v1/Systems/1/LogServices/Event/Entries/106",
+            "@odata.type": "#LogEntry.v1_11_0.LogEntry",
+            "Id": "106",
+            "Created": "2024-08-11T23:26:26Z",
+            "EntryType": "Oem",
+            "EventId": "dd4f8f55-b7d4-82d4-eb7f-c2b631643698",
+            "EventTimestamp": "2024-08-11T23:26:26Z",
+            "Links": {
+                "OriginOfCondition": {
+                    "@odata.id": "/redfish/v1/Managers/1/SecurityService/"
+                }
+            },
+            "MessageArgs": [
+                "BIOS",
+                "PCR2"
+            ],
+            "MessageId": "iLOEvents.6.7.PCRChanged",
+            "Name": "Event",
+            "OemRecordFormat": "Hpe-Event",
+            "Severity": "Warning"
+        },
+        {
+            "@odata.context": "/redfish/v1/$metadata#LogEntry.LogEntry",
+            "@odata.id": "/redfish/v1/Systems/1/LogServices/Event/Entries/107",
+            "@odata.type": "#LogEntry.v1_11_0.LogEntry",
+            "Id": "107",
+            "Created": "2024-08-11T23:26:26Z",
+            "EntryType": "Oem",
+            "EventId": "f94533d9-02d7-5174-2f9a-b659b3ad3766",
+            "EventTimestamp": "2024-08-11T23:26:26Z",
+            "Links": {
+                "OriginOfCondition": {
+                    "@odata.id": "/redfish/v1/Managers/1/SecurityService/"
+                }
+            },
+            "MessageArgs": [
+                "BIOS",
+                "PCR6"
+            ],
+            "MessageId": "iLOEvents.6.7.PCRChanged",
+            "Name": "Event",
+            "OemRecordFormat": "Hpe-Event",
+            "Severity": "Warning"
+        },
+        {
+            "@odata.context": "/redfish/v1/$metadata#LogEntry.LogEntry",
+            "@odata.id": "/redfish/v1/Systems/1/LogServices/Event/Entries/108",
+            "@odata.type": "#LogEntry.v1_11_0.LogEntry",
+            "Id": "108",
+            "Created": "2024-08-11T23:26:27Z",
+            "EntryType": "Oem",
+            "EventId": "ceb94966-37b8-ce86-dbcf-8acfa0437843",
+            "EventTimestamp": "2024-08-11T23:26:27Z",
+            "Links": {
+                "OriginOfCondition": {
+                    "@odata.id": "/redfish/v1/Systems/1"
+                }
+            },
+            "MessageId": "iLOResourceEvents.1.3.ServerPostComplete",
+            "Name": "Event",
+            "OemRecordFormat": "Hpe-Event",
+            "Severity": "OK"
+        },
+        {
+            "@odata.context": "/redfish/v1/$metadata#LogEntry.LogEntry",
+            "@odata.id": "/redfish/v1/Systems/1/LogServices/Event/Entries/109",
+            "@odata.type": "#LogEntry.v1_11_0.LogEntry",
+            "Id": "109",
+            "Created": "2024-08-11T23:26:28Z",
+            "EntryType": "Oem",
+            "EventId": "5d4bc9ec-9b1c-13d8-230b-addfd3536c34",
+            "EventTimestamp": "2024-08-11T23:26:28Z",
+            "Links": {
+                "OriginOfCondition": {
+                    "@odata.id": "/redfish/v1/Systems/1"
+                }
+            },
+            "MessageArgs": [
+                "NoAMS",
+                "vMainDeviceDiscoveryComplete",
+                "Busy"
+            ],
+            "MessageId": "iLOResourceEvents.1.3.DeviceDiscoveryStatusV2",
+            "Name": "Event",
+            "OemRecordFormat": "Hpe-Event",
+            "Severity": "OK"
+        },
+        {
+            "@odata.context": "/redfish/v1/$metadata#LogEntry.LogEntry",
+            "@odata.id": "/redfish/v1/Systems/1/LogServices/Event/Entries/110",
+            "@odata.type": "#LogEntry.v1_11_0.LogEntry",
+            "Id": "110",
+            "Created": "2024-08-11T23:26:28Z",
+            "EntryType": "Oem",
+            "EventId": "6708453e-c6f4-ca55-5626-7c8a379072fd",
+            "EventTimestamp": "2024-08-11T23:26:28Z",
+            "Links": {
+                "OriginOfCondition": {
+                    "@odata.id": "/redfish/v1/Systems/1"
+                }
+            },
+            "MessageArgs": [
+                "NoAMS",
+                "vMainDeviceDiscoveryComplete",
+                "Busy"
+            ],
+            "MessageId": "iLOResourceEvents.1.3.DeviceDiscoveryStatusV2",
+            "Name": "Event",
+            "OemRecordFormat": "Hpe-Event",
+            "Severity": "OK"
+        },
+        {
+            "@odata.context": "/redfish/v1/$metadata#LogEntry.LogEntry",
+            "@odata.id": "/redfish/v1/Systems/1/LogServices/Event/Entries/111",
+            "@odata.type": "#LogEntry.v1_11_0.LogEntry",
+            "Id": "111",
+            "Created": "2024-08-11T23:26:35Z",
+            "EntryType": "Oem",
+            "EventId": "a2d49f18-28f6-444d-0240-43c2f1d15472",
+            "EventTimestamp": "2024-08-11T23:26:35Z",
+            "Links": {
+                "OriginOfCondition": {
+                    "@odata.id": "/redfish/v1/Chassis/1/NetworkAdapters/DE07A000/Ports/1"
+                }
+            },
+            "MessageArgs": [
+                "DE07A000",
+                "1",
+                "all"
+            ],
+            "MessageId": "NetworkDevice.1.0.ConnectionEstablished",
+            "Name": "Event",
+            "OemRecordFormat": "Hpe-Event",
+            "Severity": "OK"
+        },
+        {
+            "@odata.context": "/redfish/v1/$metadata#LogEntry.LogEntry",
+            "@odata.id": "/redfish/v1/Systems/1/LogServices/Event/Entries/112",
+            "@odata.type": "#LogEntry.v1_11_0.LogEntry",
+            "Id": "112",
+            "Created": "2024-08-11T23:26:41Z",
+            "EntryType": "Oem",
+            "EventId": "726ee904-e652-6714-7062-125e2ec5e5cb",
+            "EventTimestamp": "2024-08-11T23:26:41Z",
+            "Links": {
+                "OriginOfCondition": {
+                    "@odata.id": "/redfish/v1/Systems/1"
+                }
+            },
+            "MessageArgs": [
+                "NoAMS",
+                "vMainDeviceDiscoveryComplete",
+                "Busy"
+            ],
+            "MessageId": "iLOResourceEvents.1.3.DeviceDiscoveryStatusV2",
+            "Name": "Event",
+            "OemRecordFormat": "Hpe-Event",
+            "Severity": "OK"
+        },
+        {
+            "@odata.context": "/redfish/v1/$metadata#LogEntry.LogEntry",
+            "@odata.id": "/redfish/v1/Systems/1/LogServices/Event/Entries/113",
+            "@odata.type": "#LogEntry.v1_11_0.LogEntry",
+            "Id": "113",
+            "Created": "2024-08-11T23:26:42Z",
+            "EntryType": "Oem",
+            "EventId": "0c92bb9b-1b2a-de57-4ef2-4942d70beb54",
+            "EventTimestamp": "2024-08-11T23:26:42Z",
+            "Links": {
+                "OriginOfCondition": {
+                    "@odata.id": "/redfish/v1/Chassis/1/NetworkAdapters//Ports/0"
+                }
+            },
+            "MessageArgs": [
+                "BCM 57504 10/25GbE 4p SFP28 OCP3 Adptr",
+                "1",
+                "21"
+            ],
+            "MessageId": "NetworkDevice.1.0.ConnectionEstablished",
+            "Name": "Event",
+            "OemRecordFormat": "Hpe-Event",
+            "Severity": "OK"
+        },
+        {
+            "@odata.context": "/redfish/v1/$metadata#LogEntry.LogEntry",
+            "@odata.id": "/redfish/v1/Systems/1/LogServices/Event/Entries/114",
+            "@odata.type": "#LogEntry.v1_11_0.LogEntry",
+            "Id": "114",
+            "Created": "2024-08-11T23:26:42Z",
+            "EntryType": "Oem",
+            "EventId": "6708453e-c6f4-ca55-5626-7c8a379072fd",
+            "EventTimestamp": "2024-08-11T23:26:42Z",
+            "Links": {
+                "OriginOfCondition": {
+                    "@odata.id": "/redfish/v1/Chassis/1/NetworkAdapters//Ports/0"
+                }
+            },
+            "MessageArgs": [
+                "Intel(R) Eth E810-XXVDA4T",
+                "1",
+                "3"
+            ],
+            "MessageId": "NetworkDevice.1.0.ConnectionEstablished",
+            "Name": "Event",
+            "OemRecordFormat": "Hpe-Event",
+            "Severity": "OK"
+        },
+        {
+            "@odata.context": "/redfish/v1/$metadata#LogEntry.LogEntry",
+            "@odata.id": "/redfish/v1/Systems/1/LogServices/Event/Entries/115",
+            "@odata.type": "#LogEntry.v1_11_0.LogEntry",
+            "Id": "115",
+            "Created": "2024-08-11T23:26:44Z",
+            "EntryType": "Oem",
+            "EventId": "77f72f07-8ab3-68d2-eb9a-ebd8649c7a00",
+            "EventTimestamp": "2024-08-11T23:26:44Z",
+            "Links": {
+                "OriginOfCondition": {
+                    "@odata.id": "/redfish/v1/Systems/1"
+                }
+            },
+            "MessageArgs": [
+                "OK",
+                "OK",
+                "Redundant",
+                "OK",
+                "OK",
+                "OK",
+                "OK",
+                "False",
+                "OK",
+                "OK",
+                "OK"
+            ],
+            "MessageId": "iLOResourceEvents.1.3.AggregateHealthStatusChange",
+            "Name": "Event",
+            "OemRecordFormat": "Hpe-Event",
+            "Severity": "OK"
+        },
+        {
+            "@odata.context": "/redfish/v1/$metadata#LogEntry.LogEntry",
+            "@odata.id": "/redfish/v1/Systems/1/LogServices/Event/Entries/116",
+            "@odata.type": "#LogEntry.v1_11_0.LogEntry",
+            "Id": "116",
+            "Created": "2024-08-11T23:26:44Z",
+            "EntryType": "Oem",
+            "EventId": "d3f5bd2d-35ed-3b46-ee19-0c88c8860e10",
+            "EventTimestamp": "2024-08-11T23:26:44Z",
+            "Links": {
+                "OriginOfCondition": {
+                    "@odata.id": "/redfish/v1/Systems/1"
+                }
+            },
+            "MessageId": "iLOResourceEvents.1.3.NetworkHealthOk",
+            "Name": "Event",
+            "OemRecordFormat": "Hpe-Event",
+            "Severity": "OK"
+        },
+        {
+            "@odata.context": "/redfish/v1/$metadata#LogEntry.LogEntry",
+            "@odata.id": "/redfish/v1/Systems/1/LogServices/Event/Entries/117",
+            "@odata.type": "#LogEntry.v1_11_0.LogEntry",
+            "Id": "117",
+            "Created": "2024-08-11T23:28:45Z",
+            "EntryType": "Oem",
+            "EventId": "70731336-20b0-cd9e-0218-d02518b7fccd",
+            "EventTimestamp": "2024-08-11T23:28:45Z",
+            "Links": {
+                "OriginOfCondition": {
+                    "@odata.id": "/redfish/v1/Systems/1"
+                }
+            },
+            "MessageArgs": [
+                "NoAMS",
+                "vMainDeviceDiscoveryComplete",
+                "Busy"
+            ],
+            "MessageId": "iLOResourceEvents.1.3.DeviceDiscoveryStatusV2",
+            "Name": "Event",
+            "OemRecordFormat": "Hpe-Event",
+            "Severity": "OK"
+        },
+        {
+            "@odata.context": "/redfish/v1/$metadata#LogEntry.LogEntry",
+            "@odata.id": "/redfish/v1/Systems/1/LogServices/Event/Entries/118",
+            "@odata.type": "#LogEntry.v1_11_0.LogEntry",
+            "Id": "118",
+            "Created": "2024-08-11T23:28:45Z",
+            "EntryType": "Oem",
+            "EventId": "05807215-5b59-da22-f46f-8245b9b365b7",
+            "EventTimestamp": "2024-08-11T23:28:45Z",
+            "Links": {
+                "OriginOfCondition": {
+                    "@odata.id": "/redfish/v1/Systems/1"
+                }
+            },
+            "MessageId": "iLOEvents.6.7.ServerFirmwareInventoryComplete",
+            "Name": "Event",
+            "OemRecordFormat": "Hpe-Event",
+            "Severity": "OK"
+        }
+    ],
+    "Members@odata.count": 118
+}

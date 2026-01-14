@@ -1,0 +1,31 @@
+{
+    "@odata.context": "/redfish/v1/$metadata#HpeiLOFederationPeers.HpeiLOFederationPeers",
+    "@odata.etag": "W/\"3014082F\"",
+    "@odata.id": "/redfish/v1/Managers/1/FederationPeers/latest",
+    "@odata.type": "#HpeiLOFederationPeers.v2_0_0.HpeiLOFederationPeers",
+    "Id": "latest",
+    "Name": "latest",
+    "Peers": [
+        {
+            "HttpErrorCode": 0,
+            "ManagerIPAddress": "10.22.29.61",
+            "Time": "2024-08-11T23:45:06Z",
+            "URL": "http://10.22.29.61:80/",
+            "UUID": "09c169b2-1343-5f24-b35e-612ff6749e45"
+        },
+        {
+            "HttpErrorCode": 0,
+            "ManagerIPAddress": "10.22.29.6",
+            "Time": "2024-08-11T23:52:59Z",
+            "URL": "http://10.22.29.6:80/",
+            "UUID": "54085746-8923-5462-85c1-5dc651590822"
+        },
+        {
+            "HttpErrorCode": 0,
+            "ManagerIPAddress": "10.22.29.51",
+            "Time": "2024-08-11T23:53:49Z",
+            "URL": "http://10.22.29.51:80/",
+            "UUID": "f8550e5b-a455-5987-b8a8-ce72393dbac2"
+        }
+    ]
+}

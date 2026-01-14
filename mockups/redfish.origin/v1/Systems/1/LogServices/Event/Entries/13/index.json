@@ -1,0 +1,25 @@
+{
+    "@odata.context": "/redfish/v1/$metadata#LogEntry.LogEntry",
+    "@odata.etag": "W/\"DE71FAD1\"",
+    "@odata.id": "/redfish/v1/Systems/1/LogServices/Event/Entries/13",
+    "@odata.type": "#LogEntry.v1_11_0.LogEntry",
+    "Id": "13",
+    "Created": "2024-08-07T04:38:18Z",
+    "EntryType": "Oem",
+    "EventId": "4d6b58ca-d9a3-fc17-bfff-ee8fb696143e",
+    "EventTimestamp": "2024-08-07T04:38:18Z",
+    "Links": {
+        "OriginOfCondition": {
+            "@odata.id": "/redfish/v1/Managers/1/SecurityService/SecurityDashboard/SecurityParams/10"
+        }
+    },
+    "MessageArgs": [
+        "OK",
+        "Enabled",
+        "False"
+    ],
+    "MessageId": "iLOSecurityEvents.6.1.GlobalComponentIntegrityAtOK",
+    "Name": "Event",
+    "OemRecordFormat": "Hpe-Event",
+    "Severity": "OK"
+}

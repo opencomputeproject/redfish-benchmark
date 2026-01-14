@@ -1,0 +1,13 @@
+{
+    "@odata.context": "/redfish/v1/$metadata#HpeiLOSecurityParam.HpeiLOSecurityParam",
+    "@odata.etag": "W/\"A3A6BF43\"",
+    "@odata.id": "/redfish/v1/Managers/1/SecurityService/SecurityDashboard/SecurityParams/0",
+    "@odata.type": "#HpeiLOSecurityParam.v1_1_0.HpeiLOSecurityParam",
+    "Id": "0",
+    "Description": "The server Security Override Switch (system maintenance switch) is enabled. In this configuration, iLO login authentication is disabled.",
+    "Ignore": false,
+    "Name": "Security Override Switch",
+    "RecommendedAction": "Access the server motherboard and enable the iLO security setting on the system maintenance switch.",
+    "SecurityStatus": "Risk",
+    "State": "On"
+}

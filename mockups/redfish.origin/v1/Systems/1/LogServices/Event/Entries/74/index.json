@@ -1,0 +1,20 @@
+{
+    "@odata.context": "/redfish/v1/$metadata#LogEntry.LogEntry",
+    "@odata.etag": "W/\"1A0EAF88\"",
+    "@odata.id": "/redfish/v1/Systems/1/LogServices/Event/Entries/74",
+    "@odata.type": "#LogEntry.v1_11_0.LogEntry",
+    "Id": "74",
+    "Created": "2024-08-07T05:00:19Z",
+    "EntryType": "Oem",
+    "EventId": "f6cf2e46-195f-6717-613d-cb17e34f823e",
+    "EventTimestamp": "2024-08-07T05:00:19Z",
+    "Links": {
+        "OriginOfCondition": {
+            "@odata.id": "/redfish/v1/Managers/1"
+        }
+    },
+    "MessageId": "iLOEvents.6.7.RefreshSystemInventory",
+    "Name": "Event",
+    "OemRecordFormat": "Hpe-Event",
+    "Severity": "OK"
+}

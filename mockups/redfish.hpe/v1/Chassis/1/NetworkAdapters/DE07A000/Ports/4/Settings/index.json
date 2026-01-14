@@ -1,0 +1,12 @@
+{
+    "@odata.context": "/redfish/v1/$metadata#Port.Port",
+    "@odata.type": "#Port.v1_6_0.Port",
+    "@odata.id": "/redfish/v1/Chassis/1/NetworkAdapters/DE07A000/Ports/4/Settings",
+    "@odata.etag": "W/\"06A93D2F\"",
+    "Id": "4",
+    "Name": "Ethernet Port 4 Current Settings",
+    "Ethernet": {
+        "WakeOnLANEnabled": true,
+        "LLDPEnabled": true
+    }
+}

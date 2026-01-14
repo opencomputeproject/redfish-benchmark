@@ -1,0 +1,529 @@
+diff --git a/benchmark/worker/main.go b/benchmark/worker/main.go
+index 45893d7b..b98f4c3b 100644
+--- a/benchmark/worker/main.go
++++ b/benchmark/worker/main.go
+@@ -53,7 +53,7 @@ var (
+ type byteBufCodec struct {
+ }
+ 
+-func (byteBufCodec) Marshal(v any) ([]byte, error) {
++func (byteBufCodec) Marshal(ctx context.Context, v any) ([]byte, error) {
+ 	b, ok := v.(*[]byte)
+ 	if !ok {
+ 		return nil, fmt.Errorf("failed to marshal: %v is not type of *[]byte", v)
+@@ -61,7 +61,7 @@ func (byteBufCodec) Marshal(v any) ([]byte, error) {
+ 	return *b, nil
+ }
+ 
+-func (byteBufCodec) Unmarshal(data []byte, v any) error {
++func (byteBufCodec) Unmarshal(ctx context.Context, data []byte, v any) error {
+ 	b, ok := v.(*[]byte)
+ 	if !ok {
+ 		return fmt.Errorf("failed to marshal: %v is not type of *[]byte", v)
+diff --git a/codec.go b/codec.go
+index 959c2f99..671ed245 100644
+--- a/codec.go
++++ b/codec.go
+@@ -19,6 +19,8 @@
+ package grpc
+ 
+ import (
++	"context"
++
+ 	"google.golang.org/grpc/encoding"
+ 	_ "google.golang.org/grpc/encoding/proto" // to register the Codec for "proto"
+ 	"google.golang.org/grpc/mem"
+@@ -29,8 +31,8 @@ import (
+ // implementations. The omitted Name function is only needed for the register in
+ // the encoding package and is not part of the core functionality.
+ type baseCodec interface {
+-	Marshal(v any) (mem.BufferSlice, error)
+-	Unmarshal(data mem.BufferSlice, v any) error
++	Marshal(ctx context.Context, v any) (mem.BufferSlice, error)
++	Unmarshal(ctx context.Context, data mem.BufferSlice, v any) error
+ }
+ 
+ // getCodec returns an encoding.CodecV2 for the codec of the given name (if
+@@ -61,21 +63,21 @@ var _ baseCodec = codecV0Bridge{}
+ 
+ type codecV0Bridge struct {
+ 	codec interface {
+-		Marshal(v any) ([]byte, error)
+-		Unmarshal(data []byte, v any) error
++		Marshal(ctx context.Context, v any) ([]byte, error)
++		Unmarshal(ctx context.Context, data []byte, v any) error
+ 	}
+ }
+ 
+-func (c codecV0Bridge) Marshal(v any) (mem.BufferSlice, error) {
+-	data, err := c.codec.Marshal(v)
++func (c codecV0Bridge) Marshal(ctx context.Context, v any) (mem.BufferSlice, error) {
++	data, err := c.codec.Marshal(ctx, v)
+ 	if err != nil {
+ 		return nil, err
+ 	}
+ 	return mem.BufferSlice{mem.SliceBuffer(data)}, nil
+ }
+ 
+-func (c codecV0Bridge) Unmarshal(data mem.BufferSlice, v any) (err error) {
+-	return c.codec.Unmarshal(data.Materialize(), v)
++func (c codecV0Bridge) Unmarshal(ctx context.Context, data mem.BufferSlice, v any) (err error) {
++	return c.codec.Unmarshal(ctx, data.Materialize(), v)
+ }
+ 
+ var _ encoding.CodecV2 = codecV1Bridge{}
+@@ -96,9 +98,9 @@ func (c codecV1Bridge) Name() string {
+ // Deprecated: use encoding.Codec instead.
+ type Codec interface {
+ 	// Marshal returns the wire format of v.
+-	Marshal(v any) ([]byte, error)
++	Marshal(ctx context.Context, v any) ([]byte, error)
+ 	// Unmarshal parses the wire format into v.
+-	Unmarshal(data []byte, v any) error
++	Unmarshal(ctx context.Context, data []byte, v any) error
+ 	// String returns the name of the Codec implementation.  This is unused by
+ 	// gRPC.
+ 	String() string
+diff --git a/encoding/encoding.go b/encoding/encoding.go
+index 11d0ae14..04098ec4 100644
+--- a/encoding/encoding.go
++++ b/encoding/encoding.go
+@@ -26,6 +26,7 @@
+ package encoding
+ 
+ import (
++	"context"
+ 	"io"
+ 	"strings"
+ 
+@@ -85,9 +86,9 @@ func GetCompressor(name string) Compressor {
+ // methods can be called from concurrent goroutines.
+ type Codec interface {
+ 	// Marshal returns the wire format of v.
+-	Marshal(v any) ([]byte, error)
++	Marshal(ctx context.Context, v any) ([]byte, error)
+ 	// Unmarshal parses the wire format into v.
+-	Unmarshal(data []byte, v any) error
++	Unmarshal(ctx context.Context, data []byte, v any) error
+ 	// Name returns the name of the Codec implementation. The returned string
+ 	// will be used as part of content type in transmission.  The result must be
+ 	// static; the result cannot change between calls.
+diff --git a/encoding/encoding_test.go b/encoding/encoding_test.go
+index ab22429b..fa1e159e 100644
+--- a/encoding/encoding_test.go
++++ b/encoding/encoding_test.go
+@@ -91,18 +91,18 @@ type errProtoCodec struct {
+ 	decodingErr error
+ }
+ 
+-func (c *errProtoCodec) Marshal(v any) (mem.BufferSlice, error) {
++func (c *errProtoCodec) Marshal(ctx context.Context, v any) (mem.BufferSlice, error) {
+ 	if c.encodingErr != nil {
+ 		return nil, c.encodingErr
+ 	}
+-	return encoding.GetCodecV2(proto.Name).Marshal(v)
++	return encoding.GetCodecV2(proto.Name).Marshal(ctx, v)
+ }
+ 
+-func (c *errProtoCodec) Unmarshal(data mem.BufferSlice, v any) error {
++func (c *errProtoCodec) Unmarshal(ctx context.Context, data mem.BufferSlice, v any) error {
+ 	if c.decodingErr != nil {
+ 		return c.decodingErr
+ 	}
+-	return encoding.GetCodecV2(proto.Name).Unmarshal(data, v)
++	return encoding.GetCodecV2(proto.Name).Unmarshal(ctx, data, v)
+ }
+ 
+ func (c *errProtoCodec) Name() string {
+@@ -266,14 +266,14 @@ type countingProtoCodec struct {
+ 	unmarshalCount int32
+ }
+ 
+-func (p *countingProtoCodec) Marshal(v any) (mem.BufferSlice, error) {
++func (p *countingProtoCodec) Marshal(ctx context.Context, v any) (mem.BufferSlice, error) {
+ 	atomic.AddInt32(&p.marshalCount, 1)
+-	return encoding.GetCodecV2(proto.Name).Marshal(v)
++	return encoding.GetCodecV2(proto.Name).Marshal(ctx, v)
+ }
+ 
+-func (p *countingProtoCodec) Unmarshal(data mem.BufferSlice, v any) error {
++func (p *countingProtoCodec) Unmarshal(ctx context.Context, data mem.BufferSlice, v any) error {
+ 	atomic.AddInt32(&p.unmarshalCount, 1)
+-	return encoding.GetCodecV2(proto.Name).Unmarshal(data, v)
++	return encoding.GetCodecV2(proto.Name).Unmarshal(ctx, data, v)
+ }
+ 
+ func (p *countingProtoCodec) Name() string {
+diff --git a/encoding/encoding_v2.go b/encoding/encoding_v2.go
+index 074c5e23..9e6becec 100644
+--- a/encoding/encoding_v2.go
++++ b/encoding/encoding_v2.go
+@@ -19,6 +19,7 @@
+ package encoding
+ 
+ import (
++	"context"
+ 	"strings"
+ 
+ 	"google.golang.org/grpc/mem"
+@@ -31,12 +32,12 @@ type CodecV2 interface {
+ 	// Marshal returns the wire format of v. The buffers in the returned
+ 	// [mem.BufferSlice] must have at least one reference each, which will be freed
+ 	// by gRPC when they are no longer needed.
+-	Marshal(v any) (out mem.BufferSlice, err error)
++	Marshal(ctx context.Context, v any) (out mem.BufferSlice, err error)
+ 	// Unmarshal parses the wire format into v. Note that data will be freed as soon
+ 	// as this function returns. If the codec wishes to guarantee access to the data
+ 	// after this function, it must take its own reference that it frees when it is
+ 	// no longer needed.
+-	Unmarshal(data mem.BufferSlice, v any) error
++	Unmarshal(ctx context.Context, data mem.BufferSlice, v any) error
+ 	// Name returns the name of the Codec implementation. The returned string
+ 	// will be used as part of content type in transmission.  The result must be
+ 	// static; the result cannot change between calls.
+diff --git a/encoding/proto/proto.go b/encoding/proto/proto.go
+index ceec319d..ea052100 100644
+--- a/encoding/proto/proto.go
++++ b/encoding/proto/proto.go
+@@ -21,6 +21,7 @@
+ package proto
+ 
+ import (
++	"context"
+ 	"fmt"
+ 
+ 	"google.golang.org/grpc/encoding"
+@@ -40,7 +41,7 @@ func init() {
+ // gRPC.
+ type codecV2 struct{}
+ 
+-func (c *codecV2) Marshal(v any) (data mem.BufferSlice, err error) {
++func (c *codecV2) Marshal(ctx context.Context, v any) (data mem.BufferSlice, err error) {
+ 	vv := messageV2Of(v)
+ 	if vv == nil {
+ 		return nil, fmt.Errorf("proto: failed to marshal, message is %T, want proto.Message", v)
+@@ -66,7 +67,7 @@ func (c *codecV2) Marshal(v any) (data mem.BufferSlice, err error) {
+ 	return data, nil
+ }
+ 
+-func (c *codecV2) Unmarshal(data mem.BufferSlice, v any) (err error) {
++func (c *codecV2) Unmarshal(ctx context.Context, data mem.BufferSlice, v any) (err error) {
+ 	vv := messageV2Of(v)
+ 	if vv == nil {
+ 		return fmt.Errorf("failed to unmarshal, message is %T, want proto.Message", v)
+diff --git a/encoding/proto/proto_benchmark_test.go b/encoding/proto/proto_benchmark_test.go
+index 58007dcb..97fdbb0f 100644
+--- a/encoding/proto/proto_benchmark_test.go
++++ b/encoding/proto/proto_benchmark_test.go
+@@ -19,6 +19,7 @@
+ package proto
+ 
+ import (
++	"context"
+ 	"fmt"
+ 	"testing"
+ 
+@@ -88,12 +89,13 @@ func benchmarkProtoCodec(codec *codecV2, protoStructs []proto.Message, pb *testi
+ }
+ 
+ func fastMarshalAndUnmarshal(codec encoding.CodecV2, protoStruct proto.Message, b *testing.B) {
+-	marshaledBytes, err := codec.Marshal(protoStruct)
++	ctx := context.Background()
++	marshaledBytes, err := codec.Marshal(ctx, protoStruct)
+ 	if err != nil {
+ 		b.Errorf("codec.Marshal(_) returned an error")
+ 	}
+ 	res := pb.Buffer{}
+-	if err := codec.Unmarshal(marshaledBytes, &res); err != nil {
++	if err := codec.Unmarshal(ctx, marshaledBytes, &res); err != nil {
+ 		b.Errorf("codec.Unmarshal(_) returned an error")
+ 	}
+ }
+diff --git a/encoding/proto/proto_test.go b/encoding/proto/proto_test.go
+index 117f3cb9..c1553191 100644
+--- a/encoding/proto/proto_test.go
++++ b/encoding/proto/proto_test.go
+@@ -20,6 +20,7 @@ package proto
+ 
+ import (
+ 	"bytes"
++	"context"
+ 	"sync"
+ 	"testing"
+ 
+@@ -32,13 +33,14 @@ import (
+ func marshalAndUnmarshal(t *testing.T, codec encoding.CodecV2, expectedBody []byte) {
+ 	p := &pb.Buffer{}
+ 	p.Body = expectedBody
++	ctx := context.Background()
+ 
+-	marshalledBytes, err := codec.Marshal(p)
++	marshalledBytes, err := codec.Marshal(ctx, p)
+ 	if err != nil {
+ 		t.Errorf("codec.Marshal(_) returned an error")
+ 	}
+ 
+-	if err := codec.Unmarshal(marshalledBytes, p); err != nil {
++	if err := codec.Unmarshal(ctx, marshalledBytes, p); err != nil {
+ 		t.Errorf("codec.Unmarshal(_) returned an error")
+ 	}
+ 
+@@ -106,19 +108,21 @@ func (s) TestStaggeredMarshalAndUnmarshalUsingSamePool(t *testing.T) {
+ 	var m1, m2 mem.BufferSlice
+ 	var err error
+ 
+-	if m1, err = codec1.Marshal(&proto1); err != nil {
++	ctx := context.Background()
++
++	if m1, err = codec1.Marshal(ctx, &proto1); err != nil {
+ 		t.Errorf("codec.Marshal(%s) failed", &proto1)
+ 	}
+ 
+-	if m2, err = codec2.Marshal(&proto2); err != nil {
++	if m2, err = codec2.Marshal(ctx, &proto2); err != nil {
+ 		t.Errorf("codec.Marshal(%s) failed", &proto2)
+ 	}
+ 
+-	if err = codec1.Unmarshal(m1, &proto1); err != nil {
++	if err = codec1.Unmarshal(ctx, m1, &proto1); err != nil {
+ 		t.Errorf("codec.Unmarshal(%v) failed", m1)
+ 	}
+ 
+-	if err = codec2.Unmarshal(m2, &proto2); err != nil {
++	if err = codec2.Unmarshal(ctx, m2, &proto2); err != nil {
+ 		t.Errorf("codec.Unmarshal(%v) failed", m2)
+ 	}
+ 
+diff --git a/preloader.go b/preloader.go
+index ee0ff969..b90d1f4a 100644
+--- a/preloader.go
++++ b/preloader.go
+@@ -55,7 +55,7 @@ func (p *PreparedMsg) Encode(s Stream, msg any) error {
+ 	}
+ 
+ 	// prepare the msg
+-	data, err := encode(rpcInfo.preloaderInfo.codec, msg)
++	data, err := encode(ctx, rpcInfo.preloaderInfo.codec, msg)
+ 	if err != nil {
+ 		return err
+ 	}
+diff --git a/rpc_util.go b/rpc_util.go
+index 47ea09f5..b7466f56 100644
+--- a/rpc_util.go
++++ b/rpc_util.go
+@@ -715,11 +715,11 @@ func (p *parser) recvMsg(maxReceiveMessageSize int) (payloadFormat, mem.BufferSl
+ // encode serializes msg and returns a buffer containing the message, or an
+ // error if it is too large to be transmitted by grpc.  If msg is nil, it
+ // generates an empty message.
+-func encode(c baseCodec, msg any) (mem.BufferSlice, error) {
++func encode(ctx context.Context, c baseCodec, msg any) (mem.BufferSlice, error) {
+ 	if msg == nil { // NOTE: typed nils will not be caught by this check
+ 		return nil, nil
+ 	}
+-	b, err := c.Marshal(msg)
++	b, err := c.Marshal(ctx, msg)
+ 	if err != nil {
+ 		return nil, status.Errorf(codes.Internal, "grpc: error while marshaling: %v", err.Error())
+ 	}
+@@ -929,7 +929,7 @@ type recvCompressor interface {
+ // For the two compressor parameters, both should not be set, but if they are,
+ // dc takes precedence over compressor.
+ // TODO(dfawley): wrap the old compressor/decompressor using the new API?
+-func recv(p *parser, c baseCodec, s recvCompressor, dc Decompressor, m any, maxReceiveMessageSize int, payInfo *payloadInfo, compressor encoding.Compressor, isServer bool) error {
++func recv(ctx context.Context, p *parser, c baseCodec, s recvCompressor, dc Decompressor, m any, maxReceiveMessageSize int, payInfo *payloadInfo, compressor encoding.Compressor, isServer bool) error {
+ 	data, err := recvAndDecompress(p, s, dc, maxReceiveMessageSize, payInfo, compressor, isServer)
+ 	if err != nil {
+ 		return err
+@@ -939,7 +939,7 @@ func recv(p *parser, c baseCodec, s recvCompressor, dc Decompressor, m any, maxR
+ 	// free the buffers.
+ 	defer data.Free()
+ 
+-	if err := c.Unmarshal(data, m); err != nil {
++	if err := c.Unmarshal(ctx, data, m); err != nil {
+ 		return status.Errorf(codes.Internal, "grpc: failed to unmarshal the received message: %v", err)
+ 	}
+ 
+diff --git a/rpc_util_test.go b/rpc_util_test.go
+index a5c5cb8b..9c6894b8 100644
+--- a/rpc_util_test.go
++++ b/rpc_util_test.go
+@@ -153,7 +153,7 @@ func (s) TestEncode(t *testing.T) {
+ 	}{
+ 		{nil, []byte{0, 0, 0, 0, 0}, []byte{}, nil},
+ 	} {
+-		data, err := encode(getCodec(protoenc.Name), test.msg)
++		data, err := encode(context.Background(), getCodec(protoenc.Name), test.msg)
+ 		if err != test.err || !bytes.Equal(data.Materialize(), test.data) {
+ 			t.Errorf("encode(_, %v) = %v, %v; want %v, %v", test.msg, data, err, test.data, test.err)
+ 			continue
+@@ -236,12 +236,12 @@ func (s) TestToRPCErr(t *testing.T) {
+ func bmEncode(b *testing.B, mSize int) {
+ 	cdc := getCodec(protoenc.Name)
+ 	msg := &perfpb.Buffer{Body: make([]byte, mSize)}
+-	encodeData, _ := encode(cdc, msg)
++	encodeData, _ := encode(context.Background(), cdc, msg)
+ 	encodedSz := int64(len(encodeData))
+ 	b.ReportAllocs()
+ 	b.ResetTimer()
+ 	for i := 0; i < b.N; i++ {
+-		encode(cdc, msg)
++		encode(context.Background(), cdc, msg)
+ 	}
+ 	b.SetBytes(encodedSz)
+ }
+diff --git a/server.go b/server.go
+index 70fe23f5..5792fcd6 100644
+--- a/server.go
++++ b/server.go
+@@ -1169,7 +1169,7 @@ func (s *Server) incrCallsFailed() {
+ }
+ 
+ func (s *Server) sendResponse(ctx context.Context, stream *transport.ServerStream, msg any, cp Compressor, opts *transport.WriteOptions, comp encoding.Compressor) error {
+-	data, err := encode(s.getCodec(stream.ContentSubtype()), msg)
++	data, err := encode(ctx, s.getCodec(stream.ContentSubtype()), msg)
+ 	if err != nil {
+ 		channelz.Error(logger, s.channelz, "grpc: server failed to encode response: ", err)
+ 		return err
+@@ -1401,7 +1401,7 @@ func (s *Server) processUnaryRPC(ctx context.Context, stream *transport.ServerSt
+ 	defer dataFree()
+ 	df := func(v any) error {
+ 		defer dataFree()
+-		if err := s.getCodec(stream.ContentSubtype()).Unmarshal(d, v); err != nil {
++		if err := s.getCodec(stream.ContentSubtype()).Unmarshal(ctx, d, v); err != nil {
+ 			return status.Errorf(codes.Internal, "grpc: error unmarshalling request: %v", err)
+ 		}
+ 
+diff --git a/stream.go b/stream.go
+index ca694892..d13d0eec 100644
+--- a/stream.go
++++ b/stream.go
+@@ -910,7 +910,7 @@ func (cs *clientStream) SendMsg(m any) (err error) {
+ 	}
+ 
+ 	// load hdr, payload, data
+-	hdr, data, payload, pf, err := prepareMsg(m, cs.codec, cs.compressorV0, cs.compressorV1, cs.cc.dopts.copts.BufferPool)
++	hdr, data, payload, pf, err := prepareMsg(cs.ctx, m, cs.codec, cs.compressorV0, cs.compressorV1, cs.cc.dopts.copts.BufferPool)
+ 	if err != nil {
+ 		return err
+ 	}
+@@ -1133,7 +1133,7 @@ func (a *csAttempt) recvMsg(m any, payInfo *payloadInfo) (err error) {
+ 		// Only initialize this state once per stream.
+ 		a.decompressorSet = true
+ 	}
+-	if err := recv(a.parser, cs.codec, a.transportStream, a.decompressorV0, m, *cs.callInfo.maxReceiveMessageSize, payInfo, a.decompressorV1, false); err != nil {
++	if err := recv(a.ctx, a.parser, cs.codec, a.transportStream, a.decompressorV0, m, *cs.callInfo.maxReceiveMessageSize, payInfo, a.decompressorV1, false); err != nil {
+ 		if err == io.EOF {
+ 			if statusErr := a.transportStream.Status().Err(); statusErr != nil {
+ 				return statusErr
+@@ -1166,7 +1166,7 @@ func (a *csAttempt) recvMsg(m any, payInfo *payloadInfo) (err error) {
+ 	}
+ 	// Special handling for non-server-stream rpcs.
+ 	// This recv expects EOF or errors, so we don't collect inPayload.
+-	if err := recv(a.parser, cs.codec, a.transportStream, a.decompressorV0, m, *cs.callInfo.maxReceiveMessageSize, nil, a.decompressorV1, false); err == io.EOF {
++	if err := recv(a.ctx, a.parser, cs.codec, a.transportStream, a.decompressorV0, m, *cs.callInfo.maxReceiveMessageSize, nil, a.decompressorV1, false); err == io.EOF {
+ 		return a.transportStream.Status().Err() // non-server streaming Recv returns nil on success
+ 	} else if err != nil {
+ 		return toRPCErr(err)
+@@ -1417,7 +1417,7 @@ func (as *addrConnStream) SendMsg(m any) (err error) {
+ 	}
+ 
+ 	// load hdr, payload, data
+-	hdr, data, payload, pf, err := prepareMsg(m, as.codec, as.sendCompressorV0, as.sendCompressorV1, as.ac.dopts.copts.BufferPool)
++	hdr, data, payload, pf, err := prepareMsg(as.ctx, m, as.codec, as.sendCompressorV0, as.sendCompressorV1, as.ac.dopts.copts.BufferPool)
+ 	if err != nil {
+ 		return err
+ 	}
+@@ -1473,7 +1473,7 @@ func (as *addrConnStream) RecvMsg(m any) (err error) {
+ 		// Only initialize this state once per stream.
+ 		as.decompressorSet = true
+ 	}
+-	if err := recv(as.parser, as.codec, as.transportStream, as.decompressorV0, m, *as.callInfo.maxReceiveMessageSize, nil, as.decompressorV1, false); err != nil {
++	if err := recv(as.ctx, as.parser, as.codec, as.transportStream, as.decompressorV0, m, *as.callInfo.maxReceiveMessageSize, nil, as.decompressorV1, false); err != nil {
+ 		if err == io.EOF {
+ 			if statusErr := as.transportStream.Status().Err(); statusErr != nil {
+ 				return statusErr
+@@ -1490,7 +1490,7 @@ func (as *addrConnStream) RecvMsg(m any) (err error) {
+ 
+ 	// Special handling for non-server-stream rpcs.
+ 	// This recv expects EOF or errors, so we don't collect inPayload.
+-	if err := recv(as.parser, as.codec, as.transportStream, as.decompressorV0, m, *as.callInfo.maxReceiveMessageSize, nil, as.decompressorV1, false); err == io.EOF {
++	if err := recv(as.ctx, as.parser, as.codec, as.transportStream, as.decompressorV0, m, *as.callInfo.maxReceiveMessageSize, nil, as.decompressorV1, false); err == io.EOF {
+ 		return as.transportStream.Status().Err() // non-server streaming Recv returns nil on success
+ 	} else if err != nil {
+ 		return toRPCErr(err)
+@@ -1685,7 +1685,7 @@ func (ss *serverStream) SendMsg(m any) (err error) {
+ 	}
+ 
+ 	// load hdr, payload, data
+-	hdr, data, payload, pf, err := prepareMsg(m, ss.codec, ss.compressorV0, ss.compressorV1, ss.p.bufferPool)
++	hdr, data, payload, pf, err := prepareMsg(ss.ctx, m, ss.codec, ss.compressorV0, ss.compressorV1, ss.p.bufferPool)
+ 	if err != nil {
+ 		return err
+ 	}
+@@ -1766,7 +1766,7 @@ func (ss *serverStream) RecvMsg(m any) (err error) {
+ 		payInfo = &payloadInfo{}
+ 		defer payInfo.free()
+ 	}
+-	if err := recv(ss.p, ss.codec, ss.s, ss.decompressorV0, m, ss.maxReceiveMessageSize, payInfo, ss.decompressorV1, true); err != nil {
++	if err := recv(ss.ctx, ss.p, ss.codec, ss.s, ss.decompressorV0, m, ss.maxReceiveMessageSize, payInfo, ss.decompressorV1, true); err != nil {
+ 		if err == io.EOF {
+ 			if len(ss.binlogs) != 0 {
+ 				chc := &binarylog.ClientHalfClose{}
+@@ -1814,13 +1814,13 @@ func MethodFromServerStream(stream ServerStream) (string, bool) {
+ // compression was made and therefore whether the payload needs to be freed in
+ // addition to the returned data. Freeing the payload if the returned boolean is
+ // false can lead to undefined behavior.
+-func prepareMsg(m any, codec baseCodec, cp Compressor, comp encoding.Compressor, pool mem.BufferPool) (hdr []byte, data, payload mem.BufferSlice, pf payloadFormat, err error) {
++func prepareMsg(ctx context.Context, m any, codec baseCodec, cp Compressor, comp encoding.Compressor, pool mem.BufferPool) (hdr []byte, data, payload mem.BufferSlice, pf payloadFormat, err error) {
+ 	if preparedMsg, ok := m.(*PreparedMsg); ok {
+ 		return preparedMsg.hdr, preparedMsg.encodedData, preparedMsg.payload, preparedMsg.pf, nil
+ 	}
+ 	// The input interface is not a prepared msg.
+ 	// Marshal and Compress the data at this point
+-	data, err = encode(codec, m)
++	data, err = encode(ctx, codec, m)
+ 	if err != nil {
+ 		return nil, nil, nil, 0, err
+ 	}
+diff --git a/xds/internal/clients/grpctransport/grpc_transport.go b/xds/internal/clients/grpctransport/grpc_transport.go
+index 2659c301..b204a725 100644
+--- a/xds/internal/clients/grpctransport/grpc_transport.go
++++ b/xds/internal/clients/grpctransport/grpc_transport.go
+@@ -215,14 +215,14 @@ func (s *stream) Recv() ([]byte, error) {
+ // in []byte form.
+ type byteCodec struct{}
+ 
+-func (c *byteCodec) Marshal(v any) ([]byte, error) {
++func (c *byteCodec) Marshal(ctx context.Context, v any) ([]byte, error) {
+ 	if b, ok := v.([]byte); ok {
+ 		return b, nil
+ 	}
+ 	return nil, fmt.Errorf("grpctransport: message is %T, but must be a []byte", v)
+ }
+ 
+-func (c *byteCodec) Unmarshal(data []byte, v any) error {
++func (c *byteCodec) Unmarshal(ctx context.Context, data []byte, v any) error {
+ 	if b, ok := v.(*[]byte); ok {
+ 		*b = data
+ 		return nil
+diff --git a/xds/internal/clients/xdsclient/test/ads_stream_flow_control_test.go b/xds/internal/clients/xdsclient/test/ads_stream_flow_control_test.go
+index fe53c76a..4a3a8711 100644
+--- a/xds/internal/clients/xdsclient/test/ads_stream_flow_control_test.go
++++ b/xds/internal/clients/xdsclient/test/ads_stream_flow_control_test.go
+@@ -163,14 +163,14 @@ func (s *stream) Recv() ([]byte, error) {
+ 
+ type byteCodec struct{}
+ 
+-func (c *byteCodec) Marshal(v any) ([]byte, error) {
++func (c *byteCodec) Marshal(ctx context.Context, v any) ([]byte, error) {
+ 	if b, ok := v.([]byte); ok {
+ 		return b, nil
+ 	}
+ 	return nil, fmt.Errorf("transport: message is %T, but must be a []byte", v)
+ }
+ 
+-func (c *byteCodec) Unmarshal(data []byte, v any) error {
++func (c *byteCodec) Unmarshal(ctx context.Context, data []byte, v any) error {
+ 	if b, ok := v.(*[]byte); ok {
+ 		*b = data
+ 		return nil

@@ -1,0 +1,20 @@
+{
+    "@odata.context": "/redfish/v1/$metadata#LogEntry.LogEntry",
+    "@odata.etag": "W/\"3678371B\"",
+    "@odata.id": "/redfish/v1/Systems/1/LogServices/Event/Entries/54",
+    "@odata.type": "#LogEntry.v1_11_0.LogEntry",
+    "Id": "54",
+    "Created": "2024-08-07T04:48:35Z",
+    "EntryType": "Oem",
+    "EventId": "245e64e3-21fb-7498-62d5-e07ecec16b99",
+    "EventTimestamp": "2024-08-07T04:48:35Z",
+    "Links": {
+        "OriginOfCondition": {
+            "@odata.id": "/redfish/v1/Systems/1"
+        }
+    },
+    "MessageId": "iLOResourceEvents.1.3.NetworkHealthOk",
+    "Name": "Event",
+    "OemRecordFormat": "Hpe-Event",
+    "Severity": "OK"
+}

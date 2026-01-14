@@ -1,0 +1,25 @@
+{
+    "@odata.context": "/redfish/v1/$metadata#HpeServerDevice.HpeServerDevice",
+    "@odata.etag": "W/\"2D8CC906\"",
+    "@odata.id": "/redfish/v1/Chassis/1/Devices/8",
+    "@odata.type": "#HpeServerDevice.v2_1_0.HpeServerDevice",
+    "Id": "8",
+    "ComponentIntegrityStatus": "Unsupported",
+    "DeviceType": "Embedded SATA Controller",
+    "FirmwareVersion": {
+        "Current": {
+            "VersionString": "N/A"
+        }
+    },
+    "Location": "Embedded Device",
+    "Manufacturer": "",
+    "Name": "Embedded SATA Controller #2",
+    "PartNumber": "",
+    "ProductPartNumber": "",
+    "ProductVersion": "",
+    "SerialNumber": "N/A",
+    "Status": {
+        "Health": null,
+        "State": null
+    }
+}

@@ -1,0 +1,21 @@
+{
+    "@odata.etag": "W/\"28BCF870\"",
+    "@odata.id": "/redfish/v1/Chassis/1/PCIeDevices/DE082000/PCIeFunctions",
+    "@odata.type": "#PCIeFunctionCollection.PCIeFunctionCollection",
+    "Members": [
+        {
+            "@odata.id": "/redfish/v1/Chassis/1/PCIeDevices/DE082000/PCIeFunctions/0"
+        },
+        {
+            "@odata.id": "/redfish/v1/Chassis/1/PCIeDevices/DE082000/PCIeFunctions/1"
+        },
+        {
+            "@odata.id": "/redfish/v1/Chassis/1/PCIeDevices/DE082000/PCIeFunctions/2"
+        },
+        {
+            "@odata.id": "/redfish/v1/Chassis/1/PCIeDevices/DE082000/PCIeFunctions/3"
+        }
+    ],
+    "Members@odata.count": 4,
+    "Name": "PCIeFunctions"
+}

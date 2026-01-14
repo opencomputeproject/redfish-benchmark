@@ -1,0 +1,4977 @@
+{
+    "@odata.context": "/redfish/v1/$metadata#HpeiLOResourceDirectory.HpeiLOResourceDirectory",
+    "@odata.etag": "W/\"EAF92555\"",
+    "@odata.id": "/redfish/v1/ResourceDirectory",
+    "@odata.type": "#HpeiLOResourceDirectory.v2_0_0.HpeiLOResourceDirectory",
+    "Id": "ResourceDirectory",
+    "Instances": [
+        {
+            "@odata.id": "/redfish/v1",
+            "@odata.type": "#ServiceRoot.v1_13_0.ServiceRoot",
+            "ETag": "W/\"7A538B98\"",
+            "HttpMethods": [
+                "GET",
+                "HEAD"
+            ]
+        },
+        {
+            "@odata.id": "/redfish/v1/Managers/1",
+            "@odata.type": "#Manager.v1_5_1.Manager",
+            "ETag": "W/\"12EFE4C1\"",
+            "HttpMethods": [
+                "GET",
+                "HEAD",
+                "POST",
+                "PATCH"
+            ]
+        },
+        {
+            "@odata.id": "/redfish/v1/Managers",
+            "@odata.type": "#ManagerCollection.ManagerCollection",
+            "ETag": "W/\"AA6D42B0\"",
+            "HttpMethods": [
+                "GET",
+                "HEAD"
+            ]
+        },
+        {
+            "@odata.id": "/redfish/v1/Managers/1/SerialInterfaces/1",
+            "@odata.type": "#SerialInterface.v1_1_7.SerialInterface",
+            "ETag": "W/\"C62A0798\"",
+            "HttpMethods": [
+                "GET",
+                "HEAD",
+                "PATCH"
+            ]
+        },
+        {
+            "@odata.id": "/redfish/v1/Managers/1/SerialInterfaces",
+            "@odata.type": "#SerialInterfaceCollection.SerialInterfaceCollection",
+            "ETag": "W/\"AA6D42B0\"",
+            "HttpMethods": [
+                "GET",
+                "HEAD"
+            ]
+        },
+        {
+            "@odata.id": "/redfish/v1/Systems/1",
+            "@odata.type": "#ComputerSystem.v1_17_0.ComputerSystem",
+            "ETag": "W/\"0F7DE6DF\"",
+            "HttpMethods": [
+                "GET",
+                "HEAD",
+                "POST",
+                "PATCH"
+            ]
+        },
+        {
+            "@odata.id": "/redfish/v1/Systems",
+            "@odata.type": "#ComputerSystemCollection.ComputerSystemCollection",
+            "ETag": "W/\"AA6D42B0\"",
+            "HttpMethods": [
+                "GET",
+                "HEAD"
+            ]
+        },
+        {
+            "@odata.id": "/redfish/v1/Chassis/1",
+            "@odata.type": "#Chassis.v1_23_0.Chassis",
+            "ETag": "W/\"B3BDB64C\"",
+            "HttpMethods": [
+                "GET",
+                "HEAD",
+                "POST",
+                "PATCH"
+            ]
+        },
+        {
+            "@odata.id": "/redfish/v1/Chassis/2",
+            "@odata.type": "#Chassis.v1_23_0.Chassis",
+            "ETag": "W/\"6C3D76DE\"",
+            "HttpMethods": [
+                "GET",
+                "HEAD",
+                "POST",
+                "PATCH"
+            ]
+        },
+        {
+            "@odata.id": "/redfish/v1/Chassis",
+            "@odata.type": "#ChassisCollection.ChassisCollection",
+            "ETag": "W/\"570254F2\"",
+            "HttpMethods": [
+                "GET",
+                "HEAD"
+            ]
+        },
+        {
+            "@odata.id": "/redfish/v1/systems/1/bios",
+            "@odata.type": "#Bios.v1_0_4.Bios",
+            "ETag": "W/\"BA232F8156300909093A3BE52D968E13\"",
+            "HttpMethods": [
+                "GET",
+                "HEAD",
+                "POST"
+            ]
+        },
+        {
+            "@odata.id": "/redfish/v1/systems/1/bios/oem/hpe/baseconfigs",
+            "@odata.type": "#HpeBaseConfigs.v2_0_0.HpeBaseConfigs",
+            "ETag": "W/\"4B89CD4705D9696969A492CD743C527A\"",
+            "HttpMethods": [
+                "GET",
+                "HEAD"
+            ]
+        },
+        {
+            "@odata.id": "/redfish/v1/systems/1/bios/oem/hpe/boot",
+            "@odata.type": "#HpeServerBootSettings.v2_0_0.HpeServerBootSettings",
+            "ETag": "W/\"DF57CE75F5102E2E2E8067837EDCF5D9\"",
+            "HttpMethods": [
+                "GET",
+                "HEAD"
+            ]
+        },
+        {
+            "@odata.id": "/redfish/v1/systems/1/bios/oem/hpe/boot/baseconfigs",
+            "@odata.type": "#HpeBaseConfigs.v2_0_0.HpeBaseConfigs",
+            "ETag": "W/\"4917AC199B189F9F9FD676D8EEB3930E\"",
+            "HttpMethods": [
+                "GET",
+                "HEAD"
+            ]
+        },
+        {
+            "@odata.id": "/redfish/v1/systems/1/bios/oem/hpe/boot/settings",
+            "@odata.type": "#HpeServerBootSettings.v2_0_0.HpeServerBootSettings",
+            "ETag": "W/\"5B75FFE6058EC2C2C2825DEEC162E38F\"",
+            "HttpMethods": [
+                "GET",
+                "HEAD",
+                "PUT",
+                "PATCH"
+            ]
+        },
+        {
+            "@odata.id": "/redfish/v1/systems/1/bios/oem/hpe/iscsi",
+            "@odata.type": "#HpeiSCSISoftwareInitiator.v2_0_0.HpeiSCSISoftwareInitiator",
+            "ETag": "W/\"33C10B8F752E3E3E3EAB15D5702025CC\"",
+            "HttpMethods": [
+                "GET",
+                "HEAD"
+            ]
+        },
+        {
+            "@odata.id": "/redfish/v1/systems/1/bios/oem/hpe/iscsi/baseconfigs",
+            "@odata.type": "#HpeBaseConfigs.v2_0_0.HpeBaseConfigs",
+            "ETag": "W/\"A857BD11E8ED262626D5E853EC015655\"",
+            "HttpMethods": [
+                "GET",
+                "HEAD"
+            ]
+        },
+        {
+            "@odata.id": "/redfish/v1/systems/1/bios/oem/hpe/iscsi/settings",
+            "@odata.type": "#HpeiSCSISoftwareInitiator.v2_0_0.HpeiSCSISoftwareInitiator",
+            "ETag": "W/\"799A62F6A45B9393932369A0EFDDA904\"",
+            "HttpMethods": [
+                "GET",
+                "HEAD",
+                "PUT",
+                "PATCH"
+            ]
+        },
+        {
+            "@odata.id": "/redfish/v1/systems/1/bios/oem/hpe/kmsconfig",
+            "@odata.type": "#HpeKmsConfig.v1_0_0.HpeKmsConfig",
+            "ETag": "W/\"8B61C715BD8FCDCDCDBA7522391F27EC\"",
+            "HttpMethods": [
+                "GET",
+                "HEAD"
+            ]
+        },
+        {
+            "@odata.id": "/redfish/v1/systems/1/bios/oem/hpe/kmsconfig/baseconfigs",
+            "@odata.type": "#HpeBaseConfigs.v2_0_0.HpeBaseConfigs",
+            "ETag": "W/\"3D9EDCC9EED28585854CD2B23D5923FC\"",
+            "HttpMethods": [
+                "GET",
+                "HEAD"
+            ]
+        },
+        {
+            "@odata.id": "/redfish/v1/systems/1/bios/oem/hpe/kmsconfig/settings",
+            "@odata.type": "#HpeKmsConfig.v1_0_0.HpeKmsConfig",
+            "ETag": "W/\"A6A5128F2F03080808E00797569D11A6\"",
+            "HttpMethods": [
+                "GET",
+                "HEAD",
+                "PUT",
+                "PATCH"
+            ]
+        },
+        {
+            "@odata.id": "/redfish/v1/systems/1/bios/oem/hpe/mappings",
+            "@odata.type": "#HpeBiosMapping.v2_0_0.HpeBiosMapping",
+            "ETag": "W/\"CFF8952265AA7F7F7F35FD091F43C705\"",
+            "HttpMethods": [
+                "GET",
+                "HEAD"
+            ]
+        },
+        {
+            "@odata.id": "/redfish/v1/systems/1/bios/oem/hpe/serverconfiglock",
+            "@odata.type": "#HpeServerConfigLock.v1_0_0.HpeServerConfigLock",
+            "ETag": "W/\"6F01AAFF9554434343B8389071A82218\"",
+            "HttpMethods": [
+                "GET",
+                "HEAD"
+            ]
+        },
+        {
+            "@odata.id": "/redfish/v1/systems/1/bios/oem/hpe/serverconfiglock/baseconfigs",
+            "@odata.type": "#HpeBaseConfigs.v2_0_0.HpeBaseConfigs",
+            "ETag": "W/\"877AAA705E4AB2B2B2AD0C4FCA24F178\"",
+            "HttpMethods": [
+                "GET",
+                "HEAD"
+            ]
+        },
+        {
+            "@odata.id": "/redfish/v1/systems/1/bios/oem/hpe/serverconfiglock/settings",
+            "@odata.type": "#HpeServerConfigLock.v1_0_0.HpeServerConfigLock",
+            "ETag": "W/\"05052E325E99DFDFDF57497ACD8287FC\"",
+            "HttpMethods": [
+                "GET",
+                "HEAD",
+                "PUT",
+                "PATCH"
+            ]
+        },
+        {
+            "@odata.id": "/redfish/v1/systems/1/bios/oem/hpe/tlsconfig",
+            "@odata.type": "#HpeTlsConfig.v1_0_0.HpeTlsConfig",
+            "ETag": "W/\"F48323138E3DC7C7C7F9ECC67D18ECFC\"",
+            "HttpMethods": [
+                "GET",
+                "HEAD"
+            ]
+        },
+        {
+            "@odata.id": "/redfish/v1/systems/1/bios/oem/hpe/tlsconfig/baseconfigs",
+            "@odata.type": "#HpeBaseConfigs.v2_0_0.HpeBaseConfigs",
+            "ETag": "W/\"15A6A9871F0B7777770A9160820BB027\"",
+            "HttpMethods": [
+                "GET",
+                "HEAD"
+            ]
+        },
+        {
+            "@odata.id": "/redfish/v1/systems/1/bios/oem/hpe/tlsconfig/settings",
+            "@odata.type": "#HpeTlsConfig.v1_0_0.HpeTlsConfig",
+            "ETag": "W/\"232BE31B46AC494949B10E80334FBD02\"",
+            "HttpMethods": [
+                "GET",
+                "HEAD",
+                "PUT",
+                "PATCH"
+            ]
+        },
+        {
+            "@odata.id": "/redfish/v1/systems/1/bios/settings",
+            "@odata.type": "#Bios.v1_0_4.Bios",
+            "ETag": "W/\"1B30A94A5DB365656514A06D15029F19\"",
+            "HttpMethods": [
+                "GET",
+                "HEAD",
+                "PUT",
+                "PATCH"
+            ]
+        },
+        {
+            "@odata.id": "/redfish/v1/systems/1/hpsut",
+            "@odata.type": "#SUT.v4_5_0.SUT",
+            "ETag": "568C766B",
+            "HttpMethods": [
+                "GET",
+                "HEAD",
+                "PUT",
+                "PATCH"
+            ]
+        },
+        {
+            "@odata.id": "/redfish/v1/systems/1/hpsut/settings",
+            "@odata.type": "#SUT.v4_5_0.SUT",
+            "ETag": "556A5C88",
+            "HttpMethods": [
+                "GET",
+                "HEAD",
+                "PUT",
+                "PATCH"
+            ]
+        },
+        {
+            "@odata.id": "/redfish/v1/systems/1/hpsut/systeminventory",
+            "@odata.type": "#SUTSystemInventory.v4_5_0.SUTSystemInventory",
+            "ETag": "09BD4074",
+            "HttpMethods": [
+                "GET",
+                "HEAD"
+            ]
+        },
+        {
+            "@odata.id": "/redfish/v1/systems/1/hpsut/tasksettings",
+            "@odata.type": "#SUTTaskSettings.v4_5_0.SUTTaskSettings",
+            "ETag": "4C8C41CC",
+            "HttpMethods": [
+                "GET",
+                "HEAD",
+                "PUT",
+                "PATCH"
+            ]
+        },
+        {
+            "@odata.id": "/redfish/v1/AccountService/Accounts/1",
+            "@odata.type": "#ManagerAccount.v1_3_0.ManagerAccount",
+            "ETag": "W/\"226E6C7B\"",
+            "HttpMethods": [
+                "GET",
+                "HEAD",
+                "PATCH",
+                "DELETE"
+            ]
+        },
+        {
+            "@odata.id": "/redfish/v1/AccountService/Accounts",
+            "@odata.type": "#ManagerAccountCollection.ManagerAccountCollection",
+            "ETag": "W/\"AA6D42B0\"",
+            "HttpMethods": [
+                "GET",
+                "HEAD",
+                "POST"
+            ]
+        },
+        {
+            "@odata.id": "/redfish/v1/AccountService",
+            "@odata.type": "#AccountService.v1_5_0.AccountService",
+            "ETag": "W/\"A20F171A\"",
+            "HttpMethods": [
+                "GET",
+                "HEAD",
+                "POST",
+                "PATCH"
+            ]
+        },
+        {
+            "@odata.id": "/redfish/v1/AccountService/UserCertificateMapping/1",
+            "@odata.type": "#HpeiLOAccountCertificateMap.v1_0_1.HpeiLOAccountCertificateMap",
+            "ETag": "W/\"A643C195\"",
+            "HttpMethods": [
+                "GET",
+                "HEAD",
+                "POST",
+                "DELETE"
+            ]
+        },
+        {
+            "@odata.id": "/redfish/v1/AccountService/UserCertificateMapping",
+            "@odata.type": "#HpeiLOAccountCertificateMapCollection.HpeiLOAccountCertificateMapCollection",
+            "ETag": "W/\"AA6D42B0\"",
+            "HttpMethods": [
+                "GET",
+                "HEAD",
+                "POST"
+            ]
+        },
+        {
+            "@odata.id": "/redfish/v1/AccountService/DirectoryTest",
+            "@odata.type": "#HpeDirectoryTest.v1_0_0.HpeDirectoryTest",
+            "ETag": "W/\"6B3F28F1\"",
+            "HttpMethods": [
+                "GET",
+                "HEAD",
+                "POST"
+            ]
+        },
+        {
+            "@odata.id": "/redfish/v1/AccountService/Roles/Administrator",
+            "@odata.type": "#Role.v1_2_1.Role",
+            "ETag": "W/\"43F79628\"",
+            "HttpMethods": [
+                "GET",
+                "HEAD",
+                "PATCH"
+            ]
+        },
+        {
+            "@odata.id": "/redfish/v1/AccountService/Roles/Operator",
+            "@odata.type": "#Role.v1_2_1.Role",
+            "ETag": "W/\"43F79628\"",
+            "HttpMethods": [
+                "GET",
+                "HEAD",
+                "PATCH"
+            ]
+        },
+        {
+            "@odata.id": "/redfish/v1/AccountService/Roles/ReadOnly",
+            "@odata.type": "#Role.v1_2_1.Role",
+            "ETag": "W/\"23C5CB60\"",
+            "HttpMethods": [
+                "GET",
+                "HEAD",
+                "PATCH"
+            ]
+        },
+        {
+            "@odata.id": "/redfish/v1/AccountService/Roles/dirgroup9d4546a03a03bb977c03086a",
+            "@odata.type": "#Role.v1_2_1.Role",
+            "ETag": "W/\"FD9B3B57\"",
+            "HttpMethods": [
+                "GET",
+                "HEAD",
+                "PATCH"
+            ]
+        },
+        {
+            "@odata.id": "/redfish/v1/AccountService/Roles/dirgroupb3d8954f6ebbe735764e9f7c",
+            "@odata.type": "#Role.v1_2_1.Role",
+            "ETag": "W/\"CA2960BF\"",
+            "HttpMethods": [
+                "GET",
+                "HEAD",
+                "PATCH"
+            ]
+        },
+        {
+            "@odata.id": "/redfish/v1/AccountService/Roles",
+            "@odata.type": "#RoleCollection.RoleCollection",
+            "ETag": "W/\"08A22FCA\"",
+            "HttpMethods": [
+                "GET",
+                "HEAD"
+            ]
+        },
+        {
+            "@odata.id": "/redfish/v1/AccountService/ExternalAccountProviders/LDAP/Certificates",
+            "@odata.type": "#CertificateCollection.CertificateCollection",
+            "ETag": "W/\"75983E8D\"",
+            "HttpMethods": [
+                "GET",
+                "HEAD",
+                "POST"
+            ]
+        },
+        {
+            "@odata.id": "/redfish/v1/SessionService/Sessions/%255bnone%255d0000000066b945d002d0e56",
+            "@odata.type": "#Session.v1_0_0.Session",
+            "ETag": "W/\"55F86497\"",
+            "HttpMethods": [
+                "GET",
+                "HEAD",
+                "DELETE"
+            ]
+        },
+        {
+            "@odata.id": "/redfish/v1/SessionService/Sessions/%255bnone%255d0000000066b947eb2000000",
+            "@odata.type": "#Session.v1_0_0.Session",
+            "ETag": "W/\"FB076D13\"",
+            "HttpMethods": [
+                "GET",
+                "HEAD",
+                "DELETE"
+            ]
+        },
+        {
+            "@odata.id": "/redfish/v1/SessionService/Sessions/%255bnone%255d0000000066b94e4be418937",
+            "@odata.type": "#Session.v1_0_0.Session",
+            "ETag": "W/\"82D6BA69\"",
+            "HttpMethods": [
+                "GET",
+                "HEAD",
+                "DELETE"
+            ]
+        },
+        {
+            "@odata.id": "/redfish/v1/SessionService/Sessions0000000066b94ee6389374b",
+            "@odata.type": "#Session.v1_0_0.Session",
+            "ETag": "W/\"FB496A39\"",
+            "HttpMethods": [
+                "GET",
+                "HEAD",
+                "DELETE"
+            ]
+        },
+        {
+            "@odata.id": "/redfish/v1/SessionService/Sessions",
+            "@odata.type": "#SessionCollection.SessionCollection",
+            "ETag": "W/\"E00520D7\"",
+            "HttpMethods": [
+                "GET",
+                "HEAD",
+                "POST"
+            ]
+        },
+        {
+            "@odata.id": "/redfish/v1/SessionService",
+            "@odata.type": "#SessionService.v1_0_0.SessionService",
+            "ETag": "W/\"1E589C55\"",
+            "HttpMethods": [
+                "GET",
+                "HEAD",
+                "PATCH"
+            ]
+        },
+        {
+            "@odata.id": "/redfish/v1/Managers/1/EthernetInterfaces/1",
+            "@odata.type": "#EthernetInterface.v1_4_1.EthernetInterface",
+            "ETag": "W/\"AB953AF6\"",
+            "HttpMethods": [
+                "GET",
+                "HEAD",
+                "PATCH"
+            ]
+        },
+        {
+            "@odata.id": "/redfish/v1/Managers/1/EthernetInterfaces/2",
+            "@odata.type": "#EthernetInterface.v1_4_1.EthernetInterface",
+            "ETag": "W/\"476FD8ED\"",
+            "HttpMethods": [
+                "GET",
+                "HEAD",
+                "PATCH"
+            ]
+        },
+        {
+            "@odata.id": "/redfish/v1/Managers/1/EthernetInterfaces/3",
+            "@odata.type": "#EthernetInterface.v1_4_1.EthernetInterface",
+            "ETag": "W/\"574A9F3A\"",
+            "HttpMethods": [
+                "GET",
+                "HEAD",
+                "PATCH"
+            ]
+        },
+        {
+            "@odata.id": "/redfish/v1/Managers/1/EthernetInterfaces",
+            "@odata.type": "#EthernetInterfaceCollection.EthernetInterfaceCollection",
+            "ETag": "W/\"E589C4BF\"",
+            "HttpMethods": [
+                "GET",
+                "HEAD"
+            ]
+        },
+        {
+            "@odata.id": "/redfish/v1/Managers/1/NetworkProtocol",
+            "@odata.type": "#ManagerNetworkProtocol.v1_0_0.ManagerNetworkProtocol",
+            "ETag": "W/\"774C0C77\"",
+            "HttpMethods": [
+                "GET",
+                "HEAD",
+                "POST",
+                "PATCH"
+            ]
+        },
+        {
+            "@odata.id": "/redfish/v1/Managers/1/DateTime",
+            "@odata.type": "#HpeiLODateTime.v2_0_0.HpeiLODateTime",
+            "ETag": "W/\"C12C2A02\"",
+            "HttpMethods": [
+                "GET",
+                "HEAD",
+                "PATCH"
+            ]
+        },
+        {
+            "@odata.id": "/redfish/v1/Managers/1/LicenseService/1",
+            "@odata.type": "#HpeiLOLicense.v2_3_0.HpeiLOLicense",
+            "ETag": "W/\"D707CED5\"",
+            "HttpMethods": [
+                "GET",
+                "HEAD",
+                "DELETE"
+            ]
+        },
+        {
+            "@odata.id": "/redfish/v1/Managers/1/LicenseService",
+            "@odata.type": "#HpeiLOLicenseCollection.HpeiLOLicenseCollection",
+            "ETag": "W/\"AA6D42B0\"",
+            "HttpMethods": [
+                "GET",
+                "HEAD",
+                "POST"
+            ]
+        },
+        {
+            "@odata.id": "/redfish/v1/Chassis/1/Thermal",
+            "@odata.type": "#Thermal.v1_7_1.Thermal",
+            "ETag": "W/\"793416E1\"",
+            "HttpMethods": [
+                "GET",
+                "HEAD",
+                "POST",
+                "PATCH"
+            ]
+        },
+        {
+            "@odata.id": "/redfish/v1/Chassis/1/ThermalSubsystem",
+            "@odata.type": "#ThermalSubsystem.v1_3_1.ThermalSubsystem",
+            "ETag": "W/\"DA6B8055\"",
+            "HttpMethods": [
+                "GET",
+                "HEAD",
+                "POST",
+                "PATCH"
+            ]
+        },
+        {
+            "@odata.id": "/redfish/v1/Chassis/1/ThermalSubsystem/ThermalMetrics",
+            "@odata.type": "#ThermalMetrics.v1_3_1.ThermalMetrics",
+            "ETag": "W/\"48AF9A58\"",
+            "HttpMethods": [
+                "GET",
+                "HEAD",
+                "POST",
+                "PATCH"
+            ]
+        },
+        {
+            "@odata.id": "/redfish/v1/Chassis/1/Power/FederatedGroupCapping",
+            "@odata.type": "#HpeiLOFederatedGroupCapping.v2_0_0.HpeiLOFederatedGroupCapping",
+            "ETag": "W/\"7B7563DA\"",
+            "HttpMethods": [
+                "GET",
+                "HEAD",
+                "PATCH"
+            ]
+        },
+        {
+            "@odata.id": "/redfish/v1/Chassis/1/Power",
+            "@odata.type": "#Power.v1_7_1.Power",
+            "ETag": "W/\"ACFC6724\"",
+            "HttpMethods": [
+                "GET",
+                "HEAD",
+                "PATCH"
+            ]
+        },
+        {
+            "@odata.id": "/redfish/v1/Chassis/1/Power/FastPowerMeter",
+            "@odata.type": "#HpePowerMeter.v2_0_1.HpePowerMeter",
+            "ETag": "W/\"3C585596\"",
+            "HttpMethods": [
+                "GET",
+                "HEAD"
+            ]
+        },
+        {
+            "@odata.id": "/redfish/v1/Chassis/1/Power/PowerMeter",
+            "@odata.type": "#HpePowerMeter.v2_0_1.HpePowerMeter",
+            "ETag": "W/\"B11A371A\"",
+            "HttpMethods": [
+                "GET",
+                "HEAD"
+            ]
+        },
+        {
+            "@odata.id": "/redfish/v1/Chassis/1/Power/SlowPowerMeter",
+            "@odata.type": "#HpePowerMeter.v2_0_1.HpePowerMeter",
+            "ETag": "W/\"956AEB34\"",
+            "HttpMethods": [
+                "GET",
+                "HEAD"
+            ]
+        },
+        {
+            "@odata.id": "/redfish/v1/Systems/1/PCIDevices/1",
+            "@odata.type": "#HpeServerPciDevice.v2_1_0.HpeServerPciDevice",
+            "ETag": "W/\"D7AAAD5C\"",
+            "HttpMethods": [
+                "GET",
+                "HEAD"
+            ]
+        },
+        {
+            "@odata.id": "/redfish/v1/Systems/1/PCIDevices/2",
+            "@odata.type": "#HpeServerPciDevice.v2_1_0.HpeServerPciDevice",
+            "ETag": "W/\"83EE5630\"",
+            "HttpMethods": [
+                "GET",
+                "HEAD"
+            ]
+        },
+        {
+            "@odata.id": "/redfish/v1/Systems/1/PCIDevices/3",
+            "@odata.type": "#HpeServerPciDevice.v2_1_0.HpeServerPciDevice",
+            "ETag": "W/\"DA4E9417\"",
+            "HttpMethods": [
+                "GET",
+                "HEAD"
+            ]
+        },
+        {
+            "@odata.id": "/redfish/v1/Systems/1/PCIDevices/4",
+            "@odata.type": "#HpeServerPciDevice.v2_1_0.HpeServerPciDevice",
+            "ETag": "W/\"E17D6976\"",
+            "HttpMethods": [
+                "GET",
+                "HEAD"
+            ]
+        },
+        {
+            "@odata.id": "/redfish/v1/Systems/1/PCIDevices/5",
+            "@odata.type": "#HpeServerPciDevice.v2_1_0.HpeServerPciDevice",
+            "ETag": "W/\"7535EFAB\"",
+            "HttpMethods": [
+                "GET",
+                "HEAD"
+            ]
+        },
+        {
+            "@odata.id": "/redfish/v1/Systems/1/PCIDevices",
+            "@odata.type": "#HpeServerPciDeviceCollection.HpeServerPciDeviceCollection",
+            "ETag": "W/\"08A22FCA\"",
+            "HttpMethods": [
+                "GET",
+                "HEAD"
+            ]
+        },
+        {
+            "@odata.id": "/redfish/v1/Systems/1/PCISlots/1",
+            "@odata.type": "#HpeServerPCISlot.v2_2_0.HpeServerPCISlot",
+            "ETag": "W/\"414C241A\"",
+            "HttpMethods": [
+                "GET",
+                "HEAD"
+            ]
+        },
+        {
+            "@odata.id": "/redfish/v1/Systems/1/PCISlots/10",
+            "@odata.type": "#HpeServerPCISlot.v2_2_0.HpeServerPCISlot",
+            "ETag": "W/\"B62F6C5F\"",
+            "HttpMethods": [
+                "GET",
+                "HEAD"
+            ]
+        },
+        {
+            "@odata.id": "/redfish/v1/Systems/1/PCISlots/11",
+            "@odata.type": "#HpeServerPCISlot.v2_2_0.HpeServerPCISlot",
+            "ETag": "W/\"BA2AD759\"",
+            "HttpMethods": [
+                "GET",
+                "HEAD"
+            ]
+        },
+        {
+            "@odata.id": "/redfish/v1/Systems/1/PCISlots/12",
+            "@odata.type": "#HpeServerPCISlot.v2_2_0.HpeServerPCISlot",
+            "ETag": "W/\"BE29BE5B\"",
+            "HttpMethods": [
+                "GET",
+                "HEAD"
+            ]
+        },
+        {
+            "@odata.id": "/redfish/v1/Systems/1/PCISlots/13",
+            "@odata.type": "#HpeServerPCISlot.v2_2_0.HpeServerPCISlot",
+            "ETag": "W/\"A221A155\"",
+            "HttpMethods": [
+                "GET",
+                "HEAD"
+            ]
+        },
+        {
+            "@odata.id": "/redfish/v1/Systems/1/PCISlots/14",
+            "@odata.type": "#HpeServerPCISlot.v2_2_0.HpeServerPCISlot",
+            "ETag": "W/\"AC429CA5\"",
+            "HttpMethods": [
+                "GET",
+                "HEAD"
+            ]
+        },
+        {
+            "@odata.id": "/redfish/v1/Systems/1/PCISlots/15",
+            "@odata.type": "#HpeServerPCISlot.v2_2_0.HpeServerPCISlot",
+            "ETag": "W/\"AC429CA5\"",
+            "HttpMethods": [
+                "GET",
+                "HEAD"
+            ]
+        },
+        {
+            "@odata.id": "/redfish/v1/Systems/1/PCISlots/16",
+            "@odata.type": "#HpeServerPCISlot.v2_2_0.HpeServerPCISlot",
+            "ETag": "W/\"AC429CA5\"",
+            "HttpMethods": [
+                "GET",
+                "HEAD"
+            ]
+        },
+        {
+            "@odata.id": "/redfish/v1/Systems/1/PCISlots/17",
+            "@odata.type": "#HpeServerPCISlot.v2_2_0.HpeServerPCISlot",
+            "ETag": "W/\"AC429CA5\"",
+            "HttpMethods": [
+                "GET",
+                "HEAD"
+            ]
+        },
+        {
+            "@odata.id": "/redfish/v1/Systems/1/PCISlots/18",
+            "@odata.type": "#HpeServerPCISlot.v2_2_0.HpeServerPCISlot",
+            "ETag": "W/\"AC429CA5\"",
+            "HttpMethods": [
+                "GET",
+                "HEAD"
+            ]
+        },
+        {
+            "@odata.id": "/redfish/v1/Systems/1/PCISlots/19",
+            "@odata.type": "#HpeServerPCISlot.v2_2_0.HpeServerPCISlot",
+            "ETag": "W/\"AC429CA5\"",
+            "HttpMethods": [
+                "GET",
+                "HEAD"
+            ]
+        },
+        {
+            "@odata.id": "/redfish/v1/Systems/1/PCISlots/2",
+            "@odata.type": "#HpeServerPCISlot.v2_2_0.HpeServerPCISlot",
+            "ETag": "W/\"BE3ECE02\"",
+            "HttpMethods": [
+                "GET",
+                "HEAD"
+            ]
+        },
+        {
+            "@odata.id": "/redfish/v1/Systems/1/PCISlots/20",
+            "@odata.type": "#HpeServerPCISlot.v2_2_0.HpeServerPCISlot",
+            "ETag": "W/\"AC429CA5\"",
+            "HttpMethods": [
+                "GET",
+                "HEAD"
+            ]
+        },
+        {
+            "@odata.id": "/redfish/v1/Systems/1/PCISlots/21",
+            "@odata.type": "#HpeServerPCISlot.v2_2_0.HpeServerPCISlot",
+            "ETag": "W/\"AC429CA5\"",
+            "HttpMethods": [
+                "GET",
+                "HEAD"
+            ]
+        },
+        {
+            "@odata.id": "/redfish/v1/Systems/1/PCISlots/22",
+            "@odata.type": "#HpeServerPCISlot.v2_2_0.HpeServerPCISlot",
+            "ETag": "W/\"AC429CA5\"",
+            "HttpMethods": [
+                "GET",
+                "HEAD"
+            ]
+        },
+        {
+            "@odata.id": "/redfish/v1/Systems/1/PCISlots/23",
+            "@odata.type": "#HpeServerPCISlot.v2_2_0.HpeServerPCISlot",
+            "ETag": "W/\"AC429CA5\"",
+            "HttpMethods": [
+                "GET",
+                "HEAD"
+            ]
+        },
+        {
+            "@odata.id": "/redfish/v1/Systems/1/PCISlots/24",
+            "@odata.type": "#HpeServerPCISlot.v2_2_0.HpeServerPCISlot",
+            "ETag": "W/\"AC429CA5\"",
+            "HttpMethods": [
+                "GET",
+                "HEAD"
+            ]
+        },
+        {
+            "@odata.id": "/redfish/v1/Systems/1/PCISlots/25",
+            "@odata.type": "#HpeServerPCISlot.v2_2_0.HpeServerPCISlot",
+            "ETag": "W/\"AC429CA5\"",
+            "HttpMethods": [
+                "GET",
+                "HEAD"
+            ]
+        },
+        {
+            "@odata.id": "/redfish/v1/Systems/1/PCISlots/26",
+            "@odata.type": "#HpeServerPCISlot.v2_2_0.HpeServerPCISlot",
+            "ETag": "W/\"AC429CA5\"",
+            "HttpMethods": [
+                "GET",
+                "HEAD"
+            ]
+        },
+        {
+            "@odata.id": "/redfish/v1/Systems/1/PCISlots/27",
+            "@odata.type": "#HpeServerPCISlot.v2_2_0.HpeServerPCISlot",
+            "ETag": "W/\"AC429CA5\"",
+            "HttpMethods": [
+                "GET",
+                "HEAD"
+            ]
+        },
+        {
+            "@odata.id": "/redfish/v1/Systems/1/PCISlots/28",
+            "@odata.type": "#HpeServerPCISlot.v2_2_0.HpeServerPCISlot",
+            "ETag": "W/\"AC429CA5\"",
+            "HttpMethods": [
+                "GET",
+                "HEAD"
+            ]
+        },
+        {
+            "@odata.id": "/redfish/v1/Systems/1/PCISlots/29",
+            "@odata.type": "#HpeServerPCISlot.v2_2_0.HpeServerPCISlot",
+            "ETag": "W/\"AC429CA5\"",
+            "HttpMethods": [
+                "GET",
+                "HEAD"
+            ]
+        },
+        {
+            "@odata.id": "/redfish/v1/Systems/1/PCISlots/3",
+            "@odata.type": "#HpeServerPCISlot.v2_2_0.HpeServerPCISlot",
+            "ETag": "W/\"F76D89A6\"",
+            "HttpMethods": [
+                "GET",
+                "HEAD"
+            ]
+        },
+        {
+            "@odata.id": "/redfish/v1/Systems/1/PCISlots/30",
+            "@odata.type": "#HpeServerPCISlot.v2_2_0.HpeServerPCISlot",
+            "ETag": "W/\"C622E58C\"",
+            "HttpMethods": [
+                "GET",
+                "HEAD"
+            ]
+        },
+        {
+            "@odata.id": "/redfish/v1/Systems/1/PCISlots/31",
+            "@odata.type": "#HpeServerPCISlot.v2_2_0.HpeServerPCISlot",
+            "ETag": "W/\"05725FA4\"",
+            "HttpMethods": [
+                "GET",
+                "HEAD"
+            ]
+        },
+        {
+            "@odata.id": "/redfish/v1/Systems/1/PCISlots/4",
+            "@odata.type": "#HpeServerPCISlot.v2_2_0.HpeServerPCISlot",
+            "ETag": "W/\"2FCE002A\"",
+            "HttpMethods": [
+                "GET",
+                "HEAD"
+            ]
+        },
+        {
+            "@odata.id": "/redfish/v1/Systems/1/PCISlots/5",
+            "@odata.type": "#HpeServerPCISlot.v2_2_0.HpeServerPCISlot",
+            "ETag": "W/\"FFF1F9EF\"",
+            "HttpMethods": [
+                "GET",
+                "HEAD"
+            ]
+        },
+        {
+            "@odata.id": "/redfish/v1/Systems/1/PCISlots/6",
+            "@odata.type": "#HpeServerPCISlot.v2_2_0.HpeServerPCISlot",
+            "ETag": "W/\"518E153D\"",
+            "HttpMethods": [
+                "GET",
+                "HEAD"
+            ]
+        },
+        {
+            "@odata.id": "/redfish/v1/Systems/1/PCISlots/7",
+            "@odata.type": "#HpeServerPCISlot.v2_2_0.HpeServerPCISlot",
+            "ETag": "W/\"81B1ECF8\"",
+            "HttpMethods": [
+                "GET",
+                "HEAD"
+            ]
+        },
+        {
+            "@odata.id": "/redfish/v1/Systems/1/PCISlots/8",
+            "@odata.type": "#HpeServerPCISlot.v2_2_0.HpeServerPCISlot",
+            "ETag": "W/\"3A8D44FE\"",
+            "HttpMethods": [
+                "GET",
+                "HEAD"
+            ]
+        },
+        {
+            "@odata.id": "/redfish/v1/Systems/1/PCISlots/9",
+            "@odata.type": "#HpeServerPCISlot.v2_2_0.HpeServerPCISlot",
+            "ETag": "W/\"99BA9AF4\"",
+            "HttpMethods": [
+                "GET",
+                "HEAD"
+            ]
+        },
+        {
+            "@odata.id": "/redfish/v1/Systems/1/PCISlots",
+            "@odata.type": "#HpeServerPCISlotCollection.HpeServerPCISlotCollection",
+            "ETag": "W/\"65E72B5D\"",
+            "HttpMethods": [
+                "GET",
+                "HEAD"
+            ]
+        },
+        {
+            "@odata.id": "/redfish/v1/UpdateService",
+            "@odata.type": "#UpdateService.v1_2_1.UpdateService",
+            "ETag": "W/\"749361C7\"",
+            "HttpMethods": [
+                "GET",
+                "HEAD",
+                "POST",
+                "PATCH"
+            ]
+        },
+        {
+            "@odata.id": "/redfish/v1/Systems/1/SecureBoot",
+            "@odata.type": "#SecureBoot.v1_1_0.SecureBoot",
+            "ETag": "W/\"FCD9344F\"",
+            "HttpMethods": [
+                "GET",
+                "HEAD",
+                "POST",
+                "PATCH"
+            ]
+        },
+        {
+            "@odata.id": "/redfish/v1/Systems/1/SecureBoot/SecureBootDatabases/KEK",
+            "@odata.type": "#SecureBootDatabase.v1_0_0.SecureBootDatabase",
+            "ETag": "W/\"A80232AC\"",
+            "HttpMethods": [
+                "GET",
+                "HEAD",
+                "POST"
+            ]
+        },
+        {
+            "@odata.id": "/redfish/v1/Systems/1/SecureBoot/SecureBootDatabases/KEKDefault",
+            "@odata.type": "#SecureBootDatabase.v1_0_0.SecureBootDatabase",
+            "ETag": "W/\"E012E85E\"",
+            "HttpMethods": [
+                "GET",
+                "HEAD",
+                "POST"
+            ]
+        },
+        {
+            "@odata.id": "/redfish/v1/Systems/1/SecureBoot/SecureBootDatabases/PK",
+            "@odata.type": "#SecureBootDatabase.v1_0_0.SecureBootDatabase",
+            "ETag": "W/\"A80232AC\"",
+            "HttpMethods": [
+                "GET",
+                "HEAD",
+                "POST"
+            ]
+        },
+        {
+            "@odata.id": "/redfish/v1/Systems/1/SecureBoot/SecureBootDatabases/PKDefault",
+            "@odata.type": "#SecureBootDatabase.v1_0_0.SecureBootDatabase",
+            "ETag": "W/\"E012E85E\"",
+            "HttpMethods": [
+                "GET",
+                "HEAD",
+                "POST"
+            ]
+        },
+        {
+            "@odata.id": "/redfish/v1/Systems/1/SecureBoot/SecureBootDatabases/db",
+            "@odata.type": "#SecureBootDatabase.v1_0_0.SecureBootDatabase",
+            "ETag": "W/\"38361AFA\"",
+            "HttpMethods": [
+                "GET",
+                "HEAD",
+                "POST"
+            ]
+        },
+        {
+            "@odata.id": "/redfish/v1/Systems/1/SecureBoot/SecureBootDatabases/dbDefault",
+            "@odata.type": "#SecureBootDatabase.v1_0_0.SecureBootDatabase",
+            "ETag": "W/\"1A207641\"",
+            "HttpMethods": [
+                "GET",
+                "HEAD",
+                "POST"
+            ]
+        },
+        {
+            "@odata.id": "/redfish/v1/Systems/1/SecureBoot/SecureBootDatabases/dbr",
+            "@odata.type": "#SecureBootDatabase.v1_0_0.SecureBootDatabase",
+            "ETag": "W/\"38361AFA\"",
+            "HttpMethods": [
+                "GET",
+                "HEAD",
+                "POST"
+            ]
+        },
+        {
+            "@odata.id": "/redfish/v1/Systems/1/SecureBoot/SecureBootDatabases/dbrDefault",
+            "@odata.type": "#SecureBootDatabase.v1_0_0.SecureBootDatabase",
+            "ETag": "W/\"1A207641\"",
+            "HttpMethods": [
+                "GET",
+                "HEAD",
+                "POST"
+            ]
+        },
+        {
+            "@odata.id": "/redfish/v1/Systems/1/SecureBoot/SecureBootDatabases/dbt",
+            "@odata.type": "#SecureBootDatabase.v1_0_0.SecureBootDatabase",
+            "ETag": "W/\"38361AFA\"",
+            "HttpMethods": [
+                "GET",
+                "HEAD",
+                "POST"
+            ]
+        },
+        {
+            "@odata.id": "/redfish/v1/Systems/1/SecureBoot/SecureBootDatabases/dbtDefault",
+            "@odata.type": "#SecureBootDatabase.v1_0_0.SecureBootDatabase",
+            "ETag": "W/\"1A207641\"",
+            "HttpMethods": [
+                "GET",
+                "HEAD",
+                "POST"
+            ]
+        },
+        {
+            "@odata.id": "/redfish/v1/Systems/1/SecureBoot/SecureBootDatabases/dbx",
+            "@odata.type": "#SecureBootDatabase.v1_0_0.SecureBootDatabase",
+            "ETag": "W/\"38361AFA\"",
+            "HttpMethods": [
+                "GET",
+                "HEAD",
+                "POST"
+            ]
+        },
+        {
+            "@odata.id": "/redfish/v1/Systems/1/SecureBoot/SecureBootDatabases/dbxDefault",
+            "@odata.type": "#SecureBootDatabase.v1_0_0.SecureBootDatabase",
+            "ETag": "W/\"1A207641\"",
+            "HttpMethods": [
+                "GET",
+                "HEAD",
+                "POST"
+            ]
+        },
+        {
+            "@odata.id": "/redfish/v1/Systems/1/SecureBoot/SecureBootDatabases",
+            "@odata.type": "#SecureBootDatabaseCollection.SecureBootDatabaseCollection",
+            "ETag": "W/\"C4D3BA70\"",
+            "HttpMethods": [
+                "GET",
+                "HEAD",
+                "PUT"
+            ]
+        },
+        {
+            "@odata.id": "/redfish/v1/Systems/1/SecureBoot/SecureBootDatabases/PKDefault/Certificates/2",
+            "@odata.type": "#Certificate.v1_6_0.Certificate",
+            "ETag": "W/\"06AC0538\"",
+            "HttpMethods": [
+                "GET",
+                "HEAD"
+            ]
+        },
+        {
+            "@odata.id": "/redfish/v1/Systems/1/SecureBoot/SecureBootDatabases/PKDefault/Certificates",
+            "@odata.type": "#CertificateCollection.CertificateCollection",
+            "ETag": "W/\"AA6D42B0\"",
+            "HttpMethods": [
+                "GET",
+                "HEAD",
+                "POST"
+            ]
+        },
+        {
+            "@odata.id": "/redfish/v1/Systems/1/SecureBoot/SecureBootDatabases/KEKDefault/Certificates/2",
+            "@odata.type": "#Certificate.v1_6_0.Certificate",
+            "ETag": "W/\"199FDAF3\"",
+            "HttpMethods": [
+                "GET",
+                "HEAD"
+            ]
+        },
+        {
+            "@odata.id": "/redfish/v1/Systems/1/SecureBoot/SecureBootDatabases/KEKDefault/Certificates/3",
+            "@odata.type": "#Certificate.v1_6_0.Certificate",
+            "ETag": "W/\"D0574F89\"",
+            "HttpMethods": [
+                "GET",
+                "HEAD"
+            ]
+        },
+        {
+            "@odata.id": "/redfish/v1/Systems/1/SecureBoot/SecureBootDatabases/KEKDefault/Certificates/4",
+            "@odata.type": "#Certificate.v1_6_0.Certificate",
+            "ETag": "W/\"199FDAF3\"",
+            "HttpMethods": [
+                "GET",
+                "HEAD"
+            ]
+        },
+        {
+            "@odata.id": "/redfish/v1/Systems/1/SecureBoot/SecureBootDatabases/KEKDefault/Certificates/5",
+            "@odata.type": "#Certificate.v1_6_0.Certificate",
+            "ETag": "W/\"D0574F89\"",
+            "HttpMethods": [
+                "GET",
+                "HEAD"
+            ]
+        },
+        {
+            "@odata.id": "/redfish/v1/Systems/1/SecureBoot/SecureBootDatabases/KEKDefault/Certificates/6",
+            "@odata.type": "#Certificate.v1_6_0.Certificate",
+            "ETag": "W/\"471BD434\"",
+            "HttpMethods": [
+                "GET",
+                "HEAD"
+            ]
+        },
+        {
+            "@odata.id": "/redfish/v1/Systems/1/SecureBoot/SecureBootDatabases/KEKDefault/Certificates",
+            "@odata.type": "#CertificateCollection.CertificateCollection",
+            "ETag": "W/\"08A22FCA\"",
+            "HttpMethods": [
+                "GET",
+                "HEAD",
+                "POST"
+            ]
+        },
+        {
+            "@odata.id": "/redfish/v1/Systems/1/SecureBoot/SecureBootDatabases/dbDefault/Certificates/10",
+            "@odata.type": "#Certificate.v1_6_0.Certificate",
+            "ETag": "W/\"E364BDBC\"",
+            "HttpMethods": [
+                "GET",
+                "HEAD"
+            ]
+        },
+        {
+            "@odata.id": "/redfish/v1/Systems/1/SecureBoot/SecureBootDatabases/dbDefault/Certificates/11",
+            "@odata.type": "#Certificate.v1_6_0.Certificate",
+            "ETag": "W/\"44D50111\"",
+            "HttpMethods": [
+                "GET",
+                "HEAD"
+            ]
+        },
+        {
+            "@odata.id": "/redfish/v1/Systems/1/SecureBoot/SecureBootDatabases/dbDefault/Certificates/2",
+            "@odata.type": "#Certificate.v1_6_0.Certificate",
+            "ETag": "W/\"8EAF2D0B\"",
+            "HttpMethods": [
+                "GET",
+                "HEAD"
+            ]
+        },
+        {
+            "@odata.id": "/redfish/v1/Systems/1/SecureBoot/SecureBootDatabases/dbDefault/Certificates/3",
+            "@odata.type": "#Certificate.v1_6_0.Certificate",
+            "ETag": "W/\"8044750B\"",
+            "HttpMethods": [
+                "GET",
+                "HEAD"
+            ]
+        },
+        {
+            "@odata.id": "/redfish/v1/Systems/1/SecureBoot/SecureBootDatabases/dbDefault/Certificates/4",
+            "@odata.type": "#Certificate.v1_6_0.Certificate",
+            "ETag": "W/\"51549074\"",
+            "HttpMethods": [
+                "GET",
+                "HEAD"
+            ]
+        },
+        {
+            "@odata.id": "/redfish/v1/Systems/1/SecureBoot/SecureBootDatabases/dbDefault/Certificates/5",
+            "@odata.type": "#Certificate.v1_6_0.Certificate",
+            "ETag": "W/\"E364BDBC\"",
+            "HttpMethods": [
+                "GET",
+                "HEAD"
+            ]
+        },
+        {
+            "@odata.id": "/redfish/v1/Systems/1/SecureBoot/SecureBootDatabases/dbDefault/Certificates/6",
+            "@odata.type": "#Certificate.v1_6_0.Certificate",
+            "ETag": "W/\"44D50111\"",
+            "HttpMethods": [
+                "GET",
+                "HEAD"
+            ]
+        },
+        {
+            "@odata.id": "/redfish/v1/Systems/1/SecureBoot/SecureBootDatabases/dbDefault/Certificates/7",
+            "@odata.type": "#Certificate.v1_6_0.Certificate",
+            "ETag": "W/\"8EAF2D0B\"",
+            "HttpMethods": [
+                "GET",
+                "HEAD"
+            ]
+        },
+        {
+            "@odata.id": "/redfish/v1/Systems/1/SecureBoot/SecureBootDatabases/dbDefault/Certificates/8",
+            "@odata.type": "#Certificate.v1_6_0.Certificate",
+            "ETag": "W/\"8044750B\"",
+            "HttpMethods": [
+                "GET",
+                "HEAD"
+            ]
+        },
+        {
+            "@odata.id": "/redfish/v1/Systems/1/SecureBoot/SecureBootDatabases/dbDefault/Certificates/9",
+            "@odata.type": "#Certificate.v1_6_0.Certificate",
+            "ETag": "W/\"51549074\"",
+            "HttpMethods": [
+                "GET",
+                "HEAD"
+            ]
+        },
+        {
+            "@odata.id": "/redfish/v1/Systems/1/SecureBoot/SecureBootDatabases/dbDefault/Certificates",
+            "@odata.type": "#CertificateCollection.CertificateCollection",
+            "ETag": "W/\"21C260DB\"",
+            "HttpMethods": [
+                "GET",
+                "HEAD",
+                "POST"
+            ]
+        },
+        {
+            "@odata.id": "/redfish/v1/Systems/1/SecureBoot/SecureBootDatabases/dbxDefault/Certificates/2",
+            "@odata.type": "#Certificate.v1_6_0.Certificate",
+            "ETag": "W/\"F25E9525\"",
+            "HttpMethods": [
+                "GET",
+                "HEAD"
+            ]
+        },
+        {
+            "@odata.id": "/redfish/v1/Systems/1/SecureBoot/SecureBootDatabases/dbxDefault/Certificates/3",
+            "@odata.type": "#Certificate.v1_6_0.Certificate",
+            "ETag": "W/\"8A957E83\"",
+            "HttpMethods": [
+                "GET",
+                "HEAD"
+            ]
+        },
+        {
+            "@odata.id": "/redfish/v1/Systems/1/SecureBoot/SecureBootDatabases/dbxDefault/Certificates/4",
+            "@odata.type": "#Certificate.v1_6_0.Certificate",
+            "ETag": "W/\"31B89ACB\"",
+            "HttpMethods": [
+                "GET",
+                "HEAD"
+            ]
+        },
+        {
+            "@odata.id": "/redfish/v1/Systems/1/SecureBoot/SecureBootDatabases/dbxDefault/Certificates/5",
+            "@odata.type": "#Certificate.v1_6_0.Certificate",
+            "ETag": "W/\"F25E9525\"",
+            "HttpMethods": [
+                "GET",
+                "HEAD"
+            ]
+        },
+        {
+            "@odata.id": "/redfish/v1/Systems/1/SecureBoot/SecureBootDatabases/dbxDefault/Certificates/6",
+            "@odata.type": "#Certificate.v1_6_0.Certificate",
+            "ETag": "W/\"8A957E83\"",
+            "HttpMethods": [
+                "GET",
+                "HEAD"
+            ]
+        },
+        {
+            "@odata.id": "/redfish/v1/Systems/1/SecureBoot/SecureBootDatabases/dbxDefault/Certificates/7",
+            "@odata.type": "#Certificate.v1_6_0.Certificate",
+            "ETag": "W/\"31B89ACB\"",
+            "HttpMethods": [
+                "GET",
+                "HEAD"
+            ]
+        },
+        {
+            "@odata.id": "/redfish/v1/Systems/1/SecureBoot/SecureBootDatabases/dbxDefault/Certificates",
+            "@odata.type": "#CertificateCollection.CertificateCollection",
+            "ETag": "W/\"D5EC731D\"",
+            "HttpMethods": [
+                "GET",
+                "HEAD",
+                "POST"
+            ]
+        },
+        {
+            "@odata.id": "/redfish/v1/Systems/1/SecureBoot/SecureBootDatabases/dbtDefault/Certificates",
+            "@odata.type": "#CertificateCollection.CertificateCollection",
+            "ETag": "W/\"75983E8D\"",
+            "HttpMethods": [
+                "GET",
+                "HEAD",
+                "POST"
+            ]
+        },
+        {
+            "@odata.id": "/redfish/v1/Systems/1/SecureBoot/SecureBootDatabases/dbrDefault/Certificates",
+            "@odata.type": "#CertificateCollection.CertificateCollection",
+            "ETag": "W/\"75983E8D\"",
+            "HttpMethods": [
+                "GET",
+                "HEAD",
+                "POST"
+            ]
+        },
+        {
+            "@odata.id": "/redfish/v1/Systems/1/SecureBoot/SecureBootDatabases/PK/Certificates/2",
+            "@odata.type": "#Certificate.v1_6_0.Certificate",
+            "ETag": "W/\"DDE725D8\"",
+            "HttpMethods": [
+                "GET",
+                "HEAD",
+                "PUT",
+                "DELETE"
+            ]
+        },
+        {
+            "@odata.id": "/redfish/v1/Systems/1/SecureBoot/SecureBootDatabases/PK/Certificates",
+            "@odata.type": "#CertificateCollection.CertificateCollection",
+            "ETag": "W/\"AA6D42B0\"",
+            "HttpMethods": [
+                "GET",
+                "HEAD",
+                "POST",
+                "PUT"
+            ]
+        },
+        {
+            "@odata.id": "/redfish/v1/Systems/1/SecureBoot/SecureBootDatabases/KEK/Certificates/2",
+            "@odata.type": "#Certificate.v1_6_0.Certificate",
+            "ETag": "W/\"C2D4FA13\"",
+            "HttpMethods": [
+                "GET",
+                "HEAD",
+                "PUT",
+                "DELETE"
+            ]
+        },
+        {
+            "@odata.id": "/redfish/v1/Systems/1/SecureBoot/SecureBootDatabases/KEK/Certificates/3",
+            "@odata.type": "#Certificate.v1_6_0.Certificate",
+            "ETag": "W/\"27E17D1D\"",
+            "HttpMethods": [
+                "GET",
+                "HEAD",
+                "PUT",
+                "DELETE"
+            ]
+        },
+        {
+            "@odata.id": "/redfish/v1/Systems/1/SecureBoot/SecureBootDatabases/KEK/Certificates/4",
+            "@odata.type": "#Certificate.v1_6_0.Certificate",
+            "ETag": "W/\"C2D4FA13\"",
+            "HttpMethods": [
+                "GET",
+                "HEAD",
+                "PUT",
+                "DELETE"
+            ]
+        },
+        {
+            "@odata.id": "/redfish/v1/Systems/1/SecureBoot/SecureBootDatabases/KEK/Certificates/5",
+            "@odata.type": "#Certificate.v1_6_0.Certificate",
+            "ETag": "W/\"27E17D1D\"",
+            "HttpMethods": [
+                "GET",
+                "HEAD",
+                "PUT",
+                "DELETE"
+            ]
+        },
+        {
+            "@odata.id": "/redfish/v1/Systems/1/SecureBoot/SecureBootDatabases/KEK/Certificates",
+            "@odata.type": "#CertificateCollection.CertificateCollection",
+            "ETag": "W/\"96E00A2C\"",
+            "HttpMethods": [
+                "GET",
+                "HEAD",
+                "POST",
+                "PUT"
+            ]
+        },
+        {
+            "@odata.id": "/redfish/v1/Systems/1/SecureBoot/SecureBootDatabases/db/Certificates/10",
+            "@odata.type": "#Certificate.v1_6_0.Certificate",
+            "ETag": "W/\"8A632B95\"",
+            "HttpMethods": [
+                "GET",
+                "HEAD",
+                "PUT",
+                "DELETE"
+            ]
+        },
+        {
+            "@odata.id": "/redfish/v1/Systems/1/SecureBoot/SecureBootDatabases/db/Certificates/11",
+            "@odata.type": "#Certificate.v1_6_0.Certificate",
+            "ETag": "W/\"2DD29738\"",
+            "HttpMethods": [
+                "GET",
+                "HEAD",
+                "PUT",
+                "DELETE"
+            ]
+        },
+        {
+            "@odata.id": "/redfish/v1/Systems/1/SecureBoot/SecureBootDatabases/db/Certificates/2",
+            "@odata.type": "#Certificate.v1_6_0.Certificate",
+            "ETag": "W/\"BD3F3064\"",
+            "HttpMethods": [
+                "GET",
+                "HEAD",
+                "PUT",
+                "DELETE"
+            ]
+        },
+        {
+            "@odata.id": "/redfish/v1/Systems/1/SecureBoot/SecureBootDatabases/db/Certificates/3",
+            "@odata.type": "#Certificate.v1_6_0.Certificate",
+            "ETag": "W/\"5B0F55EB\"",
+            "HttpMethods": [
+                "GET",
+                "HEAD",
+                "PUT",
+                "DELETE"
+            ]
+        },
+        {
+            "@odata.id": "/redfish/v1/Systems/1/SecureBoot/SecureBootDatabases/db/Certificates/4",
+            "@odata.type": "#Certificate.v1_6_0.Certificate",
+            "ETag": "W/\"A6E2A2E0\"",
+            "HttpMethods": [
+                "GET",
+                "HEAD",
+                "PUT",
+                "DELETE"
+            ]
+        },
+        {
+            "@odata.id": "/redfish/v1/Systems/1/SecureBoot/SecureBootDatabases/db/Certificates/5",
+            "@odata.type": "#Certificate.v1_6_0.Certificate",
+            "ETag": "W/\"8A632B95\"",
+            "HttpMethods": [
+                "GET",
+                "HEAD",
+                "PUT",
+                "DELETE"
+            ]
+        },
+        {
+            "@odata.id": "/redfish/v1/Systems/1/SecureBoot/SecureBootDatabases/db/Certificates/6",
+            "@odata.type": "#Certificate.v1_6_0.Certificate",
+            "ETag": "W/\"2DD29738\"",
+            "HttpMethods": [
+                "GET",
+                "HEAD",
+                "PUT",
+                "DELETE"
+            ]
+        },
+        {
+            "@odata.id": "/redfish/v1/Systems/1/SecureBoot/SecureBootDatabases/db/Certificates/7",
+            "@odata.type": "#Certificate.v1_6_0.Certificate",
+            "ETag": "W/\"BD3F3064\"",
+            "HttpMethods": [
+                "GET",
+                "HEAD",
+                "PUT",
+                "DELETE"
+            ]
+        },
+        {
+            "@odata.id": "/redfish/v1/Systems/1/SecureBoot/SecureBootDatabases/db/Certificates/8",
+            "@odata.type": "#Certificate.v1_6_0.Certificate",
+            "ETag": "W/\"5B0F55EB\"",
+            "HttpMethods": [
+                "GET",
+                "HEAD",
+                "PUT",
+                "DELETE"
+            ]
+        },
+        {
+            "@odata.id": "/redfish/v1/Systems/1/SecureBoot/SecureBootDatabases/db/Certificates/9",
+            "@odata.type": "#Certificate.v1_6_0.Certificate",
+            "ETag": "W/\"A6E2A2E0\"",
+            "HttpMethods": [
+                "GET",
+                "HEAD",
+                "PUT",
+                "DELETE"
+            ]
+        },
+        {
+            "@odata.id": "/redfish/v1/Systems/1/SecureBoot/SecureBootDatabases/db/Certificates",
+            "@odata.type": "#CertificateCollection.CertificateCollection",
+            "ETag": "W/\"21C260DB\"",
+            "HttpMethods": [
+                "GET",
+                "HEAD",
+                "POST",
+                "PUT"
+            ]
+        },
+        {
+            "@odata.id": "/redfish/v1/Systems/1/SecureBoot/SecureBootDatabases/dbx/Certificates/2",
+            "@odata.type": "#Certificate.v1_6_0.Certificate",
+            "ETag": "W/\"A3C4AAA2\"",
+            "HttpMethods": [
+                "GET",
+                "HEAD",
+                "PUT",
+                "DELETE"
+            ]
+        },
+        {
+            "@odata.id": "/redfish/v1/Systems/1/SecureBoot/SecureBootDatabases/dbx/Certificates/3",
+            "@odata.type": "#Certificate.v1_6_0.Certificate",
+            "ETag": "W/\"DB0F4104\"",
+            "HttpMethods": [
+                "GET",
+                "HEAD",
+                "PUT",
+                "DELETE"
+            ]
+        },
+        {
+            "@odata.id": "/redfish/v1/Systems/1/SecureBoot/SecureBootDatabases/dbx/Certificates/4",
+            "@odata.type": "#Certificate.v1_6_0.Certificate",
+            "ETag": "W/\"022887A4\"",
+            "HttpMethods": [
+                "GET",
+                "HEAD",
+                "PUT",
+                "DELETE"
+            ]
+        },
+        {
+            "@odata.id": "/redfish/v1/Systems/1/SecureBoot/SecureBootDatabases/dbx/Certificates/5",
+            "@odata.type": "#Certificate.v1_6_0.Certificate",
+            "ETag": "W/\"A3C4AAA2\"",
+            "HttpMethods": [
+                "GET",
+                "HEAD",
+                "PUT",
+                "DELETE"
+            ]
+        },
+        {
+            "@odata.id": "/redfish/v1/Systems/1/SecureBoot/SecureBootDatabases/dbx/Certificates/6",
+            "@odata.type": "#Certificate.v1_6_0.Certificate",
+            "ETag": "W/\"DB0F4104\"",
+            "HttpMethods": [
+                "GET",
+                "HEAD",
+                "PUT",
+                "DELETE"
+            ]
+        },
+        {
+            "@odata.id": "/redfish/v1/Systems/1/SecureBoot/SecureBootDatabases/dbx/Certificates/7",
+            "@odata.type": "#Certificate.v1_6_0.Certificate",
+            "ETag": "W/\"022887A4\"",
+            "HttpMethods": [
+                "GET",
+                "HEAD",
+                "PUT",
+                "DELETE"
+            ]
+        },
+        {
+            "@odata.id": "/redfish/v1/Systems/1/SecureBoot/SecureBootDatabases/dbx/Certificates",
+            "@odata.type": "#CertificateCollection.CertificateCollection",
+            "ETag": "W/\"D5EC731D\"",
+            "HttpMethods": [
+                "GET",
+                "HEAD",
+                "POST",
+                "PUT"
+            ]
+        },
+        {
+            "@odata.id": "/redfish/v1/Systems/1/SecureBoot/SecureBootDatabases/dbt/Certificates",
+            "@odata.type": "#CertificateCollection.CertificateCollection",
+            "ETag": "W/\"75983E8D\"",
+            "HttpMethods": [
+                "GET",
+                "HEAD",
+                "POST",
+                "PUT"
+            ]
+        },
+        {
+            "@odata.id": "/redfish/v1/Systems/1/SecureBoot/SecureBootDatabases/dbr/Certificates",
+            "@odata.type": "#CertificateCollection.CertificateCollection",
+            "ETag": "W/\"75983E8D\"",
+            "HttpMethods": [
+                "GET",
+                "HEAD",
+                "POST",
+                "PUT"
+            ]
+        },
+        {
+            "@odata.id": "/redfish/v1/Systems/1/SecureBoot/SecureBootDatabases/dbDefault/Signatures",
+            "@odata.type": "#SignatureCollection.SignatureCollection",
+            "ETag": "W/\"75983E8D\"",
+            "HttpMethods": [
+                "GET",
+                "HEAD",
+                "POST"
+            ]
+        },
+        {
+            "@odata.id": "/redfish/v1/Systems/1/SecureBoot/SecureBootDatabases/dbxDefault/Signatures/0",
+            "@odata.type": "#Signature.v1_0_2.Signature",
+            "ETag": "W/\"A3A6BF43\"",
+            "HttpMethods": [
+                "GET",
+                "HEAD"
+            ]
+        },
+        {
+            "@odata.id": "/redfish/v1/Systems/1/SecureBoot/SecureBootDatabases/dbxDefault/Signatures",
+            "@odata.type": "#SignatureCollection.SignatureCollection",
+            "ETag": "W/\"21C260DB\"",
+            "HttpMethods": [
+                "GET",
+                "HEAD",
+                "POST"
+            ]
+        },
+        {
+            "@odata.id": "/redfish/v1/Systems/1/SecureBoot/SecureBootDatabases/dbtDefault/Signatures",
+            "@odata.type": "#SignatureCollection.SignatureCollection",
+            "ETag": "W/\"75983E8D\"",
+            "HttpMethods": [
+                "GET",
+                "HEAD",
+                "POST"
+            ]
+        },
+        {
+            "@odata.id": "/redfish/v1/Systems/1/SecureBoot/SecureBootDatabases/dbrDefault/Signatures",
+            "@odata.type": "#SignatureCollection.SignatureCollection",
+            "ETag": "W/\"75983E8D\"",
+            "HttpMethods": [
+                "GET",
+                "HEAD",
+                "POST"
+            ]
+        },
+        {
+            "@odata.id": "/redfish/v1/Systems/1/SecureBoot/SecureBootDatabases/db/Signatures",
+            "@odata.type": "#SignatureCollection.SignatureCollection",
+            "ETag": "W/\"75983E8D\"",
+            "HttpMethods": [
+                "GET",
+                "HEAD",
+                "POST",
+                "PUT"
+            ]
+        },
+        {
+            "@odata.id": "/redfish/v1/Systems/1/SecureBoot/SecureBootDatabases/dbx/Signatures/10",
+            "@odata.type": "#Signature.v1_0_2.Signature",
+            "ETag": "W/\"A3A6BF43\"",
+            "HttpMethods": [
+                "GET",
+                "HEAD",
+                "PUT",
+                "DELETE"
+            ]
+        },
+        {
+            "@odata.id": "/redfish/v1/Systems/1/SecureBoot/SecureBootDatabases/dbx/Signatures/11",
+            "@odata.type": "#Signature.v1_0_2.Signature",
+            "ETag": "W/\"A3A6BF43\"",
+            "HttpMethods": [
+                "GET",
+                "HEAD",
+                "PUT",
+                "DELETE"
+            ]
+        },
+        {
+            "@odata.id": "/redfish/v1/Systems/1/SecureBoot/SecureBootDatabases/dbx/Signatures/2",
+            "@odata.type": "#Signature.v1_0_2.Signature",
+            "ETag": "W/\"A3A6BF43\"",
+            "HttpMethods": [
+                "GET",
+                "HEAD",
+                "PUT",
+                "DELETE"
+            ]
+        },
+        {
+            "@odata.id": "/redfish/v1/Systems/1/SecureBoot/SecureBootDatabases/dbx/Signatures/3",
+            "@odata.type": "#Signature.v1_0_2.Signature",
+            "ETag": "W/\"A3A6BF43\"",
+            "HttpMethods": [
+                "GET",
+                "HEAD",
+                "PUT",
+                "DELETE"
+            ]
+        },
+        {
+            "@odata.id": "/redfish/v1/Systems/1/SecureBoot/SecureBootDatabases/dbx/Signatures/4",
+            "@odata.type": "#Signature.v1_0_2.Signature",
+            "ETag": "W/\"A3A6BF43\"",
+            "HttpMethods": [
+                "GET",
+                "HEAD",
+                "PUT",
+                "DELETE"
+            ]
+        },
+        {
+            "@odata.id": "/redfish/v1/Systems/1/SecureBoot/SecureBootDatabases/dbx/Signatures/5",
+            "@odata.type": "#Signature.v1_0_2.Signature",
+            "ETag": "W/\"A3A6BF43\"",
+            "HttpMethods": [
+                "GET",
+                "HEAD",
+                "PUT",
+                "DELETE"
+            ]
+        },
+        {
+            "@odata.id": "/redfish/v1/Systems/1/SecureBoot/SecureBootDatabases/dbx/Signatures/6",
+            "@odata.type": "#Signature.v1_0_2.Signature",
+            "ETag": "W/\"A3A6BF43\"",
+            "HttpMethods": [
+                "GET",
+                "HEAD",
+                "PUT",
+                "DELETE"
+            ]
+        },
+        {
+            "@odata.id": "/redfish/v1/Systems/1/SecureBoot/SecureBootDatabases/dbx/Signatures/7",
+            "@odata.type": "#Signature.v1_0_2.Signature",
+            "ETag": "W/\"A3A6BF43\"",
+            "HttpMethods": [
+                "GET",
+                "HEAD",
+                "PUT",
+                "DELETE"
+            ]
+        },
+        {
+            "@odata.id": "/redfish/v1/Systems/1/SecureBoot/SecureBootDatabases/dbx/Signatures/8",
+            "@odata.type": "#Signature.v1_0_2.Signature",
+            "ETag": "W/\"A3A6BF43\"",
+            "HttpMethods": [
+                "GET",
+                "HEAD",
+                "PUT",
+                "DELETE"
+            ]
+        },
+        {
+            "@odata.id": "/redfish/v1/Systems/1/SecureBoot/SecureBootDatabases/dbx/Signatures/9",
+            "@odata.type": "#Signature.v1_0_2.Signature",
+            "ETag": "W/\"A3A6BF43\"",
+            "HttpMethods": [
+                "GET",
+                "HEAD",
+                "PUT",
+                "DELETE"
+            ]
+        },
+        {
+            "@odata.id": "/redfish/v1/Systems/1/SecureBoot/SecureBootDatabases/dbx/Signatures",
+            "@odata.type": "#SignatureCollection.SignatureCollection",
+            "ETag": "W/\"21C260DB\"",
+            "HttpMethods": [
+                "GET",
+                "HEAD",
+                "POST",
+                "PUT"
+            ]
+        },
+        {
+            "@odata.id": "/redfish/v1/Systems/1/SecureBoot/SecureBootDatabases/dbt/Signatures",
+            "@odata.type": "#SignatureCollection.SignatureCollection",
+            "ETag": "W/\"75983E8D\"",
+            "HttpMethods": [
+                "GET",
+                "HEAD",
+                "POST",
+                "PUT"
+            ]
+        },
+        {
+            "@odata.id": "/redfish/v1/Systems/1/SecureBoot/SecureBootDatabases/dbr/Signatures",
+            "@odata.type": "#SignatureCollection.SignatureCollection",
+            "ETag": "W/\"75983E8D\"",
+            "HttpMethods": [
+                "GET",
+                "HEAD",
+                "POST",
+                "PUT"
+            ]
+        },
+        {
+            "@odata.id": "/redfish/v1/Managers/1/EmbeddedMedia",
+            "@odata.type": "#HpeiLOEmbeddedMedia.v2_0_0.HpeiLOEmbeddedMedia",
+            "ETag": "W/\"C488FC11\"",
+            "HttpMethods": [
+                "GET",
+                "HEAD"
+            ]
+        },
+        {
+            "@odata.id": "/redfish/v1/Managers/1/VirtualMedia/1",
+            "@odata.type": "#VirtualMedia.v1_3_0.VirtualMedia",
+            "ETag": "W/\"3B0F66BA\"",
+            "HttpMethods": [
+                "GET",
+                "HEAD",
+                "POST",
+                "PATCH"
+            ]
+        },
+        {
+            "@odata.id": "/redfish/v1/Managers/1/VirtualMedia/2",
+            "@odata.type": "#VirtualMedia.v1_3_0.VirtualMedia",
+            "ETag": "W/\"14700DD6\"",
+            "HttpMethods": [
+                "GET",
+                "HEAD",
+                "POST",
+                "PATCH"
+            ]
+        },
+        {
+            "@odata.id": "/redfish/v1/Managers/1/VirtualMedia",
+            "@odata.type": "#VirtualMediaCollection.VirtualMediaCollection",
+            "ETag": "W/\"570254F2\"",
+            "HttpMethods": [
+                "GET",
+                "HEAD"
+            ]
+        },
+        {
+            "@odata.id": "/redfish/v1/Managers/1/SnmpService",
+            "@odata.type": "#HpeiLOSnmpService.v2_4_1.HpeiLOSnmpService",
+            "ETag": "W/\"9FC4BB5F\"",
+            "HttpMethods": [
+                "GET",
+                "HEAD",
+                "POST",
+                "PATCH"
+            ]
+        },
+        {
+            "@odata.id": "/redfish/v1/Managers/1/SnmpService/SNMPUsers",
+            "@odata.type": "#HpeSNMPUsersCollection.HpeSNMPUsersCollection",
+            "ETag": "W/\"75983E8D\"",
+            "HttpMethods": [
+                "GET",
+                "HEAD",
+                "POST"
+            ]
+        },
+        {
+            "@odata.id": "/redfish/v1/Managers/1/SnmpService/SNMPAlertDestinations",
+            "@odata.type": "#HpeSNMPAlertDestinationCollection.HpeSNMPAlertDestinationCollection",
+            "ETag": "W/\"75983E8D\"",
+            "HttpMethods": [
+                "GET",
+                "HEAD",
+                "POST"
+            ]
+        },
+        {
+            "@odata.id": "/redfish/v1/Managers/1/FederationPeers/DEFAULT",
+            "@odata.type": "#HpeiLOFederationPeers.v2_0_0.HpeiLOFederationPeers",
+            "ETag": "W/\"74038FD1\"",
+            "HttpMethods": [
+                "GET",
+                "HEAD"
+            ]
+        },
+        {
+            "@odata.id": "/redfish/v1/Managers/1/FederationPeers/latest",
+            "@odata.type": "#HpeiLOFederationPeers.v2_0_0.HpeiLOFederationPeers",
+            "ETag": "W/\"3014082F\"",
+            "HttpMethods": [
+                "GET",
+                "HEAD"
+            ]
+        },
+        {
+            "@odata.id": "/redfish/v1/Managers/1/FederationPeers",
+            "@odata.type": "#HpeiLOFederationPeersCollection.HpeiLOFederationPeersCollection",
+            "ETag": "W/\"570254F2\"",
+            "HttpMethods": [
+                "GET",
+                "HEAD"
+            ]
+        },
+        {
+            "@odata.id": "/redfish/v1/Managers/1/FederationGroups/DEFAULT",
+            "@odata.type": "#HpeiLOFederationGroup.v2_0_0.HpeiLOFederationGroup",
+            "ETag": "W/\"A1508BC0\"",
+            "HttpMethods": [
+                "GET",
+                "HEAD",
+                "PATCH",
+                "DELETE"
+            ]
+        },
+        {
+            "@odata.id": "/redfish/v1/Managers/1/FederationGroups/latest",
+            "@odata.type": "#HpeiLOFederationGroup.v2_0_0.HpeiLOFederationGroup",
+            "ETag": "W/\"6DAA3F77\"",
+            "HttpMethods": [
+                "GET",
+                "HEAD",
+                "PATCH",
+                "DELETE"
+            ]
+        },
+        {
+            "@odata.id": "/redfish/v1/Managers/1/FederationGroups",
+            "@odata.type": "#HpeiLOFederationGroupCollection.HpeiLOFederationGroupCollection",
+            "ETag": "W/\"570254F2\"",
+            "HttpMethods": [
+                "GET",
+                "HEAD",
+                "POST"
+            ]
+        },
+        {
+            "@odata.id": "/redfish/v1/Systems/1/LogServices/Event",
+            "@odata.type": "#LogService.v1_1_0.LogService",
+            "ETag": "W/\"A111396F\"",
+            "HttpMethods": [
+                "GET",
+                "HEAD",
+                "POST"
+            ]
+        },
+        {
+            "@odata.id": "/redfish/v1/Systems/1/LogServices/IML",
+            "@odata.type": "#LogService.v1_1_0.LogService",
+            "ETag": "W/\"A111396F\"",
+            "HttpMethods": [
+                "GET",
+                "HEAD",
+                "POST"
+            ]
+        },
+        {
+            "@odata.id": "/redfish/v1/Systems/1/LogServices/SL",
+            "@odata.type": "#LogService.v1_1_0.LogService",
+            "ETag": "W/\"A111396F\"",
+            "HttpMethods": [
+                "GET",
+                "HEAD",
+                "POST"
+            ]
+        },
+        {
+            "@odata.id": "/redfish/v1/Systems/1/LogServices",
+            "@odata.type": "#LogServiceCollection.LogServiceCollection",
+            "ETag": "W/\"E589C4BF\"",
+            "HttpMethods": [
+                "GET",
+                "HEAD"
+            ]
+        },
+        {
+            "@odata.id": "/redfish/v1/Managers/1/LogServices/IEL",
+            "@odata.type": "#LogService.v1_1_0.LogService",
+            "ETag": "W/\"A111396F\"",
+            "HttpMethods": [
+                "GET",
+                "HEAD",
+                "POST"
+            ]
+        },
+        {
+            "@odata.id": "/redfish/v1/Managers/1/LogServices",
+            "@odata.type": "#LogServiceCollection.LogServiceCollection",
+            "ETag": "W/\"AA6D42B0\"",
+            "HttpMethods": [
+                "GET",
+                "HEAD"
+            ]
+        },
+        {
+            "@odata.id": "/redfish/v1/Managers/1/ActiveHealthSystem",
+            "@odata.type": "#HpeiLOActiveHealthSystem.v2_5_0.HpeiLOActiveHealthSystem",
+            "ETag": "W/\"C82640D7\"",
+            "HttpMethods": [
+                "GET",
+                "HEAD",
+                "POST",
+                "PATCH"
+            ]
+        },
+        {
+            "@odata.id": "/redfish/v1/Systems/1/Memory/proc1dimm1",
+            "@odata.type": "#Memory.v1_14_0.Memory",
+            "ETag": "W/\"6165906D\"",
+            "HttpMethods": [
+                "GET",
+                "HEAD"
+            ]
+        },
+        {
+            "@odata.id": "/redfish/v1/Systems/1/Memory/proc1dimm10",
+            "@odata.type": "#Memory.v1_14_0.Memory",
+            "ETag": "W/\"6165906D\"",
+            "HttpMethods": [
+                "GET",
+                "HEAD"
+            ]
+        },
+        {
+            "@odata.id": "/redfish/v1/Systems/1/Memory/proc1dimm11",
+            "@odata.type": "#Memory.v1_14_0.Memory",
+            "ETag": "W/\"6165906D\"",
+            "HttpMethods": [
+                "GET",
+                "HEAD"
+            ]
+        },
+        {
+            "@odata.id": "/redfish/v1/Systems/1/Memory/proc1dimm12",
+            "@odata.type": "#Memory.v1_14_0.Memory",
+            "ETag": "W/\"6165906D\"",
+            "HttpMethods": [
+                "GET",
+                "HEAD"
+            ]
+        },
+        {
+            "@odata.id": "/redfish/v1/Systems/1/Memory/proc1dimm2",
+            "@odata.type": "#Memory.v1_14_0.Memory",
+            "ETag": "W/\"6165906D\"",
+            "HttpMethods": [
+                "GET",
+                "HEAD"
+            ]
+        },
+        {
+            "@odata.id": "/redfish/v1/Systems/1/Memory/proc1dimm3",
+            "@odata.type": "#Memory.v1_14_0.Memory",
+            "ETag": "W/\"6165906D\"",
+            "HttpMethods": [
+                "GET",
+                "HEAD"
+            ]
+        },
+        {
+            "@odata.id": "/redfish/v1/Systems/1/Memory/proc1dimm4",
+            "@odata.type": "#Memory.v1_14_0.Memory",
+            "ETag": "W/\"6165906D\"",
+            "HttpMethods": [
+                "GET",
+                "HEAD"
+            ]
+        },
+        {
+            "@odata.id": "/redfish/v1/Systems/1/Memory/proc1dimm5",
+            "@odata.type": "#Memory.v1_14_0.Memory",
+            "ETag": "W/\"6165906D\"",
+            "HttpMethods": [
+                "GET",
+                "HEAD"
+            ]
+        },
+        {
+            "@odata.id": "/redfish/v1/Systems/1/Memory/proc1dimm6",
+            "@odata.type": "#Memory.v1_14_0.Memory",
+            "ETag": "W/\"6165906D\"",
+            "HttpMethods": [
+                "GET",
+                "HEAD"
+            ]
+        },
+        {
+            "@odata.id": "/redfish/v1/Systems/1/Memory/proc1dimm7",
+            "@odata.type": "#Memory.v1_14_0.Memory",
+            "ETag": "W/\"49AA924A\"",
+            "HttpMethods": [
+                "GET",
+                "HEAD"
+            ]
+        },
+        {
+            "@odata.id": "/redfish/v1/Systems/1/Memory/proc1dimm8",
+            "@odata.type": "#Memory.v1_14_0.Memory",
+            "ETag": "W/\"6165906D\"",
+            "HttpMethods": [
+                "GET",
+                "HEAD"
+            ]
+        },
+        {
+            "@odata.id": "/redfish/v1/Systems/1/Memory/proc1dimm9",
+            "@odata.type": "#Memory.v1_14_0.Memory",
+            "ETag": "W/\"6165906D\"",
+            "HttpMethods": [
+                "GET",
+                "HEAD"
+            ]
+        },
+        {
+            "@odata.id": "/redfish/v1/Systems/1/Memory/proc2dimm1",
+            "@odata.type": "#Memory.v1_14_0.Memory",
+            "ETag": "W/\"6165906D\"",
+            "HttpMethods": [
+                "GET",
+                "HEAD"
+            ]
+        },
+        {
+            "@odata.id": "/redfish/v1/Systems/1/Memory/proc2dimm10",
+            "@odata.type": "#Memory.v1_14_0.Memory",
+            "ETag": "W/\"6165906D\"",
+            "HttpMethods": [
+                "GET",
+                "HEAD"
+            ]
+        },
+        {
+            "@odata.id": "/redfish/v1/Systems/1/Memory/proc2dimm11",
+            "@odata.type": "#Memory.v1_14_0.Memory",
+            "ETag": "W/\"6165906D\"",
+            "HttpMethods": [
+                "GET",
+                "HEAD"
+            ]
+        },
+        {
+            "@odata.id": "/redfish/v1/Systems/1/Memory/proc2dimm12",
+            "@odata.type": "#Memory.v1_14_0.Memory",
+            "ETag": "W/\"6165906D\"",
+            "HttpMethods": [
+                "GET",
+                "HEAD"
+            ]
+        },
+        {
+            "@odata.id": "/redfish/v1/Systems/1/Memory/proc2dimm2",
+            "@odata.type": "#Memory.v1_14_0.Memory",
+            "ETag": "W/\"6165906D\"",
+            "HttpMethods": [
+                "GET",
+                "HEAD"
+            ]
+        },
+        {
+            "@odata.id": "/redfish/v1/Systems/1/Memory/proc2dimm3",
+            "@odata.type": "#Memory.v1_14_0.Memory",
+            "ETag": "W/\"6165906D\"",
+            "HttpMethods": [
+                "GET",
+                "HEAD"
+            ]
+        },
+        {
+            "@odata.id": "/redfish/v1/Systems/1/Memory/proc2dimm4",
+            "@odata.type": "#Memory.v1_14_0.Memory",
+            "ETag": "W/\"6165906D\"",
+            "HttpMethods": [
+                "GET",
+                "HEAD"
+            ]
+        },
+        {
+            "@odata.id": "/redfish/v1/Systems/1/Memory/proc2dimm5",
+            "@odata.type": "#Memory.v1_14_0.Memory",
+            "ETag": "W/\"6165906D\"",
+            "HttpMethods": [
+                "GET",
+                "HEAD"
+            ]
+        },
+        {
+            "@odata.id": "/redfish/v1/Systems/1/Memory/proc2dimm6",
+            "@odata.type": "#Memory.v1_14_0.Memory",
+            "ETag": "W/\"6165906D\"",
+            "HttpMethods": [
+                "GET",
+                "HEAD"
+            ]
+        },
+        {
+            "@odata.id": "/redfish/v1/Systems/1/Memory/proc2dimm7",
+            "@odata.type": "#Memory.v1_14_0.Memory",
+            "ETag": "W/\"6165906D\"",
+            "HttpMethods": [
+                "GET",
+                "HEAD"
+            ]
+        },
+        {
+            "@odata.id": "/redfish/v1/Systems/1/Memory/proc2dimm8",
+            "@odata.type": "#Memory.v1_14_0.Memory",
+            "ETag": "W/\"6165906D\"",
+            "HttpMethods": [
+                "GET",
+                "HEAD"
+            ]
+        },
+        {
+            "@odata.id": "/redfish/v1/Systems/1/Memory/proc2dimm9",
+            "@odata.type": "#Memory.v1_14_0.Memory",
+            "ETag": "W/\"6165906D\"",
+            "HttpMethods": [
+                "GET",
+                "HEAD"
+            ]
+        },
+        {
+            "@odata.id": "/redfish/v1/Systems/1/Memory",
+            "@odata.type": "#MemoryCollection.MemoryCollection",
+            "ETag": "W/\"99FCC8C3\"",
+            "HttpMethods": [
+                "GET",
+                "HEAD"
+            ]
+        },
+        {
+            "@odata.id": "/redfish/v1/EventService/Subscriptions",
+            "@odata.type": "#EventDestinationCollection.EventDestinationCollection",
+            "ETag": "W/\"75983E8D\"",
+            "HttpMethods": [
+                "GET",
+                "HEAD",
+                "POST"
+            ]
+        },
+        {
+            "@odata.id": "/redfish/v1/EventService",
+            "@odata.type": "#EventService.v1_7_2.EventService",
+            "ETag": "W/\"D779D3A3\"",
+            "HttpMethods": [
+                "GET",
+                "HEAD",
+                "POST"
+            ]
+        },
+        {
+            "@odata.id": "/redfish/v1/EventService/CACertificates",
+            "@odata.type": "#HpeCertificateCollection.HpeCertificateCollection",
+            "ETag": "W/\"75983E8D\"",
+            "HttpMethods": [
+                "GET",
+                "HEAD"
+            ]
+        },
+        {
+            "@odata.id": "/redfish/v1/CertificateService",
+            "@odata.type": "#CertificateService.v1_0_3.CertificateService",
+            "ETag": "W/\"90FBE318\"",
+            "HttpMethods": [
+                "GET",
+                "HEAD",
+                "POST"
+            ]
+        },
+        {
+            "@odata.id": "/redfish/v1/CertificateService/CertificateLocations",
+            "@odata.type": "#CertificateLocations.v1_0_2.CertificateLocations",
+            "ETag": "W/\"A3A6BF43\"",
+            "HttpMethods": [
+                "GET",
+                "HEAD"
+            ]
+        },
+        {
+            "@odata.id": "/redfish/v1/Systems/1/Processors/1",
+            "@odata.type": "#Processor.v1_7_2.Processor",
+            "ETag": "W/\"0CEE4F18\"",
+            "HttpMethods": [
+                "GET",
+                "HEAD"
+            ]
+        },
+        {
+            "@odata.id": "/redfish/v1/Systems/1/Processors/2",
+            "@odata.type": "#Processor.v1_7_2.Processor",
+            "ETag": "W/\"961CB38B\"",
+            "HttpMethods": [
+                "GET",
+                "HEAD"
+            ]
+        },
+        {
+            "@odata.id": "/redfish/v1/Systems/1/Processors",
+            "@odata.type": "#ProcessorCollection.ProcessorCollection",
+            "ETag": "W/\"570254F2\"",
+            "HttpMethods": [
+                "GET",
+                "HEAD"
+            ]
+        },
+        {
+            "@odata.id": "/redfish/v1/Managers/1/SecurityService",
+            "@odata.type": "#HpeSecurityService.v2_5_0.HpeSecurityService",
+            "ETag": "W/\"C02D16E5\"",
+            "HttpMethods": [
+                "GET",
+                "HEAD",
+                "PATCH"
+            ]
+        },
+        {
+            "@odata.id": "/redfish/v1/Managers/1/SecurityService/ESKM",
+            "@odata.type": "#HpeESKM.v2_0_0.HpeESKM",
+            "ETag": "W/\"4CDBFD65\"",
+            "HttpMethods": [
+                "GET",
+                "HEAD",
+                "POST",
+                "PATCH"
+            ]
+        },
+        {
+            "@odata.id": "/redfish/v1/Managers/1/SecurityService/HttpsCert",
+            "@odata.type": "#HpeHttpsCert.v2_0_0.HpeHttpsCert",
+            "ETag": "W/\"682A94C8\"",
+            "HttpMethods": [
+                "GET",
+                "HEAD",
+                "POST",
+                "DELETE"
+            ]
+        },
+        {
+            "@odata.id": "/redfish/v1/Managers/1/SecurityService/SSO",
+            "@odata.type": "#HpeiLOSSO.v2_0_0.HpeiLOSSO",
+            "ETag": "W/\"C2BE23B0\"",
+            "HttpMethods": [
+                "GET",
+                "HEAD",
+                "POST",
+                "PATCH"
+            ]
+        },
+        {
+            "@odata.id": "/redfish/v1/Managers/1/SecurityService/SecurityDashboard",
+            "@odata.type": "#HpeiLOSecurityDashboard.v1_0_0.HpeiLOSecurityDashboard",
+            "ETag": "W/\"543055B3\"",
+            "HttpMethods": [
+                "GET",
+                "HEAD"
+            ]
+        },
+        {
+            "@odata.id": "/redfish/v1/Managers/1/SecurityService/AutomaticCertificateEnrollment",
+            "@odata.type": "#HpeAutomaticCertEnrollment.v1_0_0.HpeAutomaticCertEnrollment",
+            "ETag": "W/\"16DB198D\"",
+            "HttpMethods": [
+                "GET",
+                "HEAD",
+                "POST",
+                "PATCH"
+            ]
+        },
+        {
+            "@odata.id": "/redfish/v1/Managers/1/SecurityService/SecurityDashboard/SecurityParams/0",
+            "@odata.type": "#HpeiLOSecurityParam.v1_1_0.HpeiLOSecurityParam",
+            "ETag": "W/\"A3A6BF43\"",
+            "HttpMethods": [
+                "GET",
+                "HEAD",
+                "PATCH"
+            ]
+        },
+        {
+            "@odata.id": "/redfish/v1/Managers/1/SecurityService/SecurityDashboard/SecurityParams/1",
+            "@odata.type": "#HpeiLOSecurityParam.v1_1_0.HpeiLOSecurityParam",
+            "ETag": "W/\"A3A6BF43\"",
+            "HttpMethods": [
+                "GET",
+                "HEAD",
+                "PATCH"
+            ]
+        },
+        {
+            "@odata.id": "/redfish/v1/Managers/1/SecurityService/SecurityDashboard/SecurityParams/10",
+            "@odata.type": "#HpeiLOSecurityParam.v1_1_0.HpeiLOSecurityParam",
+            "ETag": "W/\"A3A6BF43\"",
+            "HttpMethods": [
+                "GET",
+                "HEAD",
+                "PATCH"
+            ]
+        },
+        {
+            "@odata.id": "/redfish/v1/Managers/1/SecurityService/SecurityDashboard/SecurityParams/11",
+            "@odata.type": "#HpeiLOSecurityParam.v1_1_0.HpeiLOSecurityParam",
+            "ETag": "W/\"A3A6BF43\"",
+            "HttpMethods": [
+                "GET",
+                "HEAD",
+                "PATCH"
+            ]
+        },
+        {
+            "@odata.id": "/redfish/v1/Managers/1/SecurityService/SecurityDashboard/SecurityParams/2",
+            "@odata.type": "#HpeiLOSecurityParam.v1_1_0.HpeiLOSecurityParam",
+            "ETag": "W/\"A3A6BF43\"",
+            "HttpMethods": [
+                "GET",
+                "HEAD",
+                "PATCH"
+            ]
+        },
+        {
+            "@odata.id": "/redfish/v1/Managers/1/SecurityService/SecurityDashboard/SecurityParams/3",
+            "@odata.type": "#HpeiLOSecurityParam.v1_1_0.HpeiLOSecurityParam",
+            "ETag": "W/\"A3A6BF43\"",
+            "HttpMethods": [
+                "GET",
+                "HEAD",
+                "PATCH"
+            ]
+        },
+        {
+            "@odata.id": "/redfish/v1/Managers/1/SecurityService/SecurityDashboard/SecurityParams/4",
+            "@odata.type": "#HpeiLOSecurityParam.v1_1_0.HpeiLOSecurityParam",
+            "ETag": "W/\"A3A6BF43\"",
+            "HttpMethods": [
+                "GET",
+                "HEAD",
+                "PATCH"
+            ]
+        },
+        {
+            "@odata.id": "/redfish/v1/Managers/1/SecurityService/SecurityDashboard/SecurityParams/5",
+            "@odata.type": "#HpeiLOSecurityParam.v1_1_0.HpeiLOSecurityParam",
+            "ETag": "W/\"A3A6BF43\"",
+            "HttpMethods": [
+                "GET",
+                "HEAD",
+                "PATCH"
+            ]
+        },
+        {
+            "@odata.id": "/redfish/v1/Managers/1/SecurityService/SecurityDashboard/SecurityParams/6",
+            "@odata.type": "#HpeiLOSecurityParam.v1_1_0.HpeiLOSecurityParam",
+            "ETag": "W/\"A3A6BF43\"",
+            "HttpMethods": [
+                "GET",
+                "HEAD",
+                "PATCH"
+            ]
+        },
+        {
+            "@odata.id": "/redfish/v1/Managers/1/SecurityService/SecurityDashboard/SecurityParams/7",
+            "@odata.type": "#HpeiLOSecurityParam.v1_1_0.HpeiLOSecurityParam",
+            "ETag": "W/\"A3A6BF43\"",
+            "HttpMethods": [
+                "GET",
+                "HEAD",
+                "PATCH"
+            ]
+        },
+        {
+            "@odata.id": "/redfish/v1/Managers/1/SecurityService/SecurityDashboard/SecurityParams/8",
+            "@odata.type": "#HpeiLOSecurityParam.v1_1_0.HpeiLOSecurityParam",
+            "ETag": "W/\"A3A6BF43\"",
+            "HttpMethods": [
+                "GET",
+                "HEAD",
+                "PATCH"
+            ]
+        },
+        {
+            "@odata.id": "/redfish/v1/Managers/1/SecurityService/SecurityDashboard/SecurityParams/9",
+            "@odata.type": "#HpeiLOSecurityParam.v1_1_0.HpeiLOSecurityParam",
+            "ETag": "W/\"A3A6BF43\"",
+            "HttpMethods": [
+                "GET",
+                "HEAD",
+                "PATCH"
+            ]
+        },
+        {
+            "@odata.id": "/redfish/v1/Managers/1/SecurityService/SecurityDashboard/SecurityParams",
+            "@odata.type": "#HpeiLOSecurityParamCollection.HpeiLOSecurityParamCollection",
+            "ETag": "W/\"C4D3BA70\"",
+            "HttpMethods": [
+                "GET",
+                "HEAD"
+            ]
+        },
+        {
+            "@odata.id": "/redfish/v1/ComponentIntegrity/0",
+            "@odata.type": "#ComponentIntegrity.v1_2_0.ComponentIntegrity",
+            "ETag": "W/\"20B69657\"",
+            "HttpMethods": [
+                "GET",
+                "HEAD",
+                "POST"
+            ]
+        },
+        {
+            "@odata.id": "/redfish/v1/ComponentIntegrity/1",
+            "@odata.type": "#ComponentIntegrity.v1_2_0.ComponentIntegrity",
+            "ETag": "W/\"62332932\"",
+            "HttpMethods": [
+                "GET",
+                "HEAD",
+                "POST"
+            ]
+        },
+        {
+            "@odata.id": "/redfish/v1/ComponentIntegrity/2",
+            "@odata.type": "#ComponentIntegrity.v1_2_0.ComponentIntegrity",
+            "ETag": "W/\"62332932\"",
+            "HttpMethods": [
+                "GET",
+                "HEAD",
+                "POST"
+            ]
+        },
+        {
+            "@odata.id": "/redfish/v1/ComponentIntegrity",
+            "@odata.type": "#ComponentIntegrityCollection.ComponentIntegrityCollection",
+            "ETag": "W/\"08A22FCA\"",
+            "HttpMethods": [
+                "GET",
+                "HEAD",
+                "PATCH"
+            ]
+        },
+        {
+            "@odata.id": "/redfish/v1/Managers/1/SecurityService/iLOIDevID/Certificates",
+            "@odata.type": "#CertificateCollection.CertificateCollection",
+            "ETag": "W/\"75983E8D\"",
+            "HttpMethods": [
+                "GET",
+                "HEAD"
+            ]
+        },
+        {
+            "@odata.id": "/redfish/v1/Managers/1/SecurityService/iLOLDevID/Certificates",
+            "@odata.type": "#CertificateCollection.CertificateCollection",
+            "ETag": "W/\"75983E8D\"",
+            "HttpMethods": [
+                "GET",
+                "HEAD",
+                "POST"
+            ]
+        },
+        {
+            "@odata.id": "/redfish/v1/Managers/1/SecurityService/PlatformCert/Certificates",
+            "@odata.type": "#CertificateCollection.CertificateCollection",
+            "ETag": "W/\"75983E8D\"",
+            "HttpMethods": [
+                "GET",
+                "HEAD"
+            ]
+        },
+        {
+            "@odata.id": "/redfish/v1/Managers/1/SecurityService/SystemIDevID/Certificates",
+            "@odata.type": "#CertificateCollection.CertificateCollection",
+            "ETag": "W/\"75983E8D\"",
+            "HttpMethods": [
+                "GET",
+                "HEAD"
+            ]
+        },
+        {
+            "@odata.id": "/redfish/v1/Managers/1/SecurityService/SystemIAK/Certificates",
+            "@odata.type": "#CertificateCollection.CertificateCollection",
+            "ETag": "W/\"75983E8D\"",
+            "HttpMethods": [
+                "GET",
+                "HEAD"
+            ]
+        },
+        {
+            "@odata.id": "/redfish/v1/UpdateService/ComponentRepository/0d0c55ca",
+            "@odata.type": "#HpeComponent.v1_0_1.HpeComponent",
+            "ETag": "W/\"CD21D410\"",
+            "HttpMethods": [
+                "GET",
+                "HEAD",
+                "PATCH",
+                "DELETE"
+            ]
+        },
+        {
+            "@odata.id": "/redfish/v1/UpdateService/ComponentRepository/45b61468",
+            "@odata.type": "#HpeComponent.v1_0_1.HpeComponent",
+            "ETag": "W/\"CD21D410\"",
+            "HttpMethods": [
+                "GET",
+                "HEAD",
+                "PATCH",
+                "DELETE"
+            ]
+        },
+        {
+            "@odata.id": "/redfish/v1/UpdateService/ComponentRepository",
+            "@odata.type": "#HpeComponentCollection.HpeComponentCollection",
+            "ETag": "W/\"4505F838\"",
+            "HttpMethods": [
+                "GET",
+                "HEAD"
+            ]
+        },
+        {
+            "@odata.id": "/redfish/v1/UpdateService/InstallSets",
+            "@odata.type": "#HpeComponentInstallSetCollection.HpeComponentInstallSetCollection",
+            "ETag": "W/\"75983E8D\"",
+            "HttpMethods": [
+                "GET",
+                "HEAD",
+                "POST"
+            ]
+        },
+        {
+            "@odata.id": "/redfish/v1/UpdateService/UpdateTaskQueue",
+            "@odata.type": "#HpeComponentUpdateTaskQueueCollection.HpeComponentUpdateTaskQueueCollection",
+            "ETag": "W/\"75983E8D\"",
+            "HttpMethods": [
+                "GET",
+                "HEAD",
+                "POST"
+            ]
+        },
+        {
+            "@odata.id": "/redfish/v1/UpdateService/MaintenanceWindows",
+            "@odata.type": "#HpeMaintenanceWindowCollection.HpeMaintenanceWindowCollection",
+            "ETag": "W/\"75983E8D\"",
+            "HttpMethods": [
+                "GET",
+                "HEAD",
+                "POST"
+            ]
+        },
+        {
+            "@odata.id": "/redfish/v1/UpdateService/FirmwareInventory/1",
+            "@odata.type": "#SoftwareInventory.v1_2_0.SoftwareInventory",
+            "ETag": "W/\"918DA6A4\"",
+            "HttpMethods": [
+                "GET",
+                "HEAD"
+            ]
+        },
+        {
+            "@odata.id": "/redfish/v1/UpdateService/FirmwareInventory/10",
+            "@odata.type": "#SoftwareInventory.v1_2_0.SoftwareInventory",
+            "ETag": "W/\"0539D502\"",
+            "HttpMethods": [
+                "GET",
+                "HEAD"
+            ]
+        },
+        {
+            "@odata.id": "/redfish/v1/UpdateService/FirmwareInventory/11",
+            "@odata.type": "#SoftwareInventory.v1_2_0.SoftwareInventory",
+            "ETag": "W/\"0539D502\"",
+            "HttpMethods": [
+                "GET",
+                "HEAD"
+            ]
+        },
+        {
+            "@odata.id": "/redfish/v1/UpdateService/FirmwareInventory/12",
+            "@odata.type": "#SoftwareInventory.v1_2_0.SoftwareInventory",
+            "ETag": "W/\"0539D502\"",
+            "HttpMethods": [
+                "GET",
+                "HEAD"
+            ]
+        },
+        {
+            "@odata.id": "/redfish/v1/UpdateService/FirmwareInventory/13",
+            "@odata.type": "#SoftwareInventory.v1_2_0.SoftwareInventory",
+            "ETag": "W/\"0539D502\"",
+            "HttpMethods": [
+                "GET",
+                "HEAD"
+            ]
+        },
+        {
+            "@odata.id": "/redfish/v1/UpdateService/FirmwareInventory/14",
+            "@odata.type": "#SoftwareInventory.v1_2_0.SoftwareInventory",
+            "ETag": "W/\"0539D502\"",
+            "HttpMethods": [
+                "GET",
+                "HEAD"
+            ]
+        },
+        {
+            "@odata.id": "/redfish/v1/UpdateService/FirmwareInventory/15",
+            "@odata.type": "#SoftwareInventory.v1_2_0.SoftwareInventory",
+            "ETag": "W/\"0539D502\"",
+            "HttpMethods": [
+                "GET",
+                "HEAD"
+            ]
+        },
+        {
+            "@odata.id": "/redfish/v1/UpdateService/FirmwareInventory/16",
+            "@odata.type": "#SoftwareInventory.v1_2_0.SoftwareInventory",
+            "ETag": "W/\"0539D502\"",
+            "HttpMethods": [
+                "GET",
+                "HEAD"
+            ]
+        },
+        {
+            "@odata.id": "/redfish/v1/UpdateService/FirmwareInventory/2",
+            "@odata.type": "#SoftwareInventory.v1_2_0.SoftwareInventory",
+            "ETag": "W/\"918DA6A4\"",
+            "HttpMethods": [
+                "GET",
+                "HEAD"
+            ]
+        },
+        {
+            "@odata.id": "/redfish/v1/UpdateService/FirmwareInventory/3",
+            "@odata.type": "#SoftwareInventory.v1_2_0.SoftwareInventory",
+            "ETag": "W/\"0539D502\"",
+            "HttpMethods": [
+                "GET",
+                "HEAD"
+            ]
+        },
+        {
+            "@odata.id": "/redfish/v1/UpdateService/FirmwareInventory/4",
+            "@odata.type": "#SoftwareInventory.v1_2_0.SoftwareInventory",
+            "ETag": "W/\"918DA6A4\"",
+            "HttpMethods": [
+                "GET",
+                "HEAD"
+            ]
+        },
+        {
+            "@odata.id": "/redfish/v1/UpdateService/FirmwareInventory/5",
+            "@odata.type": "#SoftwareInventory.v1_2_0.SoftwareInventory",
+            "ETag": "W/\"0539D502\"",
+            "HttpMethods": [
+                "GET",
+                "HEAD"
+            ]
+        },
+        {
+            "@odata.id": "/redfish/v1/UpdateService/FirmwareInventory/6",
+            "@odata.type": "#SoftwareInventory.v1_2_0.SoftwareInventory",
+            "ETag": "W/\"0539D502\"",
+            "HttpMethods": [
+                "GET",
+                "HEAD"
+            ]
+        },
+        {
+            "@odata.id": "/redfish/v1/UpdateService/FirmwareInventory/7",
+            "@odata.type": "#SoftwareInventory.v1_2_0.SoftwareInventory",
+            "ETag": "W/\"1DF5B87E\"",
+            "HttpMethods": [
+                "GET",
+                "HEAD"
+            ]
+        },
+        {
+            "@odata.id": "/redfish/v1/UpdateService/FirmwareInventory/8",
+            "@odata.type": "#SoftwareInventory.v1_2_0.SoftwareInventory",
+            "ETag": "W/\"1DF5B87E\"",
+            "HttpMethods": [
+                "GET",
+                "HEAD"
+            ]
+        },
+        {
+            "@odata.id": "/redfish/v1/UpdateService/FirmwareInventory/9",
+            "@odata.type": "#SoftwareInventory.v1_2_0.SoftwareInventory",
+            "ETag": "W/\"0539D502\"",
+            "HttpMethods": [
+                "GET",
+                "HEAD"
+            ]
+        },
+        {
+            "@odata.id": "/redfish/v1/UpdateService/FirmwareInventory",
+            "@odata.type": "#SoftwareInventoryCollection.SoftwareInventoryCollection",
+            "ETag": "W/\"6F98904F\"",
+            "HttpMethods": [
+                "GET",
+                "HEAD"
+            ]
+        },
+        {
+            "@odata.id": "/redfish/v1/UpdateService/SoftwareInventory",
+            "@odata.type": "#SoftwareInventoryCollection.SoftwareInventoryCollection",
+            "ETag": "W/\"75983E8D\"",
+            "HttpMethods": [
+                "GET",
+                "HEAD"
+            ]
+        },
+        {
+            "@odata.id": "/redfish/v1/UpdateService/InvalidImageRepository/9f9ebbd5",
+            "@odata.type": "#HpeInvalidImage.v1_0_0.HpeInvalidImage",
+            "ETag": "W/\"A3A6BF43\"",
+            "HttpMethods": [
+                "GET",
+                "HEAD",
+                "DELETE"
+            ]
+        },
+        {
+            "@odata.id": "/redfish/v1/UpdateService/InvalidImageRepository",
+            "@odata.type": "#HpeInvalidImageCollection.HpeInvalidImageCollection",
+            "ETag": "W/\"AA6D42B0\"",
+            "HttpMethods": [
+                "GET",
+                "HEAD"
+            ]
+        },
+        {
+            "@odata.id": "/redfish/v1/Systems/1/USBPorts/1",
+            "@odata.type": "#HpeUSBPort.v2_0_0.HpeUSBPort",
+            "ETag": "W/\"D0D6D1C2\"",
+            "HttpMethods": [
+                "GET",
+                "HEAD"
+            ]
+        },
+        {
+            "@odata.id": "/redfish/v1/Systems/1/USBPorts/10",
+            "@odata.type": "#HpeUSBPort.v2_0_0.HpeUSBPort",
+            "ETag": "W/\"70CFC2E3\"",
+            "HttpMethods": [
+                "GET",
+                "HEAD"
+            ]
+        },
+        {
+            "@odata.id": "/redfish/v1/Systems/1/USBPorts/11",
+            "@odata.type": "#HpeUSBPort.v2_0_0.HpeUSBPort",
+            "ETag": "W/\"E1687F2F\"",
+            "HttpMethods": [
+                "GET",
+                "HEAD"
+            ]
+        },
+        {
+            "@odata.id": "/redfish/v1/Systems/1/USBPorts/12",
+            "@odata.type": "#HpeUSBPort.v2_0_0.HpeUSBPort",
+            "ETag": "W/\"06F07043\"",
+            "HttpMethods": [
+                "GET",
+                "HEAD"
+            ]
+        },
+        {
+            "@odata.id": "/redfish/v1/Systems/1/USBPorts/13",
+            "@odata.type": "#HpeUSBPort.v2_0_0.HpeUSBPort",
+            "ETag": "W/\"CEB12C40\"",
+            "HttpMethods": [
+                "GET",
+                "HEAD"
+            ]
+        },
+        {
+            "@odata.id": "/redfish/v1/Systems/1/USBPorts/14",
+            "@odata.type": "#HpeUSBPort.v2_0_0.HpeUSBPort",
+            "ETag": "W/\"0003C104\"",
+            "HttpMethods": [
+                "GET",
+                "HEAD"
+            ]
+        },
+        {
+            "@odata.id": "/redfish/v1/Systems/1/USBPorts/2",
+            "@odata.type": "#HpeUSBPort.v2_0_0.HpeUSBPort",
+            "ETag": "W/\"5CA51D56\"",
+            "HttpMethods": [
+                "GET",
+                "HEAD"
+            ]
+        },
+        {
+            "@odata.id": "/redfish/v1/Systems/1/USBPorts/3",
+            "@odata.type": "#HpeUSBPort.v2_0_0.HpeUSBPort",
+            "ETag": "W/\"31FF0E72\"",
+            "HttpMethods": [
+                "GET",
+                "HEAD"
+            ]
+        },
+        {
+            "@odata.id": "/redfish/v1/Systems/1/USBPorts/4",
+            "@odata.type": "#HpeUSBPort.v2_0_0.HpeUSBPort",
+            "ETag": "W/\"F7DB02DE\"",
+            "HttpMethods": [
+                "GET",
+                "HEAD"
+            ]
+        },
+        {
+            "@odata.id": "/redfish/v1/Systems/1/USBPorts/5",
+            "@odata.type": "#HpeUSBPort.v2_0_0.HpeUSBPort",
+            "ETag": "W/\"BF62CFA2\"",
+            "HttpMethods": [
+                "GET",
+                "HEAD"
+            ]
+        },
+        {
+            "@odata.id": "/redfish/v1/Systems/1/USBPorts/6",
+            "@odata.type": "#HpeUSBPort.v2_0_0.HpeUSBPort",
+            "ETag": "W/\"AA575916\"",
+            "HttpMethods": [
+                "GET",
+                "HEAD"
+            ]
+        },
+        {
+            "@odata.id": "/redfish/v1/Systems/1/USBPorts/7",
+            "@odata.type": "#HpeUSBPort.v2_0_0.HpeUSBPort",
+            "ETag": "W/\"22645BAB\"",
+            "HttpMethods": [
+                "GET",
+                "HEAD"
+            ]
+        },
+        {
+            "@odata.id": "/redfish/v1/Systems/1/USBPorts/8",
+            "@odata.type": "#HpeUSBPort.v2_0_0.HpeUSBPort",
+            "ETag": "W/\"7FE80063\"",
+            "HttpMethods": [
+                "GET",
+                "HEAD"
+            ]
+        },
+        {
+            "@odata.id": "/redfish/v1/Systems/1/USBPorts/9",
+            "@odata.type": "#HpeUSBPort.v2_0_0.HpeUSBPort",
+            "ETag": "W/\"2A270E04\"",
+            "HttpMethods": [
+                "GET",
+                "HEAD"
+            ]
+        },
+        {
+            "@odata.id": "/redfish/v1/Systems/1/USBPorts",
+            "@odata.type": "#HpeUSBPortsCollection.HpeUSBPortsCollection",
+            "ETag": "W/\"33C11E14\"",
+            "HttpMethods": [
+                "GET",
+                "HEAD"
+            ]
+        },
+        {
+            "@odata.id": "/redfish/v1/Systems/1/USBDevices",
+            "@odata.type": "#HpeUSBDevicesCollection.HpeUSBDevicesCollection",
+            "ETag": "W/\"75983E8D\"",
+            "HttpMethods": [
+                "GET",
+                "HEAD"
+            ]
+        },
+        {
+            "@odata.id": "/redfish/v1/Systems/1/Storage/da000007/Drives/f979bd36",
+            "@odata.type": "#Drive.v1_16_0.Drive",
+            "ETag": "W/\"376F19D9\"",
+            "HttpMethods": [
+                "GET",
+                "HEAD",
+                "POST",
+                "PATCH"
+            ]
+        },
+        {
+            "@odata.id": "/redfish/v1/Chassis/2/Drives/1",
+            "@odata.type": "#Drive.v1_16_0.Drive",
+            "ETag": "W/\"0A4334BD\"",
+            "HttpMethods": [
+                "GET",
+                "HEAD",
+                "POST",
+                "PATCH"
+            ]
+        },
+        {
+            "@odata.id": "/redfish/v1/Chassis/2/Drives/2",
+            "@odata.type": "#Drive.v1_16_0.Drive",
+            "ETag": "W/\"0A4334BD\"",
+            "HttpMethods": [
+                "GET",
+                "HEAD",
+                "POST",
+                "PATCH"
+            ]
+        },
+        {
+            "@odata.id": "/redfish/v1/Chassis/2/Drives/3",
+            "@odata.type": "#Drive.v1_16_0.Drive",
+            "ETag": "W/\"0A4334BD\"",
+            "HttpMethods": [
+                "GET",
+                "HEAD",
+                "POST",
+                "PATCH"
+            ]
+        },
+        {
+            "@odata.id": "/redfish/v1/Chassis/2/Drives/4",
+            "@odata.type": "#Drive.v1_16_0.Drive",
+            "ETag": "W/\"0A4334BD\"",
+            "HttpMethods": [
+                "GET",
+                "HEAD",
+                "POST",
+                "PATCH"
+            ]
+        },
+        {
+            "@odata.id": "/redfish/v1/Chassis/2/Drives",
+            "@odata.type": "#DriveCollection.DriveCollection",
+            "ETag": "W/\"96E00A2C\"",
+            "HttpMethods": [
+                "GET",
+                "HEAD"
+            ]
+        },
+        {
+            "@odata.id": "/redfish/v1/Systems/1/Storage/DA000005",
+            "@odata.type": "#Storage.v1_12_0.Storage",
+            "ETag": "W/\"64B75790\"",
+            "HttpMethods": [
+                "GET",
+                "HEAD",
+                "POST",
+                "PATCH"
+            ]
+        },
+        {
+            "@odata.id": "/redfish/v1/Systems/1/Storage/DA000007",
+            "@odata.type": "#Storage.v1_12_0.Storage",
+            "ETag": "W/\"29988E52\"",
+            "HttpMethods": [
+                "GET",
+                "HEAD",
+                "POST",
+                "PATCH"
+            ]
+        },
+        {
+            "@odata.id": "/redfish/v1/Systems/1/Storage",
+            "@odata.type": "#StorageCollection.StorageCollection",
+            "ETag": "W/\"570254F2\"",
+            "HttpMethods": [
+                "GET",
+                "HEAD"
+            ]
+        },
+        {
+            "@odata.id": "/redfish/v1/Systems/1/Storage/DA000005/Controllers/0",
+            "@odata.type": "#StorageController.v1_0_0.StorageController",
+            "ETag": "W/\"10FC52E5\"",
+            "HttpMethods": [
+                "GET",
+                "HEAD",
+                "PATCH"
+            ]
+        },
+        {
+            "@odata.id": "/redfish/v1/Systems/1/Storage/DA000007/Controllers/0",
+            "@odata.type": "#StorageController.v1_0_0.StorageController",
+            "ETag": "W/\"10FC52E5\"",
+            "HttpMethods": [
+                "GET",
+                "HEAD",
+                "PATCH"
+            ]
+        },
+        {
+            "@odata.id": "/redfish/v1/Systems/1/Storage/DA000005/Controllers",
+            "@odata.type": "#StorageControllerCollection.StorageControllerCollection",
+            "ETag": "W/\"AA6D42B0\"",
+            "HttpMethods": [
+                "GET",
+                "HEAD"
+            ]
+        },
+        {
+            "@odata.id": "/redfish/v1/Systems/1/Storage/DA000007/Controllers",
+            "@odata.type": "#StorageControllerCollection.StorageControllerCollection",
+            "ETag": "W/\"AA6D42B0\"",
+            "HttpMethods": [
+                "GET",
+                "HEAD"
+            ]
+        },
+        {
+            "@odata.id": "/redfish/v1/Systems/1/EthernetInterfaces/141",
+            "@odata.type": "#EthernetInterface.v1_4_1.EthernetInterface",
+            "ETag": "W/\"E9E0DC87\"",
+            "HttpMethods": [
+                "GET",
+                "HEAD",
+                "POST",
+                "PATCH"
+            ]
+        },
+        {
+            "@odata.id": "/redfish/v1/Systems/1/EthernetInterfaces/142",
+            "@odata.type": "#EthernetInterface.v1_4_1.EthernetInterface",
+            "ETag": "W/\"8910C546\"",
+            "HttpMethods": [
+                "GET",
+                "HEAD",
+                "POST",
+                "PATCH"
+            ]
+        },
+        {
+            "@odata.id": "/redfish/v1/Systems/1/EthernetInterfaces/143",
+            "@odata.type": "#EthernetInterface.v1_4_1.EthernetInterface",
+            "ETag": "W/\"40712403\"",
+            "HttpMethods": [
+                "GET",
+                "HEAD",
+                "POST",
+                "PATCH"
+            ]
+        },
+        {
+            "@odata.id": "/redfish/v1/Systems/1/EthernetInterfaces/144",
+            "@odata.type": "#EthernetInterface.v1_4_1.EthernetInterface",
+            "ETag": "W/\"C0A2018D\"",
+            "HttpMethods": [
+                "GET",
+                "HEAD",
+                "POST",
+                "PATCH"
+            ]
+        },
+        {
+            "@odata.id": "/redfish/v1/Systems/1/EthernetInterfaces/5",
+            "@odata.type": "#EthernetInterface.v1_4_1.EthernetInterface",
+            "ETag": "W/\"C4D4ADE7\"",
+            "HttpMethods": [
+                "GET",
+                "HEAD",
+                "POST",
+                "PATCH"
+            ]
+        },
+        {
+            "@odata.id": "/redfish/v1/Systems/1/EthernetInterfaces/6",
+            "@odata.type": "#EthernetInterface.v1_4_1.EthernetInterface",
+            "ETag": "W/\"C0895F2F\"",
+            "HttpMethods": [
+                "GET",
+                "HEAD",
+                "POST",
+                "PATCH"
+            ]
+        },
+        {
+            "@odata.id": "/redfish/v1/Systems/1/EthernetInterfaces/7",
+            "@odata.type": "#EthernetInterface.v1_4_1.EthernetInterface",
+            "ETag": "W/\"09E8BE6A\"",
+            "HttpMethods": [
+                "GET",
+                "HEAD",
+                "POST",
+                "PATCH"
+            ]
+        },
+        {
+            "@odata.id": "/redfish/v1/Systems/1/EthernetInterfaces/8",
+            "@odata.type": "#EthernetInterface.v1_4_1.EthernetInterface",
+            "ETag": "W/\"1A5E1272\"",
+            "HttpMethods": [
+                "GET",
+                "HEAD",
+                "POST",
+                "PATCH"
+            ]
+        },
+        {
+            "@odata.id": "/redfish/v1/Systems/1/EthernetInterfaces",
+            "@odata.type": "#EthernetInterfaceCollection.EthernetInterfaceCollection",
+            "ETag": "W/\"D602A98A\"",
+            "HttpMethods": [
+                "GET",
+                "HEAD"
+            ]
+        },
+        {
+            "@odata.id": "/redfish/v1/Managers/1/BackupRestoreService",
+            "@odata.type": "#HpeiLOBackupRestoreService.v2_2_0.HpeiLOBackupRestoreService",
+            "ETag": "W/\"9FD2104B\"",
+            "HttpMethods": [
+                "GET",
+                "HEAD",
+                "PATCH"
+            ]
+        },
+        {
+            "@odata.id": "/redfish/v1/Managers/1/BackupRestoreService/BackupFiles",
+            "@odata.type": "#HpeiLOBackupFileCollection.HpeiLOBackupFileCollection",
+            "ETag": "W/\"AC303DD3\"",
+            "HttpMethods": [
+                "GET",
+                "HEAD",
+                "POST"
+            ]
+        },
+        {
+            "@odata.id": "/redfish/v1/Managers/1/SecurityService/CertificateAuthentication",
+            "@odata.type": "#HpeCertAuth.v1_1_0.HpeCertAuth",
+            "ETag": "W/\"ACE7CC89\"",
+            "HttpMethods": [
+                "GET",
+                "HEAD",
+                "POST",
+                "PATCH"
+            ]
+        },
+        {
+            "@odata.id": "/redfish/v1/Managers/1/SecurityService/CertificateAuthentication/CACertificates",
+            "@odata.type": "#HpeCertificateCollection.HpeCertificateCollection",
+            "ETag": "W/\"75983E8D\"",
+            "HttpMethods": [
+                "GET",
+                "HEAD"
+            ]
+        },
+        {
+            "@odata.id": "/redfish/v1/Chassis/1/NetworkAdapters/DE07A000",
+            "@odata.type": "#NetworkAdapter.v1_9_0.NetworkAdapter",
+            "ETag": "W/\"4DFAAF27\"",
+            "HttpMethods": [
+                "GET",
+                "HEAD",
+                "POST",
+                "PATCH"
+            ]
+        },
+        {
+            "@odata.id": "/redfish/v1/Chassis/1/NetworkAdapters/DE082000",
+            "@odata.type": "#NetworkAdapter.v1_9_0.NetworkAdapter",
+            "ETag": "W/\"61D94ABE\"",
+            "HttpMethods": [
+                "GET",
+                "HEAD",
+                "POST",
+                "PATCH"
+            ]
+        },
+        {
+            "@odata.id": "/redfish/v1/Chassis/1/NetworkAdapters/DE07A000/Settings",
+            "@odata.type": "#NetworkAdapter.v1_9_0.NetworkAdapter",
+            "ETag": "W/\"67DB3CF2\"",
+            "HttpMethods": [
+                "GET",
+                "HEAD",
+                "PATCH"
+            ]
+        },
+        {
+            "@odata.id": "/redfish/v1/Chassis/1/NetworkAdapters/DE082000/Settings",
+            "@odata.type": "#NetworkAdapter.v1_9_0.NetworkAdapter",
+            "ETag": "W/\"77880D60\"",
+            "HttpMethods": [
+                "GET",
+                "HEAD",
+                "PATCH"
+            ]
+        },
+        {
+            "@odata.id": "/redfish/v1/Chassis/1/NetworkAdapters",
+            "@odata.type": "#NetworkAdapterCollection.NetworkAdapterCollection",
+            "ETag": "W/\"2B729CB1\"",
+            "HttpMethods": [
+                "GET",
+                "HEAD"
+            ]
+        },
+        {
+            "@odata.id": "/redfish/v1/Systems/1/NetworkInterfaces/DE07A000",
+            "@odata.type": "#NetworkInterface.v1_2_1.NetworkInterface",
+            "ETag": "W/\"2B606480\"",
+            "HttpMethods": [
+                "GET",
+                "HEAD"
+            ]
+        },
+        {
+            "@odata.id": "/redfish/v1/Systems/1/NetworkInterfaces/DE082000",
+            "@odata.type": "#NetworkInterface.v1_2_1.NetworkInterface",
+            "ETag": "W/\"BED84CA8\"",
+            "HttpMethods": [
+                "GET",
+                "HEAD"
+            ]
+        },
+        {
+            "@odata.id": "/redfish/v1/Systems/1/NetworkInterfaces",
+            "@odata.type": "#NetworkInterfaceCollection.NetworkInterfaceCollection",
+            "ETag": "W/\"2B729CB1\"",
+            "HttpMethods": [
+                "GET",
+                "HEAD"
+            ]
+        },
+        {
+            "@odata.id": "/redfish/v1/Chassis/1/NetworkAdapters/DE07A000/NetworkDeviceFunctions/1",
+            "@odata.type": "#NetworkDeviceFunction.v1_8_0.NetworkDeviceFunction",
+            "ETag": "W/\"80212509\"",
+            "HttpMethods": [
+                "GET",
+                "HEAD",
+                "POST",
+                "PATCH"
+            ]
+        },
+        {
+            "@odata.id": "/redfish/v1/Chassis/1/NetworkAdapters/DE07A000/NetworkDeviceFunctions/10",
+            "@odata.type": "#NetworkDeviceFunction.v1_8_0.NetworkDeviceFunction",
+            "ETag": "W/\"9BC270F9\"",
+            "HttpMethods": [
+                "GET",
+                "HEAD",
+                "POST",
+                "PATCH"
+            ]
+        },
+        {
+            "@odata.id": "/redfish/v1/Chassis/1/NetworkAdapters/DE07A000/NetworkDeviceFunctions/11",
+            "@odata.type": "#NetworkDeviceFunction.v1_8_0.NetworkDeviceFunction",
+            "ETag": "W/\"9811378C\"",
+            "HttpMethods": [
+                "GET",
+                "HEAD",
+                "POST",
+                "PATCH"
+            ]
+        },
+        {
+            "@odata.id": "/redfish/v1/Chassis/1/NetworkAdapters/DE07A000/NetworkDeviceFunctions/12",
+            "@odata.type": "#NetworkDeviceFunction.v1_8_0.NetworkDeviceFunction",
+            "ETag": "W/\"CCE94F5B\"",
+            "HttpMethods": [
+                "GET",
+                "HEAD",
+                "POST",
+                "PATCH"
+            ]
+        },
+        {
+            "@odata.id": "/redfish/v1/Chassis/1/NetworkAdapters/DE07A000/NetworkDeviceFunctions/13",
+            "@odata.type": "#NetworkDeviceFunction.v1_8_0.NetworkDeviceFunction",
+            "ETag": "W/\"A97992A0\"",
+            "HttpMethods": [
+                "GET",
+                "HEAD",
+                "POST",
+                "PATCH"
+            ]
+        },
+        {
+            "@odata.id": "/redfish/v1/Chassis/1/NetworkAdapters/DE07A000/NetworkDeviceFunctions/14",
+            "@odata.type": "#NetworkDeviceFunction.v1_8_0.NetworkDeviceFunction",
+            "ETag": "W/\"8B73E367\"",
+            "HttpMethods": [
+                "GET",
+                "HEAD",
+                "POST",
+                "PATCH"
+            ]
+        },
+        {
+            "@odata.id": "/redfish/v1/Chassis/1/NetworkAdapters/DE07A000/NetworkDeviceFunctions/15",
+            "@odata.type": "#NetworkDeviceFunction.v1_8_0.NetworkDeviceFunction",
+            "ETag": "W/\"AEDF1C4A\"",
+            "HttpMethods": [
+                "GET",
+                "HEAD",
+                "POST",
+                "PATCH"
+            ]
+        },
+        {
+            "@odata.id": "/redfish/v1/Chassis/1/NetworkAdapters/DE07A000/NetworkDeviceFunctions/16",
+            "@odata.type": "#NetworkDeviceFunction.v1_8_0.NetworkDeviceFunction",
+            "ETag": "W/\"F302C531\"",
+            "HttpMethods": [
+                "GET",
+                "HEAD",
+                "POST",
+                "PATCH"
+            ]
+        },
+        {
+            "@odata.id": "/redfish/v1/Chassis/1/NetworkAdapters/DE07A000/NetworkDeviceFunctions/2",
+            "@odata.type": "#NetworkDeviceFunction.v1_8_0.NetworkDeviceFunction",
+            "ETag": "W/\"ABB4BAD8\"",
+            "HttpMethods": [
+                "GET",
+                "HEAD",
+                "POST",
+                "PATCH"
+            ]
+        },
+        {
+            "@odata.id": "/redfish/v1/Chassis/1/NetworkAdapters/DE07A000/NetworkDeviceFunctions/3",
+            "@odata.type": "#NetworkDeviceFunction.v1_8_0.NetworkDeviceFunction",
+            "ETag": "W/\"B2C7CF97\"",
+            "HttpMethods": [
+                "GET",
+                "HEAD",
+                "POST",
+                "PATCH"
+            ]
+        },
+        {
+            "@odata.id": "/redfish/v1/Chassis/1/NetworkAdapters/DE07A000/NetworkDeviceFunctions/4",
+            "@odata.type": "#NetworkDeviceFunction.v1_8_0.NetworkDeviceFunction",
+            "ETag": "W/\"FC9F857A\"",
+            "HttpMethods": [
+                "GET",
+                "HEAD",
+                "POST",
+                "PATCH"
+            ]
+        },
+        {
+            "@odata.id": "/redfish/v1/Chassis/1/NetworkAdapters/DE07A000/NetworkDeviceFunctions/5",
+            "@odata.type": "#NetworkDeviceFunction.v1_8_0.NetworkDeviceFunction",
+            "ETag": "W/\"9090B697\"",
+            "HttpMethods": [
+                "GET",
+                "HEAD",
+                "POST",
+                "PATCH"
+            ]
+        },
+        {
+            "@odata.id": "/redfish/v1/Chassis/1/NetworkAdapters/DE07A000/NetworkDeviceFunctions/6",
+            "@odata.type": "#NetworkDeviceFunction.v1_8_0.NetworkDeviceFunction",
+            "ETag": "W/\"BB052946\"",
+            "HttpMethods": [
+                "GET",
+                "HEAD",
+                "POST",
+                "PATCH"
+            ]
+        },
+        {
+            "@odata.id": "/redfish/v1/Chassis/1/NetworkAdapters/DE07A000/NetworkDeviceFunctions/7",
+            "@odata.type": "#NetworkDeviceFunction.v1_8_0.NetworkDeviceFunction",
+            "ETag": "W/\"8FBC3B76\"",
+            "HttpMethods": [
+                "GET",
+                "HEAD",
+                "POST",
+                "PATCH"
+            ]
+        },
+        {
+            "@odata.id": "/redfish/v1/Chassis/1/NetworkAdapters/DE07A000/NetworkDeviceFunctions/8",
+            "@odata.type": "#NetworkDeviceFunction.v1_8_0.NetworkDeviceFunction",
+            "ETag": "W/\"DC58DCC5\"",
+            "HttpMethods": [
+                "GET",
+                "HEAD",
+                "POST",
+                "PATCH"
+            ]
+        },
+        {
+            "@odata.id": "/redfish/v1/Chassis/1/NetworkAdapters/DE07A000/NetworkDeviceFunctions/9",
+            "@odata.type": "#NetworkDeviceFunction.v1_8_0.NetworkDeviceFunction",
+            "ETag": "W/\"B9C8013E\"",
+            "HttpMethods": [
+                "GET",
+                "HEAD",
+                "POST",
+                "PATCH"
+            ]
+        },
+        {
+            "@odata.id": "/redfish/v1/Chassis/1/NetworkAdapters/DE082000/NetworkDeviceFunctions/0",
+            "@odata.type": "#NetworkDeviceFunction.v1_8_0.NetworkDeviceFunction",
+            "ETag": "W/\"4E39A13E\"",
+            "HttpMethods": [
+                "GET",
+                "HEAD",
+                "POST",
+                "PATCH"
+            ]
+        },
+        {
+            "@odata.id": "/redfish/v1/Chassis/1/NetworkAdapters/DE082000/NetworkDeviceFunctions/1",
+            "@odata.type": "#NetworkDeviceFunction.v1_8_0.NetworkDeviceFunction",
+            "ETag": "W/\"1E7E30ED\"",
+            "HttpMethods": [
+                "GET",
+                "HEAD",
+                "POST",
+                "PATCH"
+            ]
+        },
+        {
+            "@odata.id": "/redfish/v1/Chassis/1/NetworkAdapters/DE082000/NetworkDeviceFunctions/2",
+            "@odata.type": "#NetworkDeviceFunction.v1_8_0.NetworkDeviceFunction",
+            "ETag": "W/\"FDF7A722\"",
+            "HttpMethods": [
+                "GET",
+                "HEAD",
+                "POST",
+                "PATCH"
+            ]
+        },
+        {
+            "@odata.id": "/redfish/v1/Chassis/1/NetworkAdapters/DE082000/NetworkDeviceFunctions/3",
+            "@odata.type": "#NetworkDeviceFunction.v1_8_0.NetworkDeviceFunction",
+            "ETag": "W/\"38635F53\"",
+            "HttpMethods": [
+                "GET",
+                "HEAD",
+                "POST",
+                "PATCH"
+            ]
+        },
+        {
+            "@odata.id": "/redfish/v1/Chassis/1/NetworkAdapters/DE082000/NetworkDeviceFunctions/0/Settings",
+            "@odata.type": "#NetworkDeviceFunction.v1_9_0.NetworkDeviceFunction",
+            "ETag": "W/\"67F7F004\"",
+            "HttpMethods": [
+                "GET",
+                "HEAD",
+                "PATCH"
+            ]
+        },
+        {
+            "@odata.id": "/redfish/v1/Chassis/1/NetworkAdapters/DE082000/NetworkDeviceFunctions/1/Settings",
+            "@odata.type": "#NetworkDeviceFunction.v1_9_0.NetworkDeviceFunction",
+            "ETag": "W/\"C2C66341\"",
+            "HttpMethods": [
+                "GET",
+                "HEAD",
+                "PATCH"
+            ]
+        },
+        {
+            "@odata.id": "/redfish/v1/Chassis/1/NetworkAdapters/DE082000/NetworkDeviceFunctions/2/Settings",
+            "@odata.type": "#NetworkDeviceFunction.v1_9_0.NetworkDeviceFunction",
+            "ETag": "W/\"95499708\"",
+            "HttpMethods": [
+                "GET",
+                "HEAD",
+                "PATCH"
+            ]
+        },
+        {
+            "@odata.id": "/redfish/v1/Chassis/1/NetworkAdapters/DE082000/NetworkDeviceFunctions/3/Settings",
+            "@odata.type": "#NetworkDeviceFunction.v1_9_0.NetworkDeviceFunction",
+            "ETag": "W/\"46004A18\"",
+            "HttpMethods": [
+                "GET",
+                "HEAD",
+                "PATCH"
+            ]
+        },
+        {
+            "@odata.id": "/redfish/v1/Chassis/1/NetworkAdapters/DE07A000/NetworkDeviceFunctions",
+            "@odata.type": "#NetworkDeviceFunctionCollection.NetworkDeviceFunctionCollection",
+            "ETag": "W/\"7E1D68CE\"",
+            "HttpMethods": [
+                "GET",
+                "HEAD"
+            ]
+        },
+        {
+            "@odata.id": "/redfish/v1/Chassis/1/NetworkAdapters/DE082000/NetworkDeviceFunctions",
+            "@odata.type": "#NetworkDeviceFunctionCollection.NetworkDeviceFunctionCollection",
+            "ETag": "W/\"4A0202E5\"",
+            "HttpMethods": [
+                "GET",
+                "HEAD"
+            ]
+        },
+        {
+            "@odata.id": "/redfish/v1/Chassis/1/NetworkAdapters/DE07A000/Ports/1",
+            "@odata.type": "#Port.v1_10_0.Port",
+            "ETag": "W/\"B40342B6\"",
+            "HttpMethods": [
+                "GET",
+                "HEAD",
+                "POST",
+                "PATCH"
+            ]
+        },
+        {
+            "@odata.id": "/redfish/v1/Chassis/1/NetworkAdapters/DE07A000/Ports/2",
+            "@odata.type": "#Port.v1_10_0.Port",
+            "ETag": "W/\"C183C29B\"",
+            "HttpMethods": [
+                "GET",
+                "HEAD",
+                "POST",
+                "PATCH"
+            ]
+        },
+        {
+            "@odata.id": "/redfish/v1/Chassis/1/NetworkAdapters/DE07A000/Ports/3",
+            "@odata.type": "#Port.v1_10_0.Port",
+            "ETag": "W/\"E39846DD\"",
+            "HttpMethods": [
+                "GET",
+                "HEAD",
+                "POST",
+                "PATCH"
+            ]
+        },
+        {
+            "@odata.id": "/redfish/v1/Chassis/1/NetworkAdapters/DE07A000/Ports/4",
+            "@odata.type": "#Port.v1_10_0.Port",
+            "ETag": "W/\"5FC518D9\"",
+            "HttpMethods": [
+                "GET",
+                "HEAD",
+                "POST",
+                "PATCH"
+            ]
+        },
+        {
+            "@odata.id": "/redfish/v1/Chassis/1/NetworkAdapters/DE082000/Ports/0",
+            "@odata.type": "#Port.v1_10_0.Port",
+            "ETag": "W/\"F0F853A5\"",
+            "HttpMethods": [
+                "GET",
+                "HEAD",
+                "POST",
+                "PATCH"
+            ]
+        },
+        {
+            "@odata.id": "/redfish/v1/Chassis/1/NetworkAdapters/DE082000/Ports/1",
+            "@odata.type": "#Port.v1_10_0.Port",
+            "ETag": "W/\"FD846D19\"",
+            "HttpMethods": [
+                "GET",
+                "HEAD",
+                "POST",
+                "PATCH"
+            ]
+        },
+        {
+            "@odata.id": "/redfish/v1/Chassis/1/NetworkAdapters/DE082000/Ports/2",
+            "@odata.type": "#Port.v1_10_0.Port",
+            "ETag": "W/\"968F6CCA\"",
+            "HttpMethods": [
+                "GET",
+                "HEAD",
+                "POST",
+                "PATCH"
+            ]
+        },
+        {
+            "@odata.id": "/redfish/v1/Chassis/1/NetworkAdapters/DE082000/Ports/3",
+            "@odata.type": "#Port.v1_10_0.Port",
+            "ETag": "W/\"7C4ABAE1\"",
+            "HttpMethods": [
+                "GET",
+                "HEAD",
+                "POST",
+                "PATCH"
+            ]
+        },
+        {
+            "@odata.id": "/redfish/v1/Chassis/1/NetworkAdapters/DE07A000/Ports/1/Settings",
+            "@odata.type": "#Port.v1_10_0.Port",
+            "ETag": "W/\"D4E43BB6\"",
+            "HttpMethods": [
+                "GET",
+                "HEAD",
+                "PATCH"
+            ]
+        },
+        {
+            "@odata.id": "/redfish/v1/Chassis/1/NetworkAdapters/DE07A000/Ports/2/Settings",
+            "@odata.type": "#Port.v1_10_0.Port",
+            "ETag": "W/\"9ADF39C1\"",
+            "HttpMethods": [
+                "GET",
+                "HEAD",
+                "PATCH"
+            ]
+        },
+        {
+            "@odata.id": "/redfish/v1/Chassis/1/NetworkAdapters/DE07A000/Ports/3/Settings",
+            "@odata.type": "#Port.v1_10_0.Port",
+            "ETag": "W/\"A0C9C7EC\"",
+            "HttpMethods": [
+                "GET",
+                "HEAD",
+                "PATCH"
+            ]
+        },
+        {
+            "@odata.id": "/redfish/v1/Chassis/1/NetworkAdapters/DE07A000/Ports/4/Settings",
+            "@odata.type": "#Port.v1_10_0.Port",
+            "ETag": "W/\"06A93D2F\"",
+            "HttpMethods": [
+                "GET",
+                "HEAD",
+                "PATCH"
+            ]
+        },
+        {
+            "@odata.id": "/redfish/v1/Chassis/1/NetworkAdapters/DE082000/Ports/0/Settings",
+            "@odata.type": "#Port.v1_10_0.Port",
+            "ETag": "W/\"1210396C\"",
+            "HttpMethods": [
+                "GET",
+                "HEAD",
+                "PATCH"
+            ]
+        },
+        {
+            "@odata.id": "/redfish/v1/Chassis/1/NetworkAdapters/DE082000/Ports/1/Settings",
+            "@odata.type": "#Port.v1_10_0.Port",
+            "ETag": "W/\"4D002DE1\"",
+            "HttpMethods": [
+                "GET",
+                "HEAD",
+                "PATCH"
+            ]
+        },
+        {
+            "@odata.id": "/redfish/v1/Chassis/1/NetworkAdapters/DE082000/Ports/2/Settings",
+            "@odata.type": "#Port.v1_10_0.Port",
+            "ETag": "W/\"F1D41CEB\"",
+            "HttpMethods": [
+                "GET",
+                "HEAD",
+                "PATCH"
+            ]
+        },
+        {
+            "@odata.id": "/redfish/v1/Chassis/1/NetworkAdapters/DE082000/Ports/3/Settings",
+            "@odata.type": "#Port.v1_10_0.Port",
+            "ETag": "W/\"C5C13BA2\"",
+            "HttpMethods": [
+                "GET",
+                "HEAD",
+                "PATCH"
+            ]
+        },
+        {
+            "@odata.id": "/redfish/v1/Chassis/1/NetworkAdapters/DE07A000/Ports",
+            "@odata.type": "#PortCollection.PortCollection",
+            "ETag": "W/\"A4DA750C\"",
+            "HttpMethods": [
+                "GET",
+                "HEAD"
+            ]
+        },
+        {
+            "@odata.id": "/redfish/v1/Chassis/1/NetworkAdapters/DE082000/Ports",
+            "@odata.type": "#PortCollection.PortCollection",
+            "ETag": "W/\"BF340009\"",
+            "HttpMethods": [
+                "GET",
+                "HEAD"
+            ]
+        },
+        {
+            "@odata.id": "/redfish/v1/Chassis/1/Devices/1",
+            "@odata.type": "#HpeServerDevice.v2_1_0.HpeServerDevice",
+            "ETag": "W/\"A258CAD1\"",
+            "HttpMethods": [
+                "GET",
+                "HEAD",
+                "PATCH"
+            ]
+        },
+        {
+            "@odata.id": "/redfish/v1/Chassis/1/Devices/2",
+            "@odata.type": "#HpeServerDevice.v2_1_0.HpeServerDevice",
+            "ETag": "W/\"42EFBDBE\"",
+            "HttpMethods": [
+                "GET",
+                "HEAD",
+                "PATCH"
+            ]
+        },
+        {
+            "@odata.id": "/redfish/v1/Chassis/1/Devices/3",
+            "@odata.type": "#HpeServerDevice.v2_1_0.HpeServerDevice",
+            "ETag": "W/\"BAEBBB10\"",
+            "HttpMethods": [
+                "GET",
+                "HEAD",
+                "PATCH"
+            ]
+        },
+        {
+            "@odata.id": "/redfish/v1/Chassis/1/Devices/4",
+            "@odata.type": "#HpeServerDevice.v2_1_0.HpeServerDevice",
+            "ETag": "W/\"AD723830\"",
+            "HttpMethods": [
+                "GET",
+                "HEAD",
+                "PATCH"
+            ]
+        },
+        {
+            "@odata.id": "/redfish/v1/Chassis/1/Devices/5",
+            "@odata.type": "#HpeServerDevice.v2_1_0.HpeServerDevice",
+            "ETag": "W/\"72FF56C4\"",
+            "HttpMethods": [
+                "GET",
+                "HEAD",
+                "PATCH"
+            ]
+        },
+        {
+            "@odata.id": "/redfish/v1/Chassis/1/Devices/6",
+            "@odata.type": "#HpeServerDevice.v2_1_0.HpeServerDevice",
+            "ETag": "W/\"618643F8\"",
+            "HttpMethods": [
+                "GET",
+                "HEAD",
+                "PATCH"
+            ]
+        },
+        {
+            "@odata.id": "/redfish/v1/Chassis/1/Devices/7",
+            "@odata.type": "#HpeServerDevice.v2_1_0.HpeServerDevice",
+            "ETag": "W/\"96249847\"",
+            "HttpMethods": [
+                "GET",
+                "HEAD",
+                "PATCH"
+            ]
+        },
+        {
+            "@odata.id": "/redfish/v1/Chassis/1/Devices/8",
+            "@odata.type": "#HpeServerDevice.v2_1_0.HpeServerDevice",
+            "ETag": "W/\"2D8CC906\"",
+            "HttpMethods": [
+                "GET",
+                "HEAD",
+                "PATCH"
+            ]
+        },
+        {
+            "@odata.id": "/redfish/v1/Chassis/1/Devices",
+            "@odata.type": "#HpeServerDeviceCollection.HpeServerDeviceCollection",
+            "ETag": "W/\"D602A98A\"",
+            "HttpMethods": [
+                "GET",
+                "HEAD"
+            ]
+        },
+        {
+            "@odata.id": "/redfish/v1/Managers/1/RemoteSupportService",
+            "@odata.type": "#HpeRemoteSupport.v2_6_0.HpeRemoteSupport",
+            "ETag": "W/\"E6097FA2\"",
+            "HttpMethods": [
+                "GET",
+                "HEAD",
+                "POST",
+                "PATCH"
+            ]
+        },
+        {
+            "@odata.id": "/redfish/v1/Managers/1/RemoteSupportService/ServiceEventLogs",
+            "@odata.type": "#LogEntryCollection.LogEntryCollection",
+            "ETag": "W/\"75983E8D\"",
+            "HttpMethods": [
+                "GET",
+                "HEAD"
+            ]
+        },
+        {
+            "@odata.id": "/redfish/v1/Systems/1/MemoryDomains",
+            "@odata.type": "#MemoryDomainCollection.MemoryDomainCollection",
+            "ETag": "W/\"75983E8D\"",
+            "HttpMethods": [
+                "GET",
+                "HEAD"
+            ]
+        },
+        {
+            "@odata.id": "/redfish/v1/TaskService/Tasks",
+            "@odata.type": "#TaskCollection.TaskCollection",
+            "ETag": "W/\"75983E8D\"",
+            "HttpMethods": [
+                "GET",
+                "HEAD"
+            ]
+        },
+        {
+            "@odata.id": "/redfish/v1/TaskService",
+            "@odata.type": "#TaskService.v1_1_1.TaskService",
+            "ETag": "W/\"538CCB4A\"",
+            "HttpMethods": [
+                "GET",
+                "HEAD"
+            ]
+        },
+        {
+            "@odata.id": "/redfish/v1/Managers/1/HostInterfaces/1",
+            "@odata.type": "#HostInterface.v1_1_1.HostInterface",
+            "ETag": "W/\"B34B5ADE\"",
+            "HttpMethods": [
+                "GET",
+                "HEAD",
+                "PATCH"
+            ]
+        },
+        {
+            "@odata.id": "/redfish/v1/Managers/1/HostInterfaces",
+            "@odata.type": "#HostInterfaceCollection.HostInterfaceCollection",
+            "ETag": "W/\"AA6D42B0\"",
+            "HttpMethods": [
+                "GET",
+                "HEAD"
+            ]
+        },
+        {
+            "@odata.id": "/redfish/v1/Managers/1/GUIService",
+            "@odata.type": "#HpeiLOGUIService.v1_1_0.HpeiLOGUIService",
+            "ETag": "W/\"F56692AF\"",
+            "HttpMethods": [
+                "GET",
+                "HEAD"
+            ]
+        },
+        {
+            "@odata.id": "/redfish/v1/Systems/1/BootOptions/1",
+            "@odata.type": "#BootOption.v1_0_1.BootOption",
+            "ETag": "W/\"A3A6BF43\"",
+            "HttpMethods": [
+                "GET",
+                "HEAD"
+            ]
+        },
+        {
+            "@odata.id": "/redfish/v1/Systems/1/BootOptions/10",
+            "@odata.type": "#BootOption.v1_0_1.BootOption",
+            "ETag": "W/\"A3A6BF43\"",
+            "HttpMethods": [
+                "GET",
+                "HEAD"
+            ]
+        },
+        {
+            "@odata.id": "/redfish/v1/Systems/1/BootOptions/11",
+            "@odata.type": "#BootOption.v1_0_1.BootOption",
+            "ETag": "W/\"A3A6BF43\"",
+            "HttpMethods": [
+                "GET",
+                "HEAD"
+            ]
+        },
+        {
+            "@odata.id": "/redfish/v1/Systems/1/BootOptions/12",
+            "@odata.type": "#BootOption.v1_0_1.BootOption",
+            "ETag": "W/\"A3A6BF43\"",
+            "HttpMethods": [
+                "GET",
+                "HEAD"
+            ]
+        },
+        {
+            "@odata.id": "/redfish/v1/Systems/1/BootOptions/13",
+            "@odata.type": "#BootOption.v1_0_1.BootOption",
+            "ETag": "W/\"A3A6BF43\"",
+            "HttpMethods": [
+                "GET",
+                "HEAD"
+            ]
+        },
+        {
+            "@odata.id": "/redfish/v1/Systems/1/BootOptions/14",
+            "@odata.type": "#BootOption.v1_0_1.BootOption",
+            "ETag": "W/\"A3A6BF43\"",
+            "HttpMethods": [
+                "GET",
+                "HEAD"
+            ]
+        },
+        {
+            "@odata.id": "/redfish/v1/Systems/1/BootOptions/15",
+            "@odata.type": "#BootOption.v1_0_1.BootOption",
+            "ETag": "W/\"A3A6BF43\"",
+            "HttpMethods": [
+                "GET",
+                "HEAD"
+            ]
+        },
+        {
+            "@odata.id": "/redfish/v1/Systems/1/BootOptions/2",
+            "@odata.type": "#BootOption.v1_0_1.BootOption",
+            "ETag": "W/\"A3A6BF43\"",
+            "HttpMethods": [
+                "GET",
+                "HEAD"
+            ]
+        },
+        {
+            "@odata.id": "/redfish/v1/Systems/1/BootOptions/3",
+            "@odata.type": "#BootOption.v1_0_1.BootOption",
+            "ETag": "W/\"A3A6BF43\"",
+            "HttpMethods": [
+                "GET",
+                "HEAD"
+            ]
+        },
+        {
+            "@odata.id": "/redfish/v1/Systems/1/BootOptions/4",
+            "@odata.type": "#BootOption.v1_0_1.BootOption",
+            "ETag": "W/\"A3A6BF43\"",
+            "HttpMethods": [
+                "GET",
+                "HEAD"
+            ]
+        },
+        {
+            "@odata.id": "/redfish/v1/Systems/1/BootOptions/5",
+            "@odata.type": "#BootOption.v1_0_1.BootOption",
+            "ETag": "W/\"A3A6BF43\"",
+            "HttpMethods": [
+                "GET",
+                "HEAD"
+            ]
+        },
+        {
+            "@odata.id": "/redfish/v1/Systems/1/BootOptions/6",
+            "@odata.type": "#BootOption.v1_0_1.BootOption",
+            "ETag": "W/\"A3A6BF43\"",
+            "HttpMethods": [
+                "GET",
+                "HEAD"
+            ]
+        },
+        {
+            "@odata.id": "/redfish/v1/Systems/1/BootOptions/7",
+            "@odata.type": "#BootOption.v1_0_1.BootOption",
+            "ETag": "W/\"A3A6BF43\"",
+            "HttpMethods": [
+                "GET",
+                "HEAD"
+            ]
+        },
+        {
+            "@odata.id": "/redfish/v1/Systems/1/BootOptions/8",
+            "@odata.type": "#BootOption.v1_0_1.BootOption",
+            "ETag": "W/\"A3A6BF43\"",
+            "HttpMethods": [
+                "GET",
+                "HEAD"
+            ]
+        },
+        {
+            "@odata.id": "/redfish/v1/Systems/1/BootOptions/9",
+            "@odata.type": "#BootOption.v1_0_1.BootOption",
+            "ETag": "W/\"A3A6BF43\"",
+            "HttpMethods": [
+                "GET",
+                "HEAD"
+            ]
+        },
+        {
+            "@odata.id": "/redfish/v1/Systems/1/BootOptions",
+            "@odata.type": "#BootOptionCollection.BootOptionCollection",
+            "ETag": "W/\"401D5C4C\"",
+            "HttpMethods": [
+                "GET",
+                "HEAD"
+            ]
+        },
+        {
+            "@odata.id": "/redfish/v1/Systems/1/SecureEraseReportService",
+            "@odata.type": "#HpeSecureEraseReportService.v1_0_0.HpeSecureEraseReportService",
+            "ETag": "W/\"A45204F5\"",
+            "HttpMethods": [
+                "GET",
+                "HEAD",
+                "POST"
+            ]
+        },
+        {
+            "@odata.id": "/redfish/v1/Systems/1/SecureEraseReportService/SecureEraseReportEntries",
+            "@odata.type": "#HpeSecureEraseReportCollection.HpeSecureEraseReportCollection",
+            "ETag": "W/\"75983E8D\"",
+            "HttpMethods": [
+                "GET",
+                "HEAD"
+            ]
+        },
+        {
+            "@odata.id": "/redfish/v1/Chassis/1/PCIeDevices/256",
+            "@odata.type": "#PCIeDevice.v1_5_0.PCIeDevice",
+            "ETag": "W/\"4DA55F10\"",
+            "HttpMethods": [
+                "GET",
+                "HEAD",
+                "PATCH"
+            ]
+        },
+        {
+            "@odata.id": "/redfish/v1/Chassis/1/PCIeDevices/258",
+            "@odata.type": "#PCIeDevice.v1_5_0.PCIeDevice",
+            "ETag": "W/\"4DA55F10\"",
+            "HttpMethods": [
+                "GET",
+                "HEAD",
+                "PATCH"
+            ]
+        },
+        {
+            "@odata.id": "/redfish/v1/Chassis/1/PCIeDevices/259",
+            "@odata.type": "#PCIeDevice.v1_5_0.PCIeDevice",
+            "ETag": "W/\"4DA55F10\"",
+            "HttpMethods": [
+                "GET",
+                "HEAD",
+                "PATCH"
+            ]
+        },
+        {
+            "@odata.id": "/redfish/v1/Chassis/1/PCIeDevices/260",
+            "@odata.type": "#PCIeDevice.v1_5_0.PCIeDevice",
+            "ETag": "W/\"4DA55F10\"",
+            "HttpMethods": [
+                "GET",
+                "HEAD",
+                "PATCH"
+            ]
+        },
+        {
+            "@odata.id": "/redfish/v1/Chassis/1/PCIeDevices/DE07A000",
+            "@odata.type": "#PCIeDevice.v1_5_0.PCIeDevice",
+            "ETag": "W/\"70C0367C\"",
+            "HttpMethods": [
+                "GET",
+                "HEAD",
+                "PATCH"
+            ]
+        },
+        {
+            "@odata.id": "/redfish/v1/Chassis/1/PCIeDevices/DE082000",
+            "@odata.type": "#PCIeDevice.v1_5_0.PCIeDevice",
+            "ETag": "W/\"B91B511D\"",
+            "HttpMethods": [
+                "GET",
+                "HEAD",
+                "PATCH"
+            ]
+        },
+        {
+            "@odata.id": "/redfish/v1/Chassis/1/PCIeDevices",
+            "@odata.type": "#PCIeDeviceCollection.PCIeDeviceCollection",
+            "ETag": "W/\"D5EC731D\"",
+            "HttpMethods": [
+                "GET",
+                "HEAD"
+            ]
+        },
+        {
+            "@odata.id": "/redfish/v1/Chassis/1/PCIeSlots",
+            "@odata.type": "#PCIeSlots.v1_3_0.PCIeSlots",
+            "ETag": "W/\"0ED3C2F2\"",
+            "HttpMethods": [
+                "GET",
+                "HEAD"
+            ]
+        },
+        {
+            "@odata.id": "/redfish/v1/Chassis/1/PCIeDevices/256/PCIeFunctions/1",
+            "@odata.type": "#PCIeFunction.v1_2_3.PCIeFunction",
+            "ETag": "W/\"A3A6BF43\"",
+            "HttpMethods": [
+                "GET",
+                "HEAD"
+            ]
+        },
+        {
+            "@odata.id": "/redfish/v1/Chassis/1/PCIeDevices/258/PCIeFunctions/1",
+            "@odata.type": "#PCIeFunction.v1_2_3.PCIeFunction",
+            "ETag": "W/\"A3A6BF43\"",
+            "HttpMethods": [
+                "GET",
+                "HEAD"
+            ]
+        },
+        {
+            "@odata.id": "/redfish/v1/Chassis/1/PCIeDevices/259/PCIeFunctions/1",
+            "@odata.type": "#PCIeFunction.v1_2_3.PCIeFunction",
+            "ETag": "W/\"A3A6BF43\"",
+            "HttpMethods": [
+                "GET",
+                "HEAD"
+            ]
+        },
+        {
+            "@odata.id": "/redfish/v1/Chassis/1/PCIeDevices/260/PCIeFunctions/1",
+            "@odata.type": "#PCIeFunction.v1_2_3.PCIeFunction",
+            "ETag": "W/\"A3A6BF43\"",
+            "HttpMethods": [
+                "GET",
+                "HEAD"
+            ]
+        },
+        {
+            "@odata.id": "/redfish/v1/Chassis/1/PCIeDevices/DE07A000/PCIeFunctions/1",
+            "@odata.type": "#PCIeFunction.v1_2_3.PCIeFunction",
+            "ETag": "W/\"2D186009\"",
+            "HttpMethods": [
+                "GET",
+                "HEAD"
+            ]
+        },
+        {
+            "@odata.id": "/redfish/v1/Chassis/1/PCIeDevices/DE07A000/PCIeFunctions/10",
+            "@odata.type": "#PCIeFunction.v1_2_3.PCIeFunction",
+            "ETag": "W/\"0C5E73A1\"",
+            "HttpMethods": [
+                "GET",
+                "HEAD"
+            ]
+        },
+        {
+            "@odata.id": "/redfish/v1/Chassis/1/PCIeDevices/DE07A000/PCIeFunctions/11",
+            "@odata.type": "#PCIeFunction.v1_2_3.PCIeFunction",
+            "ETag": "W/\"6BA9E7D7\"",
+            "HttpMethods": [
+                "GET",
+                "HEAD"
+            ]
+        },
+        {
+            "@odata.id": "/redfish/v1/Chassis/1/PCIeDevices/DE07A000/PCIeFunctions/12",
+            "@odata.type": "#PCIeFunction.v1_2_3.PCIeFunction",
+            "ETag": "W/\"871E0CD4\"",
+            "HttpMethods": [
+                "GET",
+                "HEAD"
+            ]
+        },
+        {
+            "@odata.id": "/redfish/v1/Chassis/1/PCIeDevices/DE07A000/PCIeFunctions/13",
+            "@odata.type": "#PCIeFunction.v1_2_3.PCIeFunction",
+            "ETag": "W/\"E0E998A2\"",
+            "HttpMethods": [
+                "GET",
+                "HEAD"
+            ]
+        },
+        {
+            "@odata.id": "/redfish/v1/Chassis/1/PCIeDevices/DE07A000/PCIeFunctions/14",
+            "@odata.type": "#PCIeFunction.v1_2_3.PCIeFunction",
+            "ETag": "W/\"48F12438\"",
+            "HttpMethods": [
+                "GET",
+                "HEAD"
+            ]
+        },
+        {
+            "@odata.id": "/redfish/v1/Chassis/1/PCIeDevices/DE07A000/PCIeFunctions/15",
+            "@odata.type": "#PCIeFunction.v1_2_3.PCIeFunction",
+            "ETag": "W/\"2F06B04E\"",
+            "HttpMethods": [
+                "GET",
+                "HEAD"
+            ]
+        },
+        {
+            "@odata.id": "/redfish/v1/Chassis/1/PCIeDevices/DE07A000/PCIeFunctions/16",
+            "@odata.type": "#PCIeFunction.v1_2_3.PCIeFunction",
+            "ETag": "W/\"8323AC5A\"",
+            "HttpMethods": [
+                "GET",
+                "HEAD"
+            ]
+        },
+        {
+            "@odata.id": "/redfish/v1/Chassis/1/PCIeDevices/DE07A000/PCIeFunctions/2",
+            "@odata.type": "#PCIeFunction.v1_2_3.PCIeFunction",
+            "ETag": "W/\"8500DC93\"",
+            "HttpMethods": [
+                "GET",
+                "HEAD"
+            ]
+        },
+        {
+            "@odata.id": "/redfish/v1/Chassis/1/PCIeDevices/DE07A000/PCIeFunctions/3",
+            "@odata.type": "#PCIeFunction.v1_2_3.PCIeFunction",
+            "ETag": "W/\"E2F748E5\"",
+            "HttpMethods": [
+                "GET",
+                "HEAD"
+            ]
+        },
+        {
+            "@odata.id": "/redfish/v1/Chassis/1/PCIeDevices/DE07A000/PCIeFunctions/4",
+            "@odata.type": "#PCIeFunction.v1_2_3.PCIeFunction",
+            "ETag": "W/\"0E40A3E6\"",
+            "HttpMethods": [
+                "GET",
+                "HEAD"
+            ]
+        },
+        {
+            "@odata.id": "/redfish/v1/Chassis/1/PCIeDevices/DE07A000/PCIeFunctions/5",
+            "@odata.type": "#PCIeFunction.v1_2_3.PCIeFunction",
+            "ETag": "W/\"69B73790\"",
+            "HttpMethods": [
+                "GET",
+                "HEAD"
+            ]
+        },
+        {
+            "@odata.id": "/redfish/v1/Chassis/1/PCIeDevices/DE07A000/PCIeFunctions/6",
+            "@odata.type": "#PCIeFunction.v1_2_3.PCIeFunction",
+            "ETag": "W/\"C1AF8B0A\"",
+            "HttpMethods": [
+                "GET",
+                "HEAD"
+            ]
+        },
+        {
+            "@odata.id": "/redfish/v1/Chassis/1/PCIeDevices/DE07A000/PCIeFunctions/7",
+            "@odata.type": "#PCIeFunction.v1_2_3.PCIeFunction",
+            "ETag": "W/\"A6581F7C\"",
+            "HttpMethods": [
+                "GET",
+                "HEAD"
+            ]
+        },
+        {
+            "@odata.id": "/redfish/v1/Chassis/1/PCIeDevices/DE07A000/PCIeFunctions/8",
+            "@odata.type": "#PCIeFunction.v1_2_3.PCIeFunction",
+            "ETag": "W/\"C3B15B4D\"",
+            "HttpMethods": [
+                "GET",
+                "HEAD"
+            ]
+        },
+        {
+            "@odata.id": "/redfish/v1/Chassis/1/PCIeDevices/DE07A000/PCIeFunctions/9",
+            "@odata.type": "#PCIeFunction.v1_2_3.PCIeFunction",
+            "ETag": "W/\"A446CF3B\"",
+            "HttpMethods": [
+                "GET",
+                "HEAD"
+            ]
+        },
+        {
+            "@odata.id": "/redfish/v1/Chassis/1/PCIeDevices/DE082000/PCIeFunctions/0",
+            "@odata.type": "#PCIeFunction.v1_2_3.PCIeFunction",
+            "ETag": "W/\"E6624F75\"",
+            "HttpMethods": [
+                "GET",
+                "HEAD"
+            ]
+        },
+        {
+            "@odata.id": "/redfish/v1/Chassis/1/PCIeDevices/DE082000/PCIeFunctions/1",
+            "@odata.type": "#PCIeFunction.v1_2_3.PCIeFunction",
+            "ETag": "W/\"46EF29DF\"",
+            "HttpMethods": [
+                "GET",
+                "HEAD"
+            ]
+        },
+        {
+            "@odata.id": "/redfish/v1/Chassis/1/PCIeDevices/DE082000/PCIeFunctions/2",
+            "@odata.type": "#PCIeFunction.v1_2_3.PCIeFunction",
+            "ETag": "W/\"A0BEC097\"",
+            "HttpMethods": [
+                "GET",
+                "HEAD"
+            ]
+        },
+        {
+            "@odata.id": "/redfish/v1/Chassis/1/PCIeDevices/DE082000/PCIeFunctions/3",
+            "@odata.type": "#PCIeFunction.v1_2_3.PCIeFunction",
+            "ETag": "W/\"BFCCDDA8\"",
+            "HttpMethods": [
+                "GET",
+                "HEAD"
+            ]
+        },
+        {
+            "@odata.id": "/redfish/v1/Chassis/1/PCIeDevices/256/PCIeFunctions",
+            "@odata.type": "#PCIeFunctionCollection.PCIeFunctionCollection",
+            "ETag": "W/\"AA6D42B0\"",
+            "HttpMethods": [
+                "GET",
+                "HEAD"
+            ]
+        },
+        {
+            "@odata.id": "/redfish/v1/Chassis/1/PCIeDevices/258/PCIeFunctions",
+            "@odata.type": "#PCIeFunctionCollection.PCIeFunctionCollection",
+            "ETag": "W/\"AA6D42B0\"",
+            "HttpMethods": [
+                "GET",
+                "HEAD"
+            ]
+        },
+        {
+            "@odata.id": "/redfish/v1/Chassis/1/PCIeDevices/259/PCIeFunctions",
+            "@odata.type": "#PCIeFunctionCollection.PCIeFunctionCollection",
+            "ETag": "W/\"AA6D42B0\"",
+            "HttpMethods": [
+                "GET",
+                "HEAD"
+            ]
+        },
+        {
+            "@odata.id": "/redfish/v1/Chassis/1/PCIeDevices/260/PCIeFunctions",
+            "@odata.type": "#PCIeFunctionCollection.PCIeFunctionCollection",
+            "ETag": "W/\"AA6D42B0\"",
+            "HttpMethods": [
+                "GET",
+                "HEAD"
+            ]
+        },
+        {
+            "@odata.id": "/redfish/v1/Chassis/1/PCIeDevices/DE07A000/PCIeFunctions",
+            "@odata.type": "#PCIeFunctionCollection.PCIeFunctionCollection",
+            "ETag": "W/\"7E1D68CE\"",
+            "HttpMethods": [
+                "GET",
+                "HEAD"
+            ]
+        },
+        {
+            "@odata.id": "/redfish/v1/Chassis/1/PCIeDevices/DE082000/PCIeFunctions",
+            "@odata.type": "#PCIeFunctionCollection.PCIeFunctionCollection",
+            "ETag": "W/\"28BCF870\"",
+            "HttpMethods": [
+                "GET",
+                "HEAD"
+            ]
+        },
+        {
+            "@odata.id": "/redfish/v1/Fabrics/3",
+            "@odata.type": "#Fabric.v1_3_0.Fabric",
+            "ETag": "W/\"E9168E33\"",
+            "HttpMethods": [
+                "GET",
+                "HEAD",
+                "POST",
+                "PATCH"
+            ]
+        },
+        {
+            "@odata.id": "/redfish/v1/Fabrics",
+            "@odata.type": "#FabricCollection.FabricCollection",
+            "ETag": "W/\"AA6D42B0\"",
+            "HttpMethods": [
+                "GET",
+                "HEAD"
+            ]
+        },
+        {
+            "@odata.id": "/redfish/v1/Fabrics/3/Switches/0",
+            "@odata.type": "#Switch.v1_9_1.Switch",
+            "ETag": "W/\"95F26848\"",
+            "HttpMethods": [
+                "GET",
+                "HEAD",
+                "POST"
+            ]
+        },
+        {
+            "@odata.id": "/redfish/v1/Fabrics/3/Switches",
+            "@odata.type": "#SwitchCollection.SwitchCollection",
+            "ETag": "W/\"AA6D42B0\"",
+            "HttpMethods": [
+                "GET",
+                "HEAD"
+            ]
+        },
+        {
+            "@odata.id": "/redfish/v1/Fabrics/3/Switches/0/Ports/0",
+            "@odata.type": "#Port.v1_9_0.Port",
+            "ETag": "W/\"774112AC\"",
+            "HttpMethods": [
+                "GET",
+                "HEAD",
+                "POST"
+            ]
+        },
+        {
+            "@odata.id": "/redfish/v1/Fabrics/3/Switches/0/Ports",
+            "@odata.type": "#PortCollection.PortCollection",
+            "ETag": "W/\"AA6D42B0\"",
+            "HttpMethods": [
+                "GET",
+                "HEAD"
+            ]
+        },
+        {
+            "@odata.id": "/redfish/v1/Chassis/1/NetworkAdapters/DE07A000/Metrics",
+            "@odata.type": "#NetworkAdapterMetrics.v1_0_1.NetworkAdapterMetrics",
+            "ETag": "W/\"C1D1F28A\"",
+            "HttpMethods": [
+                "GET",
+                "HEAD",
+                "POST",
+                "PATCH"
+            ]
+        },
+        {
+            "@odata.id": "/redfish/v1/Chassis/1/NetworkAdapters/DE07A000/NetworkDeviceFunctions/1/Metrics",
+            "@odata.type": "#NetworkAdapterMetrics.v1_0_1.NetworkAdapterMetrics",
+            "ETag": "W/\"A2ACD0BB\"",
+            "HttpMethods": [
+                "GET",
+                "HEAD",
+                "POST",
+                "PATCH"
+            ]
+        },
+        {
+            "@odata.id": "/redfish/v1/Chassis/1/NetworkAdapters/DE07A000/NetworkDeviceFunctions/10/Metrics",
+            "@odata.type": "#NetworkAdapterMetrics.v1_0_1.NetworkAdapterMetrics",
+            "ETag": "W/\"F8A8955C\"",
+            "HttpMethods": [
+                "GET",
+                "HEAD",
+                "POST",
+                "PATCH"
+            ]
+        },
+        {
+            "@odata.id": "/redfish/v1/Chassis/1/NetworkAdapters/DE07A000/NetworkDeviceFunctions/11/Metrics",
+            "@odata.type": "#NetworkAdapterMetrics.v1_0_1.NetworkAdapterMetrics",
+            "ETag": "W/\"56A3C6C8\"",
+            "HttpMethods": [
+                "GET",
+                "HEAD",
+                "POST",
+                "PATCH"
+            ]
+        },
+        {
+            "@odata.id": "/redfish/v1/Chassis/1/NetworkAdapters/DE07A000/NetworkDeviceFunctions/12/Metrics",
+            "@odata.type": "#NetworkAdapterMetrics.v1_0_1.NetworkAdapterMetrics",
+            "ETag": "W/\"AA7170A6\"",
+            "HttpMethods": [
+                "GET",
+                "HEAD",
+                "POST",
+                "PATCH"
+            ]
+        },
+        {
+            "@odata.id": "/redfish/v1/Chassis/1/NetworkAdapters/DE07A000/NetworkDeviceFunctions/13/Metrics",
+            "@odata.type": "#NetworkAdapterMetrics.v1_0_1.NetworkAdapterMetrics",
+            "ETag": "W/\"071F1B4F\"",
+            "HttpMethods": [
+                "GET",
+                "HEAD",
+                "POST",
+                "PATCH"
+            ]
+        },
+        {
+            "@odata.id": "/redfish/v1/Chassis/1/NetworkAdapters/DE07A000/NetworkDeviceFunctions/14/Metrics",
+            "@odata.type": "#NetworkAdapterMetrics.v1_0_1.NetworkAdapterMetrics",
+            "ETag": "W/\"2D16D1CF\"",
+            "HttpMethods": [
+                "GET",
+                "HEAD",
+                "POST",
+                "PATCH"
+            ]
+        },
+        {
+            "@odata.id": "/redfish/v1/Chassis/1/NetworkAdapters/DE07A000/NetworkDeviceFunctions/15/Metrics",
+            "@odata.type": "#NetworkAdapterMetrics.v1_0_1.NetworkAdapterMetrics",
+            "ETag": "W/\"831D825B\"",
+            "HttpMethods": [
+                "GET",
+                "HEAD",
+                "POST",
+                "PATCH"
+            ]
+        },
+        {
+            "@odata.id": "/redfish/v1/Chassis/1/NetworkAdapters/DE07A000/NetworkDeviceFunctions/16/Metrics",
+            "@odata.type": "#NetworkAdapterMetrics.v1_0_1.NetworkAdapterMetrics",
+            "ETag": "W/\"EFD9A59C\"",
+            "HttpMethods": [
+                "GET",
+                "HEAD",
+                "POST",
+                "PATCH"
+            ]
+        },
+        {
+            "@odata.id": "/redfish/v1/Chassis/1/NetworkAdapters/DE07A000/NetworkDeviceFunctions/2/Metrics",
+            "@odata.type": "#NetworkAdapterMetrics.v1_0_1.NetworkAdapterMetrics",
+            "ETag": "W/\"88A51A3B\"",
+            "HttpMethods": [
+                "GET",
+                "HEAD",
+                "POST",
+                "PATCH"
+            ]
+        },
+        {
+            "@odata.id": "/redfish/v1/Chassis/1/NetworkAdapters/DE07A000/NetworkDeviceFunctions/3/Metrics",
+            "@odata.type": "#NetworkAdapterMetrics.v1_0_1.NetworkAdapterMetrics",
+            "ETag": "W/\"26AE49AF\"",
+            "HttpMethods": [
+                "GET",
+                "HEAD",
+                "POST",
+                "PATCH"
+            ]
+        },
+        {
+            "@odata.id": "/redfish/v1/Chassis/1/NetworkAdapters/DE07A000/NetworkDeviceFunctions/4/Metrics",
+            "@odata.type": "#NetworkAdapterMetrics.v1_0_1.NetworkAdapterMetrics",
+            "ETag": "W/\"DA7CFFC1\"",
+            "HttpMethods": [
+                "GET",
+                "HEAD",
+                "POST",
+                "PATCH"
+            ]
+        },
+        {
+            "@odata.id": "/redfish/v1/Chassis/1/NetworkAdapters/DE07A000/NetworkDeviceFunctions/5/Metrics",
+            "@odata.type": "#NetworkAdapterMetrics.v1_0_1.NetworkAdapterMetrics",
+            "ETag": "W/\"14C6C671\"",
+            "HttpMethods": [
+                "GET",
+                "HEAD",
+                "POST",
+                "PATCH"
+            ]
+        },
+        {
+            "@odata.id": "/redfish/v1/Chassis/1/NetworkAdapters/DE07A000/NetworkDeviceFunctions/6/Metrics",
+            "@odata.type": "#NetworkAdapterMetrics.v1_0_1.NetworkAdapterMetrics",
+            "ETag": "W/\"5D1B5EA8\"",
+            "HttpMethods": [
+                "GET",
+                "HEAD",
+                "POST",
+                "PATCH"
+            ]
+        },
+        {
+            "@odata.id": "/redfish/v1/Chassis/1/NetworkAdapters/DE07A000/NetworkDeviceFunctions/7/Metrics",
+            "@odata.type": "#NetworkAdapterMetrics.v1_0_1.NetworkAdapterMetrics",
+            "ETag": "W/\"F3100D3C\"",
+            "HttpMethods": [
+                "GET",
+                "HEAD",
+                "POST",
+                "PATCH"
+            ]
+        },
+        {
+            "@odata.id": "/redfish/v1/Chassis/1/NetworkAdapters/DE07A000/NetworkDeviceFunctions/8/Metrics",
+            "@odata.type": "#NetworkAdapterMetrics.v1_0_1.NetworkAdapterMetrics",
+            "ETag": "W/\"7FCF3435\"",
+            "HttpMethods": [
+                "GET",
+                "HEAD",
+                "POST",
+                "PATCH"
+            ]
+        },
+        {
+            "@odata.id": "/redfish/v1/Chassis/1/NetworkAdapters/DE07A000/NetworkDeviceFunctions/9/Metrics",
+            "@odata.type": "#NetworkAdapterMetrics.v1_0_1.NetworkAdapterMetrics",
+            "ETag": "W/\"D2A15FDC\"",
+            "HttpMethods": [
+                "GET",
+                "HEAD",
+                "POST",
+                "PATCH"
+            ]
+        },
+        {
+            "@odata.id": "/redfish/v1/Chassis/1/NetworkAdapters/DE07A000/Ports/1/Metrics",
+            "@odata.type": "#NetworkAdapterMetrics.v1_0_1.NetworkAdapterMetrics",
+            "ETag": "W/\"88861E8E\"",
+            "HttpMethods": [
+                "GET",
+                "HEAD",
+                "POST",
+                "PATCH"
+            ]
+        },
+        {
+            "@odata.id": "/redfish/v1/Chassis/1/NetworkAdapters/DE07A000/Ports/2/Metrics",
+            "@odata.type": "#NetworkAdapterMetrics.v1_0_1.NetworkAdapterMetrics",
+            "ETag": "W/\"4A81608F\"",
+            "HttpMethods": [
+                "GET",
+                "HEAD",
+                "POST",
+                "PATCH"
+            ]
+        },
+        {
+            "@odata.id": "/redfish/v1/Chassis/1/NetworkAdapters/DE07A000/Ports/3/Metrics",
+            "@odata.type": "#NetworkAdapterMetrics.v1_0_1.NetworkAdapterMetrics",
+            "ETag": "W/\"84B21144\"",
+            "HttpMethods": [
+                "GET",
+                "HEAD",
+                "POST",
+                "PATCH"
+            ]
+        },
+        {
+            "@odata.id": "/redfish/v1/Chassis/1/NetworkAdapters/DE07A000/Ports/4/Metrics",
+            "@odata.type": "#NetworkAdapterMetrics.v1_0_1.NetworkAdapterMetrics",
+            "ETag": "W/\"83B94EF6\"",
+            "HttpMethods": [
+                "GET",
+                "HEAD",
+                "POST",
+                "PATCH"
+            ]
+        },
+        {
+            "@odata.id": "/redfish/v1/Chassis/1/NetworkAdapters/DE082000/Metrics",
+            "@odata.type": "#NetworkAdapterMetrics.v1_0_1.NetworkAdapterMetrics",
+            "ETag": "W/\"D623F520\"",
+            "HttpMethods": [
+                "GET",
+                "HEAD",
+                "POST",
+                "PATCH"
+            ]
+        },
+        {
+            "@odata.id": "/redfish/v1/Chassis/1/NetworkAdapters/DE082000/NetworkDeviceFunctions/0/Metrics",
+            "@odata.type": "#NetworkAdapterMetrics.v1_0_1.NetworkAdapterMetrics",
+            "ETag": "W/\"37EB6B1A\"",
+            "HttpMethods": [
+                "GET",
+                "HEAD",
+                "POST",
+                "PATCH"
+            ]
+        },
+        {
+            "@odata.id": "/redfish/v1/Chassis/1/NetworkAdapters/DE082000/NetworkDeviceFunctions/1/Metrics",
+            "@odata.type": "#NetworkAdapterMetrics.v1_0_1.NetworkAdapterMetrics",
+            "ETag": "W/\"B948772B\"",
+            "HttpMethods": [
+                "GET",
+                "HEAD",
+                "POST",
+                "PATCH"
+            ]
+        },
+        {
+            "@odata.id": "/redfish/v1/Chassis/1/NetworkAdapters/DE082000/NetworkDeviceFunctions/2/Metrics",
+            "@odata.type": "#NetworkAdapterMetrics.v1_0_1.NetworkAdapterMetrics",
+            "ETag": "W/\"52495D44\"",
+            "HttpMethods": [
+                "GET",
+                "HEAD",
+                "POST",
+                "PATCH"
+            ]
+        },
+        {
+            "@odata.id": "/redfish/v1/Chassis/1/NetworkAdapters/DE082000/NetworkDeviceFunctions/3/Metrics",
+            "@odata.type": "#NetworkAdapterMetrics.v1_0_1.NetworkAdapterMetrics",
+            "ETag": "W/\"ED1F5001\"",
+            "HttpMethods": [
+                "GET",
+                "HEAD",
+                "POST",
+                "PATCH"
+            ]
+        },
+        {
+            "@odata.id": "/redfish/v1/Chassis/1/NetworkAdapters/DE082000/Ports/0/Metrics",
+            "@odata.type": "#NetworkAdapterMetrics.v1_0_1.NetworkAdapterMetrics",
+            "ETag": "W/\"53D1326B\"",
+            "HttpMethods": [
+                "GET",
+                "HEAD",
+                "POST",
+                "PATCH"
+            ]
+        },
+        {
+            "@odata.id": "/redfish/v1/Chassis/1/NetworkAdapters/DE082000/Ports/1/Metrics",
+            "@odata.type": "#NetworkAdapterMetrics.v1_0_1.NetworkAdapterMetrics",
+            "ETag": "W/\"D2443FAB\"",
+            "HttpMethods": [
+                "GET",
+                "HEAD",
+                "POST",
+                "PATCH"
+            ]
+        },
+        {
+            "@odata.id": "/redfish/v1/Chassis/1/NetworkAdapters/DE082000/Ports/2/Metrics",
+            "@odata.type": "#NetworkAdapterMetrics.v1_0_1.NetworkAdapterMetrics",
+            "ETag": "W/\"E678DBCF\"",
+            "HttpMethods": [
+                "GET",
+                "HEAD",
+                "POST",
+                "PATCH"
+            ]
+        },
+        {
+            "@odata.id": "/redfish/v1/Chassis/1/NetworkAdapters/DE082000/Ports/3/Metrics",
+            "@odata.type": "#NetworkAdapterMetrics.v1_0_1.NetworkAdapterMetrics",
+            "ETag": "W/\"909ED671\"",
+            "HttpMethods": [
+                "GET",
+                "HEAD",
+                "POST",
+                "PATCH"
+            ]
+        }
+    ],
+    "Name": "iLO Directory Service"
+}

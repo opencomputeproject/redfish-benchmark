@@ -1,0 +1,21 @@
+{
+    "@odata.context": "/redfish/v1/$metadata#PCIeDevice.PCIeDevice",
+    "@odata.etag": "W/\"4DA55F10\"",
+    "@odata.id": "/redfish/v1/Chassis/1/PCIeDevices/259",
+    "@odata.type": "#PCIeDevice.v1_5_0.PCIeDevice",
+    "Id": "259",
+    "FirmwareVersion": "4.50 (0x8001D8BB)",
+    "Manufacturer": "INTEL",
+    "Model": "P41638-001",
+    "Name": "Intel(R) Eth E810-XXVDA4T",
+    "PCIeFunctions": {
+        "@odata.id": "/redfish/v1/Chassis/1/PCIeDevices/259/PCIeFunctions"
+    },
+    "PartNumber": "P41638-001",
+    "SKU": "N/A",
+    "SerialNumber": "507C6F0A93EC",
+    "Status": {
+        "Health": "OK",
+        "State": "Enabled"
+    }
+}

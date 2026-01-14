@@ -1,0 +1,51 @@
+{
+    "@odata.context": "/redfish/v1/$metadata#Storage.Storage",
+    "@odata.etag": "W/\"29988E52\"",
+    "@odata.id": "/redfish/v1/Systems/1/Storage/DA000007",
+    "@odata.type": "#Storage.v1_12_0.Storage",
+    "Id": "DA000007",
+    "Controllers": {
+        "@odata.id": "/redfish/v1/Systems/1/Storage/DA000007/Controllers"
+    },
+    "Drives": [
+        {
+            "@odata.id": "/redfish/v1/Systems/1/Storage/DA000007/Drives/F979BD36/"
+        }
+    ],
+    "Links": {
+        "Enclosures": [
+            {
+                "@odata.id": "/redfish/v1/Chassis/1"
+            }
+        ]
+    },
+    "Name": "SATA Storage System",
+    "Status": {
+        "Health": "OK",
+        "State": "Enabled"
+    },
+    "StorageControllers": [
+        {
+            "@odata.id": "/redfish/v1/Systems/1/Storage/DA000007#/StorageControllers/0/",
+            "FirmwareVersion": null,
+            "Location": {
+                "PartLocation": {
+                    "ServiceLabel": "System Board"
+                }
+            },
+            "Manufacturer": "",
+            "MemberId": "0",
+            "Model": "Embedded SATA Controller #2",
+            "Name": "SATA Storage Controller",
+            "PartNumber": "",
+            "SerialNumber": "N/A",
+            "Status": {
+                "Health": null,
+                "State": null
+            },
+            "SupportedDeviceProtocols": [
+                "SATA"
+            ]
+        }
+    ]
+}

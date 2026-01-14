@@ -1,0 +1,31 @@
+{
+    "@odata.context": "/redfish/v1/$metadata#LogEntry.LogEntry",
+    "@odata.etag": "W/\"1EAB41C9\"",
+    "@odata.id": "/redfish/v1/Managers/1/LogServices/IEL/Entries/2",
+    "@odata.type": "#LogEntry.v1_11_0.LogEntry",
+    "Id": "2",
+    "Created": "0000-00-00T00:00:00Z",
+    "EntryType": "Oem",
+    "Message": "Security jumper override detected.  Security disabled!",
+    "MessageArgs": [],
+    "MessageId": "35.104",
+    "Name": "iLO Event Log",
+    "Oem": {
+        "Hpe": {
+            "@odata.context": "/redfish/v1/$metadata#HpeLogEntry.HpeLogEntry",
+            "@odata.type": "#HpeLogEntry.v2_4_0.HpeLogEntry",
+            "Categories": [
+                "Security"
+            ],
+            "Class": 35,
+            "ClassDescription": "iLO 6",
+            "Code": 104,
+            "Count": 1,
+            "EventNumber": 47838,
+            "Severity": "Caution",
+            "Updated": "0000-00-00T00:00:00Z"
+        }
+    },
+    "OemRecordFormat": "Hpe-iLOEventLog",
+    "Severity": "Warning"
+}

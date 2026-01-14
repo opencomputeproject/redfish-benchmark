@@ -1,0 +1,155 @@
+{
+    "@Redfish.Settings": {
+        "@odata.type": "#Settings.v1_0_0.Settings",
+        "ETag": "",
+        "Messages": [
+            {
+                "MessageId": "Base.1.0.Success"
+            }
+        ],
+        "SettingsObject": {
+            "@odata.id": "/redfish/v1/systems/1/bios/oem/hpe/iscsi/settings/"
+        },
+        "Time": null
+    },
+    "@odata.context": "/redfish/v1/$metadata#HpeiSCSISoftwareInitiator.HpeiSCSISoftwareInitiator",
+    "@odata.etag": "W/\"33C10B8F752E3E3E3EAB15D5702025CC\"",
+    "@odata.id": "/redfish/v1/systems/1/bios/oem/hpe/iscsi/",
+    "@odata.type": "#HpeiSCSISoftwareInitiator.v2_0_0.HpeiSCSISoftwareInitiator",
+    "Id": "iscsi",
+    "Name": "iSCSI Software Initiator Current Settings",
+    "Oem": {
+        "Hpe": {
+            "@odata.type": "#HpeBiosExt.v2_0_0.HpeBiosExt",
+            "Links": {
+                "BaseConfigs": {
+                    "@odata.id": "/redfish/v1/systems/1/bios/oem/hpe/iscsi/baseconfigs/"
+                }
+            },
+            "SettingsObject": {
+                "UnmodifiedETag": "W/\"799A62F6A45B9393932369A0EFDDA904\""
+            }
+        }
+    },
+    "iSCSIInitiatorName": "iqn.2015-02.com.hpe:uefi-A55-DL3x5GEN11",
+    "iSCSINicSources": [
+        "Slot3NicBoot1",
+        "Slot3NicBoot2",
+        "Slot3NicBoot3",
+        "Slot3NicBoot4",
+        "Slot21NicBoot1",
+        "Slot21NicBoot2",
+        "Slot21NicBoot3",
+        "Slot21NicBoot4",
+        "Slot21NicBoot5",
+        "Slot21NicBoot6",
+        "Slot21NicBoot7",
+        "Slot21NicBoot8"
+    ],
+    "iSCSISources": [
+        {
+            "StructuredBootString": null,
+            "UEFIDevicePath": null,
+            "iSCSIAttemptInstance": 0,
+            "iSCSIAttemptName": "",
+            "iSCSIAuthenticationMethod": "None",
+            "iSCSIChapSecret": "",
+            "iSCSIChapType": "OneWay",
+            "iSCSIChapUsername": "",
+            "iSCSIConnectRetry": 3,
+            "iSCSIConnectTimeoutMS": 20000,
+            "iSCSIConnection": "Disabled",
+            "iSCSIInitiatorGateway": "0.0.0.0",
+            "iSCSIInitiatorInfoViaDHCP": true,
+            "iSCSIInitiatorIpAddress": "0.0.0.0",
+            "iSCSIInitiatorNetmask": "0.0.0.0",
+            "iSCSIIpAddressType": "IPv4",
+            "iSCSILUN": "0",
+            "iSCSINicSource": null,
+            "iSCSIReverseChapSecret": "",
+            "iSCSIReverseChapUsername": "",
+            "iSCSITargetInfoViaDHCP": true,
+            "iSCSITargetIpAddress": "0.0.0.0",
+            "iSCSITargetName": "",
+            "iSCSITargetTcpPort": 3260
+        },
+        {
+            "StructuredBootString": null,
+            "UEFIDevicePath": null,
+            "iSCSIAttemptInstance": 0,
+            "iSCSIAttemptName": "",
+            "iSCSIAuthenticationMethod": "None",
+            "iSCSIChapSecret": "",
+            "iSCSIChapType": "OneWay",
+            "iSCSIChapUsername": "",
+            "iSCSIConnectRetry": 3,
+            "iSCSIConnectTimeoutMS": 20000,
+            "iSCSIConnection": "Disabled",
+            "iSCSIInitiatorGateway": "0.0.0.0",
+            "iSCSIInitiatorInfoViaDHCP": true,
+            "iSCSIInitiatorIpAddress": "0.0.0.0",
+            "iSCSIInitiatorNetmask": "0.0.0.0",
+            "iSCSIIpAddressType": "IPv4",
+            "iSCSILUN": "0",
+            "iSCSINicSource": null,
+            "iSCSIReverseChapSecret": "",
+            "iSCSIReverseChapUsername": "",
+            "iSCSITargetInfoViaDHCP": true,
+            "iSCSITargetIpAddress": "0.0.0.0",
+            "iSCSITargetName": "",
+            "iSCSITargetTcpPort": 3260
+        },
+        {
+            "StructuredBootString": null,
+            "UEFIDevicePath": null,
+            "iSCSIAttemptInstance": 0,
+            "iSCSIAttemptName": "",
+            "iSCSIAuthenticationMethod": "None",
+            "iSCSIChapSecret": "",
+            "iSCSIChapType": "OneWay",
+            "iSCSIChapUsername": "",
+            "iSCSIConnectRetry": 3,
+            "iSCSIConnectTimeoutMS": 20000,
+            "iSCSIConnection": "Disabled",
+            "iSCSIInitiatorGateway": "0.0.0.0",
+            "iSCSIInitiatorInfoViaDHCP": true,
+            "iSCSIInitiatorIpAddress": "0.0.0.0",
+            "iSCSIInitiatorNetmask": "0.0.0.0",
+            "iSCSIIpAddressType": "IPv4",
+            "iSCSILUN": "0",
+            "iSCSINicSource": null,
+            "iSCSIReverseChapSecret": "",
+            "iSCSIReverseChapUsername": "",
+            "iSCSITargetInfoViaDHCP": true,
+            "iSCSITargetIpAddress": "0.0.0.0",
+            "iSCSITargetName": "",
+            "iSCSITargetTcpPort": 3260
+        },
+        {
+            "StructuredBootString": null,
+            "UEFIDevicePath": null,
+            "iSCSIAttemptInstance": 0,
+            "iSCSIAttemptName": "",
+            "iSCSIAuthenticationMethod": "None",
+            "iSCSIChapSecret": "",
+            "iSCSIChapType": "OneWay",
+            "iSCSIChapUsername": "",
+            "iSCSIConnectRetry": 3,
+            "iSCSIConnectTimeoutMS": 20000,
+            "iSCSIConnection": "Disabled",
+            "iSCSIInitiatorGateway": "0.0.0.0",
+            "iSCSIInitiatorInfoViaDHCP": true,
+            "iSCSIInitiatorIpAddress": "0.0.0.0",
+            "iSCSIInitiatorNetmask": "0.0.0.0",
+            "iSCSIIpAddressType": "IPv4",
+            "iSCSILUN": "0",
+            "iSCSINicSource": null,
+            "iSCSIReverseChapSecret": "",
+            "iSCSIReverseChapUsername": "",
+            "iSCSITargetInfoViaDHCP": true,
+            "iSCSITargetIpAddress": "0.0.0.0",
+            "iSCSITargetName": "",
+            "iSCSITargetTcpPort": 3260
+        }
+    ]
+}

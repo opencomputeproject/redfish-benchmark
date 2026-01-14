@@ -1,0 +1,20 @@
+{
+    "@odata.context": "/redfish/v1/$metadata#LogEntry.LogEntry",
+    "@odata.etag": "W/\"FBDC83E9\"",
+    "@odata.id": "/redfish/v1/Systems/1/LogServices/Event/Entries/97",
+    "@odata.type": "#LogEntry.v1_11_0.LogEntry",
+    "Id": "97",
+    "Created": "2024-08-11T23:24:49Z",
+    "EntryType": "Oem",
+    "EventId": "c61912b4-0af3-72b0-8902-26d44635ef3f",
+    "EventTimestamp": "2024-08-11T23:24:49Z",
+    "Links": {
+        "OriginOfCondition": {
+            "@odata.id": "/redfish/v1/Systems/1/LogServices/IML"
+        }
+    },
+    "MessageId": "iLOEvents.6.7.POSTErrorsOccurred",
+    "Name": "Event",
+    "OemRecordFormat": "Hpe-Event",
+    "Severity": "Warning"
+}

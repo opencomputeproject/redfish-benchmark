@@ -1,0 +1,32 @@
+{
+    "@odata.context": "/redfish/v1/$metadata#LogEntry.LogEntry",
+    "@odata.etag": "W/\"8D2883F9\"",
+    "@odata.id": "/redfish/v1/Managers/1/LogServices/IEL/Entries/32",
+    "@odata.type": "#LogEntry.v1_11_0.LogEntry",
+    "Id": "32",
+    "Created": "2024-08-07T05:00:19Z",
+    "EntryType": "Oem",
+    "Message": "Firmware update success from WebGUI",
+    "MessageArgs": [],
+    "MessageId": "35.1097",
+    "Name": "iLO Event Log",
+    "Oem": {
+        "Hpe": {
+            "@odata.context": "/redfish/v1/$metadata#HpeLogEntry.HpeLogEntry",
+            "@odata.type": "#HpeLogEntry.v2_4_0.HpeLogEntry",
+            "Categories": [
+                "Firmware",
+                "Administration"
+            ],
+            "Class": 35,
+            "ClassDescription": "iLO 6",
+            "Code": 1097,
+            "Count": 1,
+            "EventNumber": 47868,
+            "Severity": "Informational",
+            "Updated": "2024-08-07T05:00:19Z"
+        }
+    },
+    "OemRecordFormat": "Hpe-iLOEventLog",
+    "Severity": "OK"
+}

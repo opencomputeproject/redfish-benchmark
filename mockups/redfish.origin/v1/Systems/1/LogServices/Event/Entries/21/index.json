@@ -1,0 +1,25 @@
+{
+    "@odata.context": "/redfish/v1/$metadata#LogEntry.LogEntry",
+    "@odata.etag": "W/\"7C0A13AF\"",
+    "@odata.id": "/redfish/v1/Systems/1/LogServices/Event/Entries/21",
+    "@odata.type": "#LogEntry.v1_11_0.LogEntry",
+    "Id": "21",
+    "Created": "2024-08-07T04:39:24Z",
+    "EntryType": "Oem",
+    "EventId": "eff29dfd-ef78-bfa2-2451-098499409995",
+    "EventTimestamp": "2024-08-07T04:39:24Z",
+    "Links": {
+        "OriginOfCondition": {
+            "@odata.id": "/redfish/v1/Chassis/1/NetworkAdapters/DE07A000/Ports/0"
+        }
+    },
+    "MessageArgs": [
+        "BCM 57504 10/25GbE 4p SFP28 OCP3 Adptr",
+        "1",
+        "21"
+    ],
+    "MessageId": "NetworkDevice.1.0.ConnectionEstablished",
+    "Name": "Event",
+    "OemRecordFormat": "Hpe-Event",
+    "Severity": "OK"
+}

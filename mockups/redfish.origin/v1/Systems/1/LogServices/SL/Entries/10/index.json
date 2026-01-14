@@ -1,0 +1,35 @@
+{
+    "@odata.context": "/redfish/v1/$metadata#LogEntry.LogEntry",
+    "@odata.etag": "W/\"0C6DD759\"",
+    "@odata.id": "/redfish/v1/Systems/1/LogServices/SL/Entries/10",
+    "@odata.type": "#LogEntry.v1_11_0.LogEntry",
+    "Id": "10",
+    "Created": "2024-08-07T04:38:18Z",
+    "EntryType": "Oem",
+    "Message": "The security state of \"Global Component Integrity\" parameter on security dashboard is \"OK\". State is \"Enabled\" and ignore option is \"False\".",
+    "MessageArgs": [],
+    "MessageId": "55.2",
+    "Name": "Security Log",
+    "Oem": {
+        "Hpe": {
+            "@odata.context": "/redfish/v1/$metadata#HpeLogEntry.HpeLogEntry",
+            "@odata.type": "#HpeLogEntry.v2_4_0.HpeLogEntry",
+            "Categories": [
+                "Security",
+                "Administration",
+                "Configuration"
+            ],
+            "Class": 55,
+            "ClassDescription": "Security Configuration",
+            "Code": 2,
+            "Count": 1,
+            "EventNumber": 5615,
+            "RecommendedAction": "Refer to iLO user manual or  Security Dashboard help page.",
+            "Severity": "Informational",
+            "Updated": "2024-08-07T04:38:18Z",
+            "UserAction": "Not Applicable"
+        }
+    },
+    "OemRecordFormat": "Hpe-SL",
+    "Severity": "OK"
+}

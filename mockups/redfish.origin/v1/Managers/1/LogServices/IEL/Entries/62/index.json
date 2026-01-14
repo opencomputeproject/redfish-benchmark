@@ -1,0 +1,32 @@
+{
+    "@odata.context": "/redfish/v1/$metadata#LogEntry.LogEntry",
+    "@odata.etag": "W/\"6BFAD724\"",
+    "@odata.id": "/redfish/v1/Managers/1/LogServices/IEL/Entries/62",
+    "@odata.type": "#LogEntry.v1_11_0.LogEntry",
+    "Id": "62",
+    "Created": "2024-08-11T21:26:17Z",
+    "EntryType": "Oem",
+    "Message": "Host REST logout: System Administrator",
+    "MessageArgs": [],
+    "MessageId": "35.1132",
+    "Name": "iLO Event Log",
+    "Oem": {
+        "Hpe": {
+            "@odata.context": "/redfish/v1/$metadata#HpeLogEntry.HpeLogEntry",
+            "@odata.type": "#HpeLogEntry.v2_4_0.HpeLogEntry",
+            "Categories": [
+                "Security",
+                "Administration"
+            ],
+            "Class": 35,
+            "ClassDescription": "iLO 6",
+            "Code": 1132,
+            "Count": 1,
+            "EventNumber": 47898,
+            "Severity": "Informational",
+            "Updated": "2024-08-11T21:26:17Z"
+        }
+    },
+    "OemRecordFormat": "Hpe-iLOEventLog",
+    "Severity": "OK"
+}

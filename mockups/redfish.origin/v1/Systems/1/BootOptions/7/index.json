@@ -1,0 +1,12 @@
+{
+    "@odata.context": "/redfish/v1/$metadata#BootOption.BootOption",
+    "@odata.etag": "W/\"A3A6BF43\"",
+    "@odata.id": "/redfish/v1/Systems/1/BootOptions/7",
+    "@odata.type": "#BootOption.v1_0_1.BootOption",
+    "Id": "7",
+    "Alias": "None",
+    "BootOptionReference": "Boot0002",
+    "DisplayName": "Embedded UEFI Shell",
+    "Name": "Boot Option",
+    "UefiDevicePath": "Fv(CDBB7B35-6833-4ED6-9AB2-57D2ACDDF6F0)/FvFile(C57AD6B7-0515-40A8-9D21-551652854E37)"
+}

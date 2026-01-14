@@ -1,0 +1,34 @@
+{
+    "@odata.context": "/redfish/v1/$metadata#LogEntry.LogEntry",
+    "@odata.etag": "W/\"55AD26DD\"",
+    "@odata.id": "/redfish/v1/Systems/1/LogServices/SL/Entries/4",
+    "@odata.type": "#LogEntry.v1_11_0.LogEntry",
+    "Id": "4",
+    "Created": "2024-08-07T04:38:05Z",
+    "EntryType": "Oem",
+    "Message": "PCR Measurements Changed, Component Type iLO PCR Index PCR0",
+    "MessageArgs": [],
+    "MessageId": "55.1607",
+    "Name": "Security Log",
+    "Oem": {
+        "Hpe": {
+            "@odata.context": "/redfish/v1/$metadata#HpeLogEntry.HpeLogEntry",
+            "@odata.type": "#HpeLogEntry.v2_4_0.HpeLogEntry",
+            "Categories": [
+                "Security",
+                "Firmware",
+                "Maintenance"
+            ],
+            "Class": 55,
+            "ClassDescription": "Security Configuration",
+            "Code": 1607,
+            "Count": 1,
+            "EventNumber": 5609,
+            "Severity": "Caution",
+            "Updated": "2024-08-07T04:38:05Z",
+            "UserAction": "None"
+        }
+    },
+    "OemRecordFormat": "Hpe-SL",
+    "Severity": "Warning"
+}

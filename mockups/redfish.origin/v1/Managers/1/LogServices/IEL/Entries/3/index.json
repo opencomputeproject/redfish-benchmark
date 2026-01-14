@@ -1,0 +1,32 @@
+{
+    "@odata.context": "/redfish/v1/$metadata#LogEntry.LogEntry",
+    "@odata.etag": "W/\"7F5AE54C\"",
+    "@odata.id": "/redfish/v1/Managers/1/LogServices/IEL/Entries/3",
+    "@odata.type": "#LogEntry.v1_11_0.LogEntry",
+    "Id": "3",
+    "Created": "2024-08-07T04:37:42Z",
+    "EntryType": "Oem",
+    "Message": "iLO reset by user diagnostics.",
+    "MessageArgs": [],
+    "MessageId": "35.22",
+    "Name": "iLO Event Log",
+    "Oem": {
+        "Hpe": {
+            "@odata.context": "/redfish/v1/$metadata#HpeLogEntry.HpeLogEntry",
+            "@odata.type": "#HpeLogEntry.v2_4_0.HpeLogEntry",
+            "Categories": [
+                "Administration",
+                "Configuration"
+            ],
+            "Class": 35,
+            "ClassDescription": "iLO 6",
+            "Code": 22,
+            "Count": 1,
+            "EventNumber": 47839,
+            "Severity": "Caution",
+            "Updated": "2024-08-07T04:37:42Z"
+        }
+    },
+    "OemRecordFormat": "Hpe-iLOEventLog",
+    "Severity": "Warning"
+}

@@ -1,0 +1,32 @@
+{
+    "@odata.context": "/redfish/v1/$metadata#LogEntry.LogEntry",
+    "@odata.etag": "W/\"87425DEE\"",
+    "@odata.id": "/redfish/v1/Managers/1/LogServices/IEL/Entries/17",
+    "@odata.type": "#LogEntry.v1_11_0.LogEntry",
+    "Id": "17",
+    "Created": "2024-08-07T04:54:17Z",
+    "EntryType": "Oem",
+    "Message": "Firmware update failed   with reason: Update Failed Error: 47",
+    "MessageArgs": [],
+    "MessageId": "35.1096",
+    "Name": "iLO Event Log",
+    "Oem": {
+        "Hpe": {
+            "@odata.context": "/redfish/v1/$metadata#HpeLogEntry.HpeLogEntry",
+            "@odata.type": "#HpeLogEntry.v2_4_0.HpeLogEntry",
+            "Categories": [
+                "Firmware",
+                "Administration"
+            ],
+            "Class": 35,
+            "ClassDescription": "iLO 6",
+            "Code": 1096,
+            "Count": 1,
+            "EventNumber": 47853,
+            "Severity": "Caution",
+            "Updated": "2024-08-07T04:54:17Z"
+        }
+    },
+    "OemRecordFormat": "Hpe-iLOEventLog",
+    "Severity": "Warning"
+}

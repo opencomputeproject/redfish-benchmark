@@ -1,0 +1,10 @@
+{
+    "@odata.etag": "W/\"C5C13BA2\"",
+    "@odata.id": "/redfish/v1/Chassis/1/NetworkAdapters/DE082000/Ports/3/Settings",
+    "@odata.type": "#Port.v1_10_0.Port",
+    "Id": "Settings",
+    "Ethernet": {
+        "LLDPEnabled": false
+    },
+    "Name": "E810 Port Pending Setting"
+}

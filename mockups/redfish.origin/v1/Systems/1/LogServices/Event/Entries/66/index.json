@@ -1,0 +1,23 @@
+{
+    "@odata.context": "/redfish/v1/$metadata#LogEntry.LogEntry",
+    "@odata.etag": "W/\"B8CCA377\"",
+    "@odata.id": "/redfish/v1/Systems/1/LogServices/Event/Entries/66",
+    "@odata.type": "#LogEntry.v1_11_0.LogEntry",
+    "Id": "66",
+    "Created": "2024-08-07T04:57:28Z",
+    "EntryType": "Oem",
+    "EventId": "d32a26cb-08f5-93b7-9410-37e85e500d44",
+    "EventTimestamp": "2024-08-07T04:57:28Z",
+    "Links": {
+        "OriginOfCondition": {
+            "@odata.id": "/redfish/v1/Systems/1"
+        }
+    },
+    "MessageArgs": [
+        "Off"
+    ],
+    "MessageId": "iLOResourceEvents.1.3.IndicatorLEDStateChanged",
+    "Name": "Event",
+    "OemRecordFormat": "Hpe-Event",
+    "Severity": "OK"
+}

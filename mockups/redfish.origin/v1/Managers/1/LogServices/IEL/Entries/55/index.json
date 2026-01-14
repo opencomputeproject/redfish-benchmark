@@ -1,0 +1,32 @@
+{
+    "@odata.context": "/redfish/v1/$metadata#LogEntry.LogEntry",
+    "@odata.etag": "W/\"1E72556A\"",
+    "@odata.id": "/redfish/v1/Managers/1/LogServices/IEL/Entries/55",
+    "@odata.type": "#LogEntry.v1_11_0.LogEntry",
+    "Id": "55",
+    "Created": "2024-08-11T23:23:30Z",
+    "EntryType": "Oem",
+    "Message": "Power on request received by: Automatic Power Recovery.",
+    "MessageArgs": [],
+    "MessageId": "35.115",
+    "Name": "iLO Event Log",
+    "Oem": {
+        "Hpe": {
+            "@odata.context": "/redfish/v1/$metadata#HpeLogEntry.HpeLogEntry",
+            "@odata.type": "#HpeLogEntry.v2_4_0.HpeLogEntry",
+            "Categories": [
+                "Maintenance",
+                "Administration"
+            ],
+            "Class": 35,
+            "ClassDescription": "iLO 6",
+            "Code": 115,
+            "Count": 1,
+            "EventNumber": 47891,
+            "Severity": "Informational",
+            "Updated": "2024-08-11T23:23:30Z"
+        }
+    },
+    "OemRecordFormat": "Hpe-iLOEventLog",
+    "Severity": "OK"
+}

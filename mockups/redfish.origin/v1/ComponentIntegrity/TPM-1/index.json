@@ -1,0 +1,47 @@
+{
+    "@odata.context": "/redfish/v1/$metadata#ComponentIntegrity.ComponentIntegrity",
+    "@odata.etag": "W/\"88734FBA\"",
+    "@odata.id": "/redfish/v1/ComponentIntegrity/TPM-1",
+    "@odata.type": "#ComponentIntegrity.v1_2_0.ComponentIntegrity",
+    "Id": "TPM-1",
+    "Actions": {
+        "#ComponentIntegrity.TPMGetSignedMeasurements": {
+            "PCRSelection@Redfish.AllowableValues": [
+                "PCR0",
+                "PCR8"
+            ],
+            "target": "/redfish/v1/ComponentIntegrity/TPM-1/Actions/ComponentIntegrity.TPMGetSignedMeasurements"
+        }
+    },
+    "ComponentIntegrityEnabled": true,
+    "ComponentIntegrityType": "TPM",
+    "ComponentIntegrityTypeVersion": "iLO 6 v1.59",
+    "Name": "Component Integrity Collection TPM",
+    "TPM": {
+        "ComponentCommunication": {
+            "Sessions": [
+                {
+                    "SessionType": "EncryptedAuthenticated"
+                }
+            ]
+        },
+        "MeasurementSet": {
+            "Measurements": [
+                {
+                    "LastUpdated": "2024-08-11T23:54:16Z",
+                    "Measurement": "nX1uXZTqmCTsRrxFjHoUvXEeETUXOxOYXsflbsDr7+7mWCHiC/Ub0I8412Pbx0Bz",
+                    "MeasurementHashAlgorithm": "SHA384",
+                    "PCR": 0
+                },
+                {
+                    "LastUpdated": "2024-08-11T23:54:18Z",
+                    "Measurement": "aOKMvq+uDD806uvfGGrZ8eytHh+ItJy+HRy8f4KT9C6KyBrWPVYXIcPDr+5Fm9te",
+                    "MeasurementHashAlgorithm": "SHA384",
+                    "PCR": 8
+                }
+            ]
+        },
+        "NonceSizeBytesMaximum": 16
+    },
+    "TargetComponentURI": "/redfish/v1/Managers/1"
+}

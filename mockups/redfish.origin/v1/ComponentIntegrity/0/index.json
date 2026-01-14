@@ -1,0 +1,56 @@
+{
+    "@odata.context": "/redfish/v1/$metadata#ComponentIntegrity.ComponentIntegrity",
+    "@odata.etag": "W/\"20B69657\"",
+    "@odata.id": "/redfish/v1/ComponentIntegrity/0",
+    "@odata.type": "#ComponentIntegrity.v1_2_0.ComponentIntegrity",
+    "Id": "0",
+    "Actions": {
+        "#ComponentIntegrity.SPDMGetSignedMeasurements": {
+            "target": "/redfish/v1/ComponentIntegrity/0/Actions/ComponentIntegrity.SPDMGetSignedMeasurements"
+        }
+    },
+    "ComponentIntegrityEnabled": true,
+    "ComponentIntegrityType": "SPDM",
+    "ComponentIntegrityTypeVersion": "1.0.0",
+    "Name": "Component Integrity",
+    "SPDM": {
+        "IdentityAuthentication": {
+            "ResponderAuthentication": {
+                "VerificationStatus": "Success"
+            }
+        },
+        "MeasurementSet": {
+            "MeasurementSpecification": "DMTF",
+            "Measurements": [
+                {
+                    "Measurement": "S49revQAiVRHNXkrOqwSytZAJxvcboARB1DUDIfS3SE=",
+                    "MeasurementHashAlgorithm": "SHA256",
+                    "MeasurementIndex": 0,
+                    "MeasurementType": "ImmutableROM"
+                },
+                {
+                    "Measurement": "GP6TvzBEk1U83nKkx3Xz46Pcsk6BF1XghqSlrNpPU/Q=",
+                    "MeasurementHashAlgorithm": "SHA256",
+                    "MeasurementIndex": 1,
+                    "MeasurementType": "ImmutableROM"
+                },
+                {
+                    "Measurement": "WayIFWsOGxMLK5Yls5kwSJryoty60YEz/7y4JXd7/Mc=",
+                    "MeasurementHashAlgorithm": "SHA256",
+                    "MeasurementIndex": 2,
+                    "MeasurementType": "ImmutableROM"
+                },
+                {
+                    "Measurement": "jwrudB2QpzPJt1rxgAzcLF3Ta7/nPm+0npjS+pu8Z7A=",
+                    "MeasurementHashAlgorithm": "SHA256",
+                    "MeasurementIndex": 3,
+                    "MeasurementType": "MutableFirmware"
+                }
+            ]
+        },
+        "Requester": {
+            "@odata.id": "/redfish/v1/Managers/1"
+        }
+    },
+    "TargetComponentURI": "/redfish/v1/Chassis/1/NetworkAdapters/DE07A000"
+}

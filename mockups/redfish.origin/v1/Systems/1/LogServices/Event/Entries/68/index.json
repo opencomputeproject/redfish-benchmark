@@ -1,0 +1,23 @@
+{
+    "@odata.context": "/redfish/v1/$metadata#LogEntry.LogEntry",
+    "@odata.etag": "W/\"048E031B\"",
+    "@odata.id": "/redfish/v1/Systems/1/LogServices/Event/Entries/68",
+    "@odata.type": "#LogEntry.v1_11_0.LogEntry",
+    "Id": "68",
+    "Created": "2024-08-07T04:57:47Z",
+    "EntryType": "Oem",
+    "EventId": "62f10fef-5b7c-3096-9e43-8675ee2b0185",
+    "EventTimestamp": "2024-08-07T04:57:47Z",
+    "Links": {
+        "OriginOfCondition": {
+            "@odata.id": "/redfish/v1/Managers/1"
+        }
+    },
+    "MessageArgs": [
+        "Finished"
+    ],
+    "MessageId": "iLOResourceEvents.1.3.FirmwareFlashStatusChanged",
+    "Name": "Event",
+    "OemRecordFormat": "Hpe-Event",
+    "Severity": "OK"
+}

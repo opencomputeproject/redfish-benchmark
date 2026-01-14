@@ -1,0 +1,18 @@
+{
+    "@odata.context": "/redfish/v1/$metadata#HpeUSBPort.HpeUSBPort",
+    "@odata.etag": "W/\"D0D6D1C2\"",
+    "@odata.id": "/redfish/v1/Systems/1/USBPorts/1",
+    "@odata.type": "#HpeUSBPort.v2_0_0.HpeUSBPort",
+    "Id": "1",
+    "Description": "USB Port Connector Information",
+    "InstanceNumber": 1,
+    "Location": "OCP",
+    "Name": "USB Port Connector",
+    "PCIBusNumber": 1,
+    "PCIDeviceNumber": 0,
+    "PCIFunctionNumber": 4,
+    "ParentHubInstance": 254,
+    "SharedCapability": "UnsharedManagement",
+    "SpeedCapability": "USB2HighSpeed",
+    "UEFIDevicePath": "PciRoot(0x2)/Pci(0x7,0x1)/Pci(0x0,0x4)/USB(0x0,0x0)"
+}

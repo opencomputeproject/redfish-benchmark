@@ -1,0 +1,73 @@
+{
+    "@odata.context": "/redfish/v1/$metadata#Drive.Drive",
+    "@odata.etag": "W/\"0A4334BD\"",
+    "@odata.id": "/redfish/v1/Chassis/2/Drives/3",
+    "@odata.type": "#Drive.v1_16_0.Drive",
+    "Id": "3",
+    "Actions": {
+        "#Drive.Reset": {
+            "ResetValue@Redfish.AllowableValues": [
+                "ForceOff",
+                "ForceOn",
+                "PowerCycle"
+            ],
+            "target": "/redfish/v1/Chassis/2/Drives/3/Actions/Drive.Reset"
+        }
+    },
+    "BlockSizeBytes": 0,
+    "CapacityBytes": 1000204886016,
+    "DriveFormFactor": "Drive3_5",
+    "EncryptionStatus": "Unencrypted",
+    "FailurePredicted": false,
+    "HotspareType": "None",
+    "Identifiers": [],
+    "Links": {
+        "Chassis": {
+            "@odata.id": "/redfish/v1/Chassis/2"
+        }
+    },
+    "LocationIndicatorActive": false,
+    "Manufacturer": "",
+    "MediaType": "HDD",
+    "Model": "MB001000GWFGF",
+    "Multipath": false,
+    "Name": "",
+    "Oem": {
+        "Hpe": {
+            "@odata.context": "/redfish/v1/$metadata#HpeiLODriveExt.HpeiLODriveExt",
+            "@odata.type": "#HpeiLODriveExt.v2_0_1.HpeiLODriveExt",
+            "CurrentTemperatureCelsius": 0,
+            "DriveStatus": {
+                "Health": "OK",
+                "State": "Enabled"
+            },
+            "PowerOnHours": 10472,
+            "TemperatureStatus": {
+                "Health": "OK",
+                "State": "Enabled"
+            },
+            "WearStatus": "OK"
+        }
+    },
+    "Operations": [
+        {
+            "OperationName": "",
+            "PercentageComplete": 0
+        }
+    ],
+    "PhysicalLocation": {
+        "PartLocation": {
+            "LocationOrdinalValue": 3,
+            "LocationType": "Bay",
+            "ServiceLabel": "Embedded:Port=1A:Box=3:Bay=3"
+        }
+    },
+    "PredictedMediaLifeLeftPercent": 100,
+    "Protocol": "SATA",
+    "Revision": "HPG3",
+    "SerialNumber": "ZFA1684S",
+    "Status": {
+        "Health": "OK",
+        "State": "Enabled"
+    }
+}

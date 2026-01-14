@@ -1,0 +1,31 @@
+{
+    "@odata.context": "/redfish/v1/$metadata#LogEntry.LogEntry",
+    "@odata.etag": "W/\"302620ED\"",
+    "@odata.id": "/redfish/v1/Managers/1/LogServices/IEL/Entries/25",
+    "@odata.type": "#LogEntry.v1_11_0.LogEntry",
+    "Id": "25",
+    "Created": "2024-08-07T04:57:46Z",
+    "EntryType": "Oem",
+    "Message": "Firmware upgrade started from: 10.43.43.199(DNS name not found).",
+    "MessageArgs": [],
+    "MessageId": "35.1001",
+    "Name": "iLO Event Log",
+    "Oem": {
+        "Hpe": {
+            "@odata.context": "/redfish/v1/$metadata#HpeLogEntry.HpeLogEntry",
+            "@odata.type": "#HpeLogEntry.v2_4_0.HpeLogEntry",
+            "Categories": [
+                "Administration"
+            ],
+            "Class": 35,
+            "ClassDescription": "iLO 6",
+            "Code": 1001,
+            "Count": 1,
+            "EventNumber": 47861,
+            "Severity": "Informational",
+            "Updated": "2024-08-07T04:57:46Z"
+        }
+    },
+    "OemRecordFormat": "Hpe-iLOEventLog",
+    "Severity": "OK"
+}

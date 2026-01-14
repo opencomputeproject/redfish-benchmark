@@ -1,0 +1,520 @@
+{
+    "@odata.context": "/redfish/v1/$metadata#PCIeSlots.PCIeSlots",
+    "@odata.etag": "W/\"0ED3C2F2\"",
+    "@odata.id": "/redfish/v1/Chassis/1/PCIeSlots",
+    "@odata.type": "#PCIeSlots.v1_3_0.PCIeSlots",
+    "Id": "PCIeSlots",
+    "Name": "PCIeSlots",
+    "Slots": [
+        {
+            "HotPluggable": false,
+            "Lanes": 16,
+            "Location": {
+                "PartLocation": {
+                    "LocationOrdinalValue": 3,
+                    "LocationType": "Slot",
+                    "ServiceLabel": "PCI-E Slot 3"
+                }
+            },
+            "PCIeType": "Gen5",
+            "SlotType": "FullLength",
+            "Status": {
+                "Health": "OK",
+                "State": "Enabled"
+            }
+        },
+        {
+            "HotPluggable": false,
+            "Lanes": 8,
+            "Location": {
+                "PartLocation": {
+                    "LocationOrdinalValue": 21,
+                    "LocationType": "Slot",
+                    "ServiceLabel": "OCP Slot 21"
+                }
+            },
+            "PCIeType": "Gen4",
+            "SlotType": "OCP3Small",
+            "Status": {
+                "Health": "OK",
+                "State": "Enabled"
+            }
+        },
+        {
+            "HotPluggable": false,
+            "Lanes": 4,
+            "Location": {
+                "PartLocation": {
+                    "LocationOrdinalValue": 23,
+                    "LocationType": "Slot",
+                    "ServiceLabel": "Storage Controller Slot 23"
+                }
+            },
+            "SlotType": "FullLength",
+            "Status": {
+                "Health": "OK",
+                "State": "Absent"
+            }
+        },
+        {
+            "HotPluggable": true,
+            "Lanes": 4,
+            "Location": {
+                "PartLocation": {
+                    "LocationOrdinalValue": 24,
+                    "LocationType": "Slot",
+                    "ServiceLabel": "NVMe Slot 24"
+                }
+            },
+            "PCIeType": "Gen5",
+            "SlotType": "U2",
+            "Status": {
+                "Health": "OK",
+                "State": "Absent"
+            }
+        },
+        {
+            "HotPluggable": true,
+            "Lanes": 4,
+            "Location": {
+                "PartLocation": {
+                    "LocationOrdinalValue": 26,
+                    "LocationType": "Slot",
+                    "ServiceLabel": "NVMe Slot 26"
+                }
+            },
+            "PCIeType": "Gen5",
+            "SlotType": "U2",
+            "Status": {
+                "Health": "OK",
+                "State": "Absent"
+            }
+        },
+        {
+            "HotPluggable": true,
+            "Lanes": 4,
+            "Location": {
+                "PartLocation": {
+                    "LocationOrdinalValue": 32,
+                    "LocationType": "Slot",
+                    "ServiceLabel": "NVMe Slot 32"
+                }
+            },
+            "PCIeType": "Gen5",
+            "SlotType": "U2",
+            "Status": {
+                "Health": "OK",
+                "State": "Absent"
+            }
+        },
+        {
+            "HotPluggable": true,
+            "Lanes": 4,
+            "Location": {
+                "PartLocation": {
+                    "LocationOrdinalValue": 34,
+                    "LocationType": "Slot",
+                    "ServiceLabel": "NVMe Slot 34"
+                }
+            },
+            "PCIeType": "Gen5",
+            "SlotType": "U2",
+            "Status": {
+                "Health": "OK",
+                "State": "Absent"
+            }
+        },
+        {
+            "HotPluggable": true,
+            "Lanes": 4,
+            "Location": {
+                "PartLocation": {
+                    "LocationOrdinalValue": 36,
+                    "LocationType": "Slot",
+                    "ServiceLabel": "NVMe Slot 36"
+                }
+            },
+            "PCIeType": "Gen5",
+            "SlotType": "U2",
+            "Status": {
+                "Health": "OK",
+                "State": "Absent"
+            }
+        },
+        {
+            "HotPluggable": true,
+            "Lanes": 4,
+            "Location": {
+                "PartLocation": {
+                    "LocationOrdinalValue": 38,
+                    "LocationType": "Slot",
+                    "ServiceLabel": "NVMe Slot 38"
+                }
+            },
+            "PCIeType": "Gen5",
+            "SlotType": "U2",
+            "Status": {
+                "Health": "OK",
+                "State": "Absent"
+            }
+        },
+        {
+            "HotPluggable": true,
+            "Lanes": 4,
+            "Location": {
+                "PartLocation": {
+                    "LocationOrdinalValue": 40,
+                    "LocationType": "Slot",
+                    "ServiceLabel": "NVMe Slot 40"
+                }
+            },
+            "PCIeType": "Gen5",
+            "SlotType": "U2",
+            "Status": {
+                "Health": "OK",
+                "State": "Absent"
+            }
+        },
+        {
+            "HotPluggable": true,
+            "Lanes": 4,
+            "Location": {
+                "PartLocation": {
+                    "LocationOrdinalValue": 42,
+                    "LocationType": "Slot",
+                    "ServiceLabel": "NVMe Slot 42"
+                }
+            },
+            "PCIeType": "Gen5",
+            "SlotType": "U2",
+            "Status": {
+                "Health": "OK",
+                "State": "Absent"
+            }
+        },
+        {
+            "HotPluggable": true,
+            "Lanes": 4,
+            "Location": {
+                "PartLocation": {
+                    "LocationOrdinalValue": 44,
+                    "LocationType": "Slot",
+                    "ServiceLabel": "NVMe Slot 44"
+                }
+            },
+            "PCIeType": "Gen5",
+            "SlotType": "U2",
+            "Status": {
+                "Health": "OK",
+                "State": "Absent"
+            }
+        },
+        {
+            "HotPluggable": true,
+            "Lanes": 4,
+            "Location": {
+                "PartLocation": {
+                    "LocationOrdinalValue": 46,
+                    "LocationType": "Slot",
+                    "ServiceLabel": "NVMe Slot 46"
+                }
+            },
+            "PCIeType": "Gen5",
+            "SlotType": "U2",
+            "Status": {
+                "Health": "OK",
+                "State": "Absent"
+            }
+        },
+        {
+            "HotPluggable": true,
+            "Lanes": 4,
+            "Location": {
+                "PartLocation": {
+                    "LocationOrdinalValue": 48,
+                    "LocationType": "Slot",
+                    "ServiceLabel": "NVMe Slot 48"
+                }
+            },
+            "PCIeType": "Gen5",
+            "SlotType": "U2",
+            "Status": {
+                "State": "UnavailableOffline"
+            }
+        },
+        {
+            "HotPluggable": true,
+            "Lanes": 4,
+            "Location": {
+                "PartLocation": {
+                    "LocationOrdinalValue": 50,
+                    "LocationType": "Slot",
+                    "ServiceLabel": "NVMe Slot 50"
+                }
+            },
+            "PCIeType": "Gen5",
+            "SlotType": "U2",
+            "Status": {
+                "State": "UnavailableOffline"
+            }
+        },
+        {
+            "HotPluggable": true,
+            "Lanes": 4,
+            "Location": {
+                "PartLocation": {
+                    "LocationOrdinalValue": 52,
+                    "LocationType": "Slot",
+                    "ServiceLabel": "NVMe Slot 52"
+                }
+            },
+            "PCIeType": "Gen5",
+            "SlotType": "U2",
+            "Status": {
+                "State": "UnavailableOffline"
+            }
+        },
+        {
+            "HotPluggable": true,
+            "Lanes": 4,
+            "Location": {
+                "PartLocation": {
+                    "LocationOrdinalValue": 54,
+                    "LocationType": "Slot",
+                    "ServiceLabel": "NVMe Slot 54"
+                }
+            },
+            "PCIeType": "Gen5",
+            "SlotType": "U2",
+            "Status": {
+                "State": "UnavailableOffline"
+            }
+        },
+        {
+            "HotPluggable": true,
+            "Lanes": 4,
+            "Location": {
+                "PartLocation": {
+                    "LocationOrdinalValue": 56,
+                    "LocationType": "Slot",
+                    "ServiceLabel": "NVMe Slot 56"
+                }
+            },
+            "PCIeType": "Gen5",
+            "SlotType": "U2",
+            "Status": {
+                "State": "UnavailableOffline"
+            }
+        },
+        {
+            "HotPluggable": true,
+            "Lanes": 4,
+            "Location": {
+                "PartLocation": {
+                    "LocationOrdinalValue": 58,
+                    "LocationType": "Slot",
+                    "ServiceLabel": "NVMe Slot 58"
+                }
+            },
+            "PCIeType": "Gen5",
+            "SlotType": "U2",
+            "Status": {
+                "State": "UnavailableOffline"
+            }
+        },
+        {
+            "HotPluggable": true,
+            "Lanes": 4,
+            "Location": {
+                "PartLocation": {
+                    "LocationOrdinalValue": 60,
+                    "LocationType": "Slot",
+                    "ServiceLabel": "NVMe Slot 60"
+                }
+            },
+            "PCIeType": "Gen5",
+            "SlotType": "U2",
+            "Status": {
+                "State": "UnavailableOffline"
+            }
+        },
+        {
+            "HotPluggable": true,
+            "Lanes": 4,
+            "Location": {
+                "PartLocation": {
+                    "LocationOrdinalValue": 62,
+                    "LocationType": "Slot",
+                    "ServiceLabel": "NVMe Slot 62"
+                }
+            },
+            "PCIeType": "Gen5",
+            "SlotType": "U2",
+            "Status": {
+                "State": "UnavailableOffline"
+            }
+        },
+        {
+            "HotPluggable": true,
+            "Lanes": 4,
+            "Location": {
+                "PartLocation": {
+                    "LocationOrdinalValue": 64,
+                    "LocationType": "Slot",
+                    "ServiceLabel": "NVMe Slot 64"
+                }
+            },
+            "PCIeType": "Gen5",
+            "SlotType": "U2",
+            "Status": {
+                "State": "UnavailableOffline"
+            }
+        },
+        {
+            "HotPluggable": true,
+            "Lanes": 4,
+            "Location": {
+                "PartLocation": {
+                    "LocationOrdinalValue": 66,
+                    "LocationType": "Slot",
+                    "ServiceLabel": "NVMe Slot 66"
+                }
+            },
+            "PCIeType": "Gen5",
+            "SlotType": "U2",
+            "Status": {
+                "State": "UnavailableOffline"
+            }
+        },
+        {
+            "HotPluggable": true,
+            "Lanes": 4,
+            "Location": {
+                "PartLocation": {
+                    "LocationOrdinalValue": 68,
+                    "LocationType": "Slot",
+                    "ServiceLabel": "NVMe Slot 68"
+                }
+            },
+            "PCIeType": "Gen5",
+            "SlotType": "U2",
+            "Status": {
+                "State": "UnavailableOffline"
+            }
+        },
+        {
+            "HotPluggable": true,
+            "Lanes": 4,
+            "Location": {
+                "PartLocation": {
+                    "LocationOrdinalValue": 70,
+                    "LocationType": "Slot",
+                    "ServiceLabel": "NVMe Slot 70"
+                }
+            },
+            "PCIeType": "Gen5",
+            "SlotType": "U2",
+            "Status": {
+                "State": "UnavailableOffline"
+            }
+        },
+        {
+            "HotPluggable": true,
+            "Lanes": 4,
+            "Location": {
+                "PartLocation": {
+                    "LocationOrdinalValue": 72,
+                    "LocationType": "Slot",
+                    "ServiceLabel": "NVMe Slot 72"
+                }
+            },
+            "PCIeType": "Gen5",
+            "SlotType": "U2",
+            "Status": {
+                "State": "UnavailableOffline"
+            }
+        },
+        {
+            "HotPluggable": true,
+            "Lanes": 4,
+            "Location": {
+                "PartLocation": {
+                    "LocationOrdinalValue": 74,
+                    "LocationType": "Slot",
+                    "ServiceLabel": "NVMe Slot 74"
+                }
+            },
+            "PCIeType": "Gen5",
+            "SlotType": "U2",
+            "Status": {
+                "State": "UnavailableOffline"
+            }
+        },
+        {
+            "HotPluggable": true,
+            "Lanes": 4,
+            "Location": {
+                "PartLocation": {
+                    "LocationOrdinalValue": 76,
+                    "LocationType": "Slot",
+                    "ServiceLabel": "NVMe Slot 76"
+                }
+            },
+            "PCIeType": "Gen5",
+            "SlotType": "U2",
+            "Status": {
+                "State": "UnavailableOffline"
+            }
+        },
+        {
+            "HotPluggable": true,
+            "Lanes": 4,
+            "Location": {
+                "PartLocation": {
+                    "LocationOrdinalValue": 78,
+                    "LocationType": "Slot",
+                    "ServiceLabel": "NVMe Slot 78"
+                }
+            },
+            "PCIeType": "Gen5",
+            "SlotType": "U2",
+            "Status": {
+                "State": "UnavailableOffline"
+            }
+        },
+        {
+            "HotPluggable": true,
+            "Lanes": 4,
+            "Location": {
+                "PartLocation": {
+                    "LocationOrdinalValue": 80,
+                    "LocationType": "Slot",
+                    "ServiceLabel": "NVMe Slot 80"
+                }
+            },
+            "PCIeType": "Gen5",
+            "SlotType": "U2",
+            "Status": {
+                "Health": "OK",
+                "State": "Absent"
+            }
+        },
+        {
+            "HotPluggable": true,
+            "Lanes": 4,
+            "Location": {
+                "PartLocation": {
+                    "LocationOrdinalValue": 82,
+                    "LocationType": "Slot",
+                    "ServiceLabel": "NVMe Slot 82"
+                }
+            },
+            "PCIeType": "Gen5",
+            "SlotType": "U2",
+            "Status": {
+                "Health": "OK",
+                "State": "Absent"
+            }
+        }
+    ]
+}

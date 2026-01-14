@@ -1,0 +1,25 @@
+{
+    "@odata.context": "/redfish/v1/$metadata#LogEntry.LogEntry",
+    "@odata.etag": "W/\"5DFEA742\"",
+    "@odata.id": "/redfish/v1/Systems/1/LogServices/Event/Entries/12",
+    "@odata.type": "#LogEntry.v1_11_0.LogEntry",
+    "Id": "12",
+    "Created": "2024-08-07T04:38:18Z",
+    "EntryType": "Oem",
+    "EventId": "426547a8-c572-e0da-6eb0-a41e50229fc2",
+    "EventTimestamp": "2024-08-07T04:38:18Z",
+    "Links": {
+        "OriginOfCondition": {
+            "@odata.id": "/redfish/v1/Managers/1/SecurityService/SecurityDashboard/SecurityParams/8"
+        }
+    },
+    "MessageArgs": [
+        "Risk",
+        "Enabled",
+        "False"
+    ],
+    "MessageId": "iLOSecurityEvents.6.1.SNMPv1AtRisk",
+    "Name": "Event",
+    "OemRecordFormat": "Hpe-Event",
+    "Severity": "Critical"
+}

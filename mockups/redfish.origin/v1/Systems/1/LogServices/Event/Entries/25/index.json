@@ -1,0 +1,25 @@
+{
+    "@odata.context": "/redfish/v1/$metadata#LogEntry.LogEntry",
+    "@odata.etag": "W/\"EB50B7FC\"",
+    "@odata.id": "/redfish/v1/Systems/1/LogServices/Event/Entries/25",
+    "@odata.type": "#LogEntry.v1_11_0.LogEntry",
+    "Id": "25",
+    "Created": "2024-08-07T04:42:36Z",
+    "EntryType": "Oem",
+    "EventId": "2bc7f8cb-5782-3c9c-a461-b1973b7b5ae6",
+    "EventTimestamp": "2024-08-07T04:42:36Z",
+    "Links": {
+        "OriginOfCondition": {
+            "@odata.id": "/redfish/v1/Chassis/1/NetworkAdapters/DE07A000/Ports/1"
+        }
+    },
+    "MessageArgs": [
+        "DE07A000",
+        "1",
+        "all"
+    ],
+    "MessageId": "NetworkDevice.1.0.ConnectionDropped",
+    "Name": "Event",
+    "OemRecordFormat": "Hpe-Event",
+    "Severity": "OK"
+}

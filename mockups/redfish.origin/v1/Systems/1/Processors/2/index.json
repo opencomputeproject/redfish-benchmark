@@ -1,0 +1,35 @@
+{
+    "@odata.context": "/redfish/v1/$metadata#Processor.Processor",
+    "@odata.etag": "W/\"961CB38B\"",
+    "@odata.id": "/redfish/v1/Systems/1/Processors/2",
+    "@odata.type": "#Processor.v1_7_2.Processor",
+    "Id": "2",
+    "Manufacturer": "",
+    "MaxSpeedMHz": 4400,
+    "Model": "",
+    "Name": "Processors",
+    "Oem": {
+        "Hpe": {
+            "@odata.context": "/redfish/v1/$metadata#HpeProcessorExt.HpeProcessorExt",
+            "@odata.type": "#HpeProcessorExt.v2_0_1.HpeProcessorExt",
+            "ConfigStatus": {}
+        }
+    },
+    "PartNumber": "",
+    "ProcessorId": {
+        "EffectiveFamily": "107",
+        "EffectiveModel": "0",
+        "IdentificationRegisters": "0x0000000000000000",
+        "Step": "0",
+        "VendorId": ""
+    },
+    "ProcessorType": "CPU",
+    "SerialNumber": "",
+    "Socket": "Proc 2",
+    "Status": {
+        "Health": "OK",
+        "State": "Absent"
+    },
+    "TotalCores": 0,
+    "TotalThreads": 0
+}

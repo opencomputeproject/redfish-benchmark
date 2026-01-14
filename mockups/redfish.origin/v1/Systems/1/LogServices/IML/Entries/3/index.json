@@ -1,0 +1,31 @@
+{
+    "@odata.context": "/redfish/v1/$metadata#LogEntry.LogEntry",
+    "@odata.etag": "W/\"BC98195C\"",
+    "@odata.id": "/redfish/v1/Systems/1/LogServices/IML/Entries/3",
+    "@odata.type": "#LogEntry.v1_11_0.LogEntry",
+    "Id": "3",
+    "Created": "2024-08-07T04:39:23Z",
+    "EntryType": "Oem",
+    "Message": "ConnectionDropped (DE07A000, 1, all) Redfish event from /redfish/v1/Chassis/1/NetworkAdapters/DE07A000/Ports/1",
+    "MessageArgs": [],
+    "MessageId": "62.1",
+    "Name": "Integrated Management Log",
+    "Oem": {
+        "Hpe": {
+            "@odata.context": "/redfish/v1/$metadata#HpeLogEntry.HpeLogEntry",
+            "@odata.type": "#HpeLogEntry.v2_4_0.HpeLogEntry",
+            "Categories": [
+                "Hardware"
+            ],
+            "Class": 62,
+            "ClassDescription": "Redfish Device Enablement",
+            "Code": 1,
+            "Count": 3,
+            "EventNumber": 14367,
+            "Severity": "Informational",
+            "Updated": "2024-08-07T04:42:36Z"
+        }
+    },
+    "OemRecordFormat": "Hpe-IML",
+    "Severity": "OK"
+}

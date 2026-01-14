@@ -1,0 +1,38 @@
+{
+    "@odata.context": "/redfish/v1/$metadata#Chassis.Chassis",
+    "@odata.etag": "W/\"6C3D76DE\"",
+    "@odata.id": "/redfish/v1/Chassis/2",
+    "@odata.type": "#Chassis.v1_23_0.Chassis",
+    "Id": "2",
+    "ChassisType": "StorageEnclosure",
+    "Drives": {
+        "@odata.id": "/redfish/v1/Chassis/2/Drives"
+    },
+    "Links": {
+        "ContainedBy": {
+            "@odata.id": "/redfish/v1/Chassis/1"
+        },
+        "Switches": [
+            {
+                "@odata.id": "/redfish/v1/Fabrics/3/Switches/0"
+            }
+        ]
+    },
+    "Location": {
+        "PartLocation": {
+            "LocationOrdinalValue": 3,
+            "LocationType": "Backplane",
+            "ServiceLabel": "Embedded:Port=1A:Box=3"
+        }
+    },
+    "Manufacturer": "HPE",
+    "Model": "4 LFF 12G x1SAS UBM2 LP BP",
+    "Name": "4 LFF 12G x1SAS UBM2 LP BP",
+    "PartNumber": "P12048-002",
+    "SerialNumber": "",
+    "SparePartNumber": "P40451-001",
+    "Status": {
+        "Health": "OK",
+        "State": "Enabled"
+    }
+}

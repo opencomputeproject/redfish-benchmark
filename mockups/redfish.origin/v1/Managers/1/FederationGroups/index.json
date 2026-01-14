@@ -1,0 +1,17 @@
+{
+    "@odata.context": "/redfish/v1/$metadata#HpeiLOFederationGroupCollection.HpeiLOFederationGroupCollection",
+    "@odata.etag": "W/\"570254F2\"",
+    "@odata.id": "/redfish/v1/Managers/1/FederationGroups",
+    "@odata.type": "#HpeiLOFederationGroupCollection.HpeiLOFederationGroupCollection",
+    "Description": "HPE iLO Federation view",
+    "Name": "HPE iLO Federation",
+    "Members": [
+        {
+            "@odata.id": "/redfish/v1/Managers/1/FederationGroups/DEFAULT"
+        },
+        {
+            "@odata.id": "/redfish/v1/Managers/1/FederationGroups/latest"
+        }
+    ],
+    "Members@odata.count": 2
+}

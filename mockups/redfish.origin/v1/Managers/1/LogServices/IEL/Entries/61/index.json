@@ -1,0 +1,31 @@
+{
+    "@odata.context": "/redfish/v1/$metadata#LogEntry.LogEntry",
+    "@odata.etag": "W/\"AD7CC44B\"",
+    "@odata.id": "/redfish/v1/Managers/1/LogServices/IEL/Entries/61",
+    "@odata.type": "#LogEntry.v1_11_0.LogEntry",
+    "Id": "61",
+    "Created": "2024-08-11T21:25:44Z",
+    "EntryType": "Oem",
+    "Message": "Property \"Product ID\" has unusual content (less than 6 characters)",
+    "MessageArgs": [],
+    "MessageId": "35.1165",
+    "Name": "iLO Event Log",
+    "Oem": {
+        "Hpe": {
+            "@odata.context": "/redfish/v1/$metadata#HpeLogEntry.HpeLogEntry",
+            "@odata.type": "#HpeLogEntry.v2_4_0.HpeLogEntry",
+            "Categories": [
+                "Invalid User Input"
+            ],
+            "Class": 35,
+            "ClassDescription": "iLO 6",
+            "Code": 1165,
+            "Count": 1,
+            "EventNumber": 47897,
+            "Severity": "Informational",
+            "Updated": "2024-08-11T21:25:44Z"
+        }
+    },
+    "OemRecordFormat": "Hpe-iLOEventLog",
+    "Severity": "OK"
+}

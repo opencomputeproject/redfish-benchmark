@@ -1,0 +1,75 @@
+{
+    "@odata.context": "/redfish/v1/$metadata#HpeSecurityService.HpeSecurityService",
+    "@odata.etag": "W/\"4C88DC4A\"",
+    "@odata.id": "/redfish/v1/Managers/1/SecurityService/",
+    "@odata.type": "#HpeSecurityService.v2_5_0.HpeSecurityService",
+    "Id": "SecurityService",
+    "ComponentIntegrityPolicy": "NoPolicy",
+    "CurrentCipher": "TLS_AES_256_GCM_SHA384",
+    "DisableWeakCiphers": false,
+    "GlobalComponentIntegrity": "Enabled",
+    "Links": {
+        "ESKM": {
+            "@odata.id": "/redfish/v1/Managers/1/SecurityService/ESKM/"
+        },
+        "HttpsCert": {
+            "@odata.id": "/redfish/v1/Managers/1/SecurityService/HttpsCert/"
+        },
+        "SSO": {
+            "@odata.id": "/redfish/v1/Managers/1/SecurityService/SSO/"
+        },
+        "SecurityDashboard": {
+            "@odata.id": "/redfish/v1/Managers/1/SecurityService/SecurityDashboard/"
+        },
+        "AutomaticCertificateEnrollment": {
+            "@odata.id": "/redfish/v1/Managers/1/SecurityService/AutomaticCertificateEnrollment/"
+        },
+        "CertAuth": {
+            "@odata.id": "/redfish/v1/Managers/1/SecurityService/CertificateAuthentication/"
+        }
+    },
+    "LoginSecurityBanner": {
+        "IsEnabled": true,
+        "SecurityMessage": "This is a private system. It is to be used solely by authorized users and may be monitored for all lawful purposes. By accessing this system, you are consenting to such monitoring.\n"
+    },
+    "OpenBMCTransferOfOwnership": "Supported",
+    "OpenBMCTransferStatus": "NotPerformed",
+    "PlatformCert": {
+        "Certificates": {
+            "@odata.id": "/redfish/v1/Managers/1/SecurityService/PlatformCert/Certificates/"
+        }
+    },
+    "SSHHostKey": "ssh-rsa AAAAB3NzaC1yc2EAAAADAQABAAABAQCaEUK2bDUd70Icv7nbgybW2ZpgQB4BtHN9OIBi0OqC9TACDODq3r9MiRafH9SkziE/9uImZ+9XQGq32rQSzHo3754Y6iJmF6NMXwAnToVe6wOQhsm32V7z7pg5vK472Sl1RPrX6s4PiqsVl5jaceM+NtpwGd2g70NCpT57tbhrc/fCR0wszloEPav2Jjjybi7myhbLIuHgkZmFjLh4M02P+2fBtTaIRY0o2cBWaHSW3bFLh7GwCJl/SoVlhLdKo2xBdVhJQhifWlSnlNPo2qHxHZhxavah/idjDL9KsynOdVkZz8zdnza1ynodHkldTUPkwX/tiy5opLgG+Y4mePEn",
+    "SecurityState": "Production",
+    "SecurityState@Redfish.AllowableValues": [
+        "Production",
+        "HighSecurity",
+        "FIPS"
+    ],
+    "SystemIAK": {
+        "Certificates": {
+            "@odata.id": "/redfish/v1/Managers/1/SecurityService/SystemIAK/Certificates/"
+        }
+    },
+    "SystemIDevID": {
+        "Certificates": {
+            "@odata.id": "/redfish/v1/Managers/1/SecurityService/SystemIDevID/Certificates/"
+        }
+    },
+    "TLSVersion": {
+        "TLS1_0": "Enabled",
+        "TLS1_1": "Enabled",
+        "TLS1_2": "Enabled",
+        "TLS1_3": "Enabled"
+    },
+    "iLOIDevID": {
+        "Certificates": {
+            "@odata.id": "/redfish/v1/Managers/1/SecurityService/iLOIDevID/Certificates/"
+        }
+    },
+    "iLOLDevID": {
+        "Certificates": {
+            "@odata.id": "/redfish/v1/Managers/1/SecurityService/iLOLDevID/Certificates/"
+        }
+    }
+}

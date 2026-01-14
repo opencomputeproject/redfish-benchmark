@@ -1,0 +1,14 @@
+{
+    "@odata.context": "/redfish/v1/$metadata#HpeInvalidImage.HpeInvalidImage",
+    "@odata.etag": "W/\"A3A6BF43\"",
+    "@odata.id": "/redfish/v1/UpdateService/InvalidImageRepository/9f9ebbd5",
+    "@odata.type": "#HpeInvalidImage.v1_0_0.HpeInvalidImage",
+    "Id": "9f9ebbd5",
+    "Created": "2022-10-20T08:44:49Z",
+    "DeviceClass": "2f317b9d-c9e3-4d76-bff6-b9d0d085a952",
+    "Filename": "Invalid_iLO",
+    "Filepath": "invalid/Invalid_iLO",
+    "ImageUri": "/fwrepo/invalid/Invalid_iLO",
+    "Name": "Invalid iLO image",
+    "SizeBytes": 33554432
+}

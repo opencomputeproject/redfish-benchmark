@@ -1,0 +1,25 @@
+{
+    "@odata.context": "/redfish/v1/$metadata#LogEntry.LogEntry",
+    "@odata.etag": "W/\"64F2116A\"",
+    "@odata.id": "/redfish/v1/Systems/1/LogServices/Event/Entries/111",
+    "@odata.type": "#LogEntry.v1_11_0.LogEntry",
+    "Id": "111",
+    "Created": "2024-08-11T23:26:35Z",
+    "EntryType": "Oem",
+    "EventId": "a2d49f18-28f6-444d-0240-43c2f1d15472",
+    "EventTimestamp": "2024-08-11T23:26:35Z",
+    "Links": {
+        "OriginOfCondition": {
+            "@odata.id": "/redfish/v1/Chassis/1/NetworkAdapters/DE07A000/Ports/1"
+        }
+    },
+    "MessageArgs": [
+        "DE07A000",
+        "1",
+        "all"
+    ],
+    "MessageId": "NetworkDevice.1.0.ConnectionEstablished",
+    "Name": "Event",
+    "OemRecordFormat": "Hpe-Event",
+    "Severity": "OK"
+}

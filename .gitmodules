@@ -1,0 +1,6 @@
+[submodule "src/protobuf-go"]
+	path = src/protobuf-go
+	url = https://github.com/protocolbuffers/protobuf-go.git
+[submodule "src/grpc-go"]
+	path = src/grpc-go
+	url = https://github.com/grpc/grpc-go/

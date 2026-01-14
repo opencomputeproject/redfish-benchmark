@@ -1,0 +1,22 @@
+{
+    "@odata.context": "/redfish/v1/$metadata#Switch.Switch",
+    "@odata.etag": "W/\"95F26848\"",
+    "@odata.id": "/redfish/v1/Fabrics/3/Switches/0",
+    "@odata.type": "#Switch.v1_9_1.Switch",
+    "Id": "0",
+    "DomainID": 0,
+    "FirmwareVersion": "1.20",
+    "Links": {
+        "Chassis": {
+            "@odata.id": "/redfish/v1/Chassis/2"
+        }
+    },
+    "Manufacturer": "HPE",
+    "Model": "UBM2",
+    "Name": "Direct Attached",
+    "Ports": {
+        "@odata.id": "/redfish/v1/Fabrics/3/Switches/0/Ports"
+    },
+    "SerialNumber": "N/A",
+    "SwitchType": "MultiProtocol"
+}

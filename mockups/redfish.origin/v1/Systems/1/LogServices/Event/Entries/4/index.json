@@ -1,0 +1,24 @@
+{
+    "@odata.context": "/redfish/v1/$metadata#LogEntry.LogEntry",
+    "@odata.etag": "W/\"E256A1AB\"",
+    "@odata.id": "/redfish/v1/Systems/1/LogServices/Event/Entries/4",
+    "@odata.type": "#LogEntry.v1_11_0.LogEntry",
+    "Id": "4",
+    "Created": "2024-08-07T04:38:05Z",
+    "EntryType": "Oem",
+    "EventId": "be9c152e-0f79-8c37-9181-145e48c1fcc3",
+    "EventTimestamp": "2024-08-07T04:38:05Z",
+    "Links": {
+        "OriginOfCondition": {
+            "@odata.id": "/redfish/v1/Managers/1/SecurityService/"
+        }
+    },
+    "MessageArgs": [
+        "iLO",
+        "PCR0"
+    ],
+    "MessageId": "iLOEvents.6.7.PCRChanged",
+    "Name": "Event",
+    "OemRecordFormat": "Hpe-Event",
+    "Severity": "Warning"
+}

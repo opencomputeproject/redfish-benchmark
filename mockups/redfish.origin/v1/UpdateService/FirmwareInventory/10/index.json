@@ -1,0 +1,23 @@
+{
+    "@odata.context": "/redfish/v1/$metadata#SoftwareInventory.SoftwareInventory",
+    "@odata.etag": "W/\"0539D502\"",
+    "@odata.id": "/redfish/v1/UpdateService/FirmwareInventory/10",
+    "@odata.type": "#SoftwareInventory.v1_2_0.SoftwareInventory",
+    "Id": "10",
+    "Description": "14e4180114e41598",
+    "Name": "BCM 57504 10/25GbE 4p SFP28 OCP3 Adptr",
+    "Oem": {
+        "Hpe": {
+            "@odata.context": "/redfish/v1/$metadata#HpeiLOSoftwareInventory.HpeiLOSoftwareInventory",
+            "@odata.type": "#HpeiLOSoftwareInventory.v2_1_0.HpeiLOSoftwareInventory",
+            "DeviceClass": null,
+            "DeviceContext": "OCP 3.0 Slot 21",
+            "DeviceInstance": "PciRoot(0x3)/Pci(0x1,0x1)/Pci(0x0,0x0)",
+            "Targets": [
+                "a6b1a447-382a-5a4f-14e4-180114e41598"
+            ]
+        }
+    },
+    "Updateable": true,
+    "Version": "229.1.123.0"
+}

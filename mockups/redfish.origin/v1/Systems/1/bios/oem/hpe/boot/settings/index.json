@@ -1,0 +1,150 @@
+{
+    "@odata.context": "/redfish/v1/$metadata#HpeServerBootSettings.HpeServerBootSettings",
+    "@odata.etag": "W/\"5B75FFE6058EC2C2C2825DEEC162E38F\"",
+    "@odata.id": "/redfish/v1/systems/1/bios/oem/hpe/boot/settings/",
+    "@odata.type": "#HpeServerBootSettings.v2_0_0.HpeServerBootSettings",
+    "BootSources": [
+        {
+            "BootOptionNumber": "001B",
+            "BootString": "Red Hat Enterprise Linux",
+            "CorrelatableID": "HD(1,GPT,743D0C27-8A00-4868-A34F-DCEED6D71877,0x2B220800,0x12C000)/\\EFI\\redhat\\shimx64.efi",
+            "StructuredBootString": "HD.EmbSATA.15.2",
+            "UEFIDevicePath": "HD(1,GPT,743D0C27-8A00-4868-A34F-DCEED6D71877,0x2B220800,0x12C000)/\\EFI\\redhat\\shimx64.efi"
+        },
+        {
+            "BootOptionNumber": "000E",
+            "BootString": "Generic USB Boot",
+            "CorrelatableID": "UsbClass(0xFFFF,0xFFFF,0xFF,0xFF,0xFF)",
+            "StructuredBootString": "Generic.USB.1.1",
+            "UEFIDevicePath": "UsbClass(0xFFFF,0xFFFF,0xFF,0xFF,0xFF)"
+        },
+        {
+            "BootOptionNumber": "000F",
+            "BootString": "SATA Drive Port 28 Box 3 Bay 3 : MB001000GWFGF ",
+            "CorrelatableID": "PciRoot(0x0)/Pci(0x7,0x2)/Pci(0x0,0x1)",
+            "StructuredBootString": "HD.EmbSATA.15.1",
+            "UEFIDevicePath": "PciRoot(0x0)/Pci(0x7,0x2)/Pci(0x0,0x1)/Sata(0x6,0x0,0x0)"
+        },
+        {
+            "BootOptionNumber": "0002",
+            "BootString": "Embedded UEFI Shell",
+            "CorrelatableID": "Fv(CDBB7B35-6833-4ED6-9AB2-57D2ACDDF6F0)/FvFile(C57AD6B7-0515-40A8-9D21-551652854E37)",
+            "StructuredBootString": "Shell.Emb.1.1",
+            "UEFIDevicePath": "Fv(CDBB7B35-6833-4ED6-9AB2-57D2ACDDF6F0)/FvFile(C57AD6B7-0515-40A8-9D21-551652854E37)"
+        },
+        {
+            "BootOptionNumber": "0018",
+            "BootString": "OCP Slot 21 Port 1 : Broadcom NetXtreme-E Quad 25Gb SFP28 OCP 3.0 Ethernet - NIC (HTTP(S) IPv4)",
+            "CorrelatableID": "PciRoot(0x3)/Pci(0x1,0x1)/Pci(0x0,0x0)",
+            "StructuredBootString": "OCP.Slot.21.1.Httpv4",
+            "UEFIDevicePath": "PciRoot(0x3)/Pci(0x1,0x1)/Pci(0x0,0x0)/MAC(9CDC71C3BB0A,0x1)/IPv4(0.0.0.0)/Uri()"
+        },
+        {
+            "BootOptionNumber": "0019",
+            "BootString": "OCP Slot 21 Port 1 : Broadcom NetXtreme-E Quad 25Gb SFP28 OCP 3.0 Ethernet - NIC (PXE IPv4)",
+            "CorrelatableID": "PciRoot(0x3)/Pci(0x1,0x1)/Pci(0x0,0x0)",
+            "StructuredBootString": "OCP.Slot.21.1.IPv4",
+            "UEFIDevicePath": "PciRoot(0x3)/Pci(0x1,0x1)/Pci(0x0,0x0)/MAC(9CDC71C3BB0A,0x1)/IPv4(0.0.0.0)"
+        },
+        {
+            "BootOptionNumber": "0014",
+            "BootString": "OCP Slot 21 Port 1 : Broadcom NetXtreme-E Quad 25Gb SFP28 OCP 3.0 Ethernet - NIC (PXE IPv6)",
+            "CorrelatableID": "PciRoot(0x3)/Pci(0x1,0x1)/Pci(0x0,0x0)",
+            "StructuredBootString": "OCP.Slot.21.1.IPv6",
+            "UEFIDevicePath": "PciRoot(0x3)/Pci(0x1,0x1)/Pci(0x0,0x0)/MAC(9CDC71C3BB0A,0x1)/IPv6(0000:0000:0000:0000:0000:0000:0000:0000)"
+        },
+        {
+            "BootOptionNumber": "0015",
+            "BootString": "OCP Slot 21 Port 1 : Broadcom NetXtreme-E Quad 25Gb SFP28 OCP 3.0 Ethernet - NIC (HTTP(S) IPv6)",
+            "CorrelatableID": "PciRoot(0x3)/Pci(0x1,0x1)/Pci(0x0,0x0)",
+            "StructuredBootString": "OCP.Slot.21.1.Httpv6",
+            "UEFIDevicePath": "PciRoot(0x3)/Pci(0x1,0x1)/Pci(0x0,0x0)/MAC(9CDC71C3BB0A,0x1)/IPv6(0000:0000:0000:0000:0000:0000:0000:0000)/Uri()"
+        },
+        {
+            "BootOptionNumber": "0012",
+            "BootString": "Slot 3 Port 1 : Intel(R) Ethernet Network Adapter E810-XXV-4T (HTTP(S) IPv4)",
+            "CorrelatableID": "PciRoot(0x1)/Pci(0x1,0x1)/Pci(0x0,0x0)",
+            "StructuredBootString": "NIC.Slot.3.1.Httpv4",
+            "UEFIDevicePath": "PciRoot(0x1)/Pci(0x1,0x1)/Pci(0x0,0x0)/MAC(507C6F0A93EC,0x1)/IPv4(0.0.0.0)/Uri()"
+        },
+        {
+            "BootOptionNumber": "0013",
+            "BootString": "Slot 3 Port 1 : Intel(R) Ethernet Network Adapter E810-XXV-4T (PXE IPv4)",
+            "CorrelatableID": "PciRoot(0x1)/Pci(0x1,0x1)/Pci(0x0,0x0)",
+            "StructuredBootString": "NIC.Slot.3.1.IPv4",
+            "UEFIDevicePath": "PciRoot(0x1)/Pci(0x1,0x1)/Pci(0x0,0x0)/MAC(507C6F0A93EC,0x1)/IPv4(0.0.0.0)"
+        },
+        {
+            "BootOptionNumber": "0010",
+            "BootString": "Slot 3 Port 1 : Intel(R) Ethernet Network Adapter E810-XXV-4T (PXE IPv6)",
+            "CorrelatableID": "PciRoot(0x1)/Pci(0x1,0x1)/Pci(0x0,0x0)",
+            "StructuredBootString": "NIC.Slot.3.1.IPv6",
+            "UEFIDevicePath": "PciRoot(0x1)/Pci(0x1,0x1)/Pci(0x0,0x0)/MAC(507C6F0A93EC,0x1)/IPv6(0000:0000:0000:0000:0000:0000:0000:0000)"
+        },
+        {
+            "BootOptionNumber": "0011",
+            "BootString": "Slot 3 Port 1 : Intel(R) Ethernet Network Adapter E810-XXV-4T (HTTP(S) IPv6)",
+            "CorrelatableID": "PciRoot(0x1)/Pci(0x1,0x1)/Pci(0x0,0x0)",
+            "StructuredBootString": "NIC.Slot.3.1.Httpv6",
+            "UEFIDevicePath": "PciRoot(0x1)/Pci(0x1,0x1)/Pci(0x0,0x0)/MAC(507C6F0A93EC,0x1)/IPv6(0000:0000:0000:0000:0000:0000:0000:0000)/Uri()"
+        }
+    ],
+    "DefaultBootOrder": [
+        "Cd",
+        "Usb",
+        "EmbeddedStorage",
+        "PcieSlotStorage",
+        "EmbeddedFlexLOM",
+        "PcieSlotNic",
+        "UefiShell",
+        "iPXE"
+    ],
+    "DesiredBootDevices": [
+        {
+            "CorrelatableID": "",
+            "Lun": "",
+            "Wwn": "",
+            "iScsiTargetName": ""
+        },
+        {
+            "CorrelatableID": "",
+            "Lun": "",
+            "Wwn": "",
+            "iScsiTargetName": ""
+        },
+        {
+            "CorrelatableID": "",
+            "Lun": "",
+            "Wwn": "",
+            "iScsiTargetName": ""
+        },
+        {
+            "CorrelatableID": "",
+            "Lun": "",
+            "Wwn": "",
+            "iScsiTargetName": ""
+        },
+        {
+            "CorrelatableID": "",
+            "Lun": "",
+            "Wwn": "",
+            "iScsiTargetName": ""
+        }
+    ],
+    "Id": "settings",
+    "Name": "Boot Order Pending Settings",
+    "PersistentBootConfigOrder": [
+        "HD.EmbSATA.15.2",
+        "Generic.USB.1.1",
+        "HD.EmbSATA.15.1",
+        "Shell.Emb.1.1",
+        "OCP.Slot.21.1.Httpv4",
+        "OCP.Slot.21.1.IPv4",
+        "OCP.Slot.21.1.IPv6",
+        "OCP.Slot.21.1.Httpv6",
+        "NIC.Slot.3.1.Httpv4",
+        "NIC.Slot.3.1.IPv4",
+        "NIC.Slot.3.1.IPv6",
+        "NIC.Slot.3.1.Httpv6"
+    ]
+}

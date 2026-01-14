@@ -1,0 +1,73 @@
+{
+    "@odata.context": "/redfish/v1/$metadata#HpeiLOFederationPeers.HpeiLOFederationPeers",
+    "@odata.etag": "W/\"74038FD1\"",
+    "@odata.id": "/redfish/v1/Managers/1/FederationPeers/DEFAULT",
+    "@odata.type": "#HpeiLOFederationPeers.v2_0_0.HpeiLOFederationPeers",
+    "Id": "DEFAULT",
+    "Name": "DEFAULT",
+    "Peers": [
+        {
+            "HttpErrorCode": 0,
+            "ManagerIPAddress": "10.22.29.71",
+            "Time": "2024-08-11T23:47:50Z",
+            "URL": "http://10.22.29.71:80/",
+            "UUID": "2305987b-9108-50d6-85a0-2fc58feff0d6"
+        },
+        {
+            "HttpErrorCode": 0,
+            "ManagerIPAddress": "10.22.28.240",
+            "Time": "2024-08-11T23:44:37Z",
+            "URL": "http://10.22.28.240:80/",
+            "UUID": "22b54cd7-0086-552e-86e2-16f2d7b6dfc2"
+        },
+        {
+            "HttpErrorCode": 0,
+            "ManagerIPAddress": "10.22.28.245",
+            "Time": "2024-08-11T23:52:25Z",
+            "URL": "http://10.22.28.245:80/",
+            "UUID": "20da308d-37f5-5ccd-9bd1-94527e9912a8"
+        },
+        {
+            "HttpErrorCode": 0,
+            "ManagerIPAddress": "10.22.28.242",
+            "Time": "2024-08-11T23:40:53Z",
+            "URL": "http://10.22.28.242:80/",
+            "UUID": "262c022b-15cd-54b7-85ec-aae26c1de48a"
+        },
+        {
+            "HttpErrorCode": 0,
+            "ManagerIPAddress": "10.22.28.209",
+            "Time": "2024-08-11T23:53:25Z",
+            "URL": "http://10.22.28.209:80/",
+            "UUID": "29907777-f5be-594e-a95a-bb36442519ff"
+        },
+        {
+            "HttpErrorCode": 0,
+            "ManagerIPAddress": "10.22.28.157",
+            "Time": "2024-08-11T23:50:48Z",
+            "URL": "http://10.22.28.157:80/",
+            "UUID": "314e2fa1-c3a5-50c5-a3de-eac7983eacc8"
+        },
+        {
+            "HttpErrorCode": 0,
+            "ManagerIPAddress": "10.22.28.14",
+            "Time": "2024-08-11T23:47:15Z",
+            "URL": "http://10.22.28.14:80/",
+            "UUID": "07a03566-15b4-531e-9992-9bd2849538d9"
+        },
+        {
+            "HttpErrorCode": 0,
+            "ManagerIPAddress": "10.22.29.232",
+            "Time": "2024-08-11T23:47:52Z",
+            "URL": "http://10.22.29.232:80/",
+            "UUID": "74c7fb4b-d0a3-5158-9812-08525f880bd9"
+        },
+        {
+            "HttpErrorCode": 0,
+            "ManagerIPAddress": "10.22.30.40",
+            "Time": "2024-08-11T23:49:59Z",
+            "URL": "http://10.22.30.40:80/",
+            "UUID": "b48ca856-e9cf-54b4-a03c-ffb263efa0da"
+        }
+    ]
+}

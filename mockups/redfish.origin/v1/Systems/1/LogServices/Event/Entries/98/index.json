@@ -1,0 +1,23 @@
+{
+    "@odata.context": "/redfish/v1/$metadata#LogEntry.LogEntry",
+    "@odata.etag": "W/\"C4BD1B7D\"",
+    "@odata.id": "/redfish/v1/Systems/1/LogServices/Event/Entries/98",
+    "@odata.type": "#LogEntry.v1_11_0.LogEntry",
+    "Id": "98",
+    "Created": "2024-08-11T21:25:07Z",
+    "EntryType": "Oem",
+    "EventId": "0ef57fa5-86f7-0dcc-232a-e22117add3b9",
+    "EventTimestamp": "2024-08-11T21:25:07Z",
+    "Links": {
+        "OriginOfCondition": {
+            "@odata.id": "/redfish/v1/Managers/1/SecurityService/"
+        }
+    },
+    "MessageArgs": [
+        "OCP 3.0 Slot 21"
+    ],
+    "MessageId": "iLOEvents.6.7.SPDMAuthSuccess",
+    "Name": "Event",
+    "OemRecordFormat": "Hpe-Event",
+    "Severity": "OK"
+}

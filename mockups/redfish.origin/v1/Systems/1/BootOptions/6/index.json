@@ -1,0 +1,12 @@
+{
+    "@odata.context": "/redfish/v1/$metadata#BootOption.BootOption",
+    "@odata.etag": "W/\"A3A6BF43\"",
+    "@odata.id": "/redfish/v1/Systems/1/BootOptions/6",
+    "@odata.type": "#BootOption.v1_0_1.BootOption",
+    "Id": "6",
+    "Alias": "None",
+    "BootOptionReference": "Boot0017",
+    "DisplayName": "sles-secureboot",
+    "Name": "Boot Option",
+    "UefiDevicePath": "HD(1,GPT,FA81F935-57D9-4590-B5EA-DC288BB611CB,0x800,0x32000)/\\EFI\\sles\\shim.efi"
+}

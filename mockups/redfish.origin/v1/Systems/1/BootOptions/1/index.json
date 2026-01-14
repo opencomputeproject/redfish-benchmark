@@ -1,0 +1,12 @@
+{
+    "@odata.context": "/redfish/v1/$metadata#BootOption.BootOption",
+    "@odata.etag": "W/\"A3A6BF43\"",
+    "@odata.id": "/redfish/v1/Systems/1/BootOptions/1",
+    "@odata.type": "#BootOption.v1_0_1.BootOption",
+    "Id": "1",
+    "Alias": "None",
+    "BootOptionReference": "Boot001B",
+    "DisplayName": "Red Hat Enterprise Linux",
+    "Name": "Boot Option",
+    "UefiDevicePath": "HD(1,GPT,743D0C27-8A00-4868-A34F-DCEED6D71877,0x2B220800,0x12C000)/\\EFI\\redhat\\shimx64.efi"
+}

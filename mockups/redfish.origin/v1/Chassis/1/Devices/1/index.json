@@ -1,0 +1,36 @@
+{
+    "@odata.context": "/redfish/v1/$metadata#HpeServerDevice.HpeServerDevice",
+    "@odata.etag": "W/\"A258CAD1\"",
+    "@odata.id": "/redfish/v1/Chassis/1/Devices/1",
+    "@odata.type": "#HpeServerDevice.v2_1_0.HpeServerDevice",
+    "Id": "1",
+    "ComponentIntegrityStatus": "Success",
+    "DeviceInstances": [
+        {
+            "@odata.id": "/redfish/v1/Systems/1/PCIDevices/5"
+        }
+    ],
+    "DeviceType": "LOM/NIC",
+    "FirmwareVersion": {
+        "Current": {
+            "VersionString": "229.1.123.0"
+        }
+    },
+    "Links": {
+        "PCISlot": {
+            "@odata.id": "/redfish/v1/Systems/1/PCISlots/2"
+        }
+    },
+    "Location": "OCP 3.0 Slot 21",
+    "MCTPProtocolDisabled": false,
+    "Manufacturer": "Broadcom",
+    "Name": "BCM 57504 10/25GbE 4p SFP28 OCP3 Adptr",
+    "PartNumber": "BCM957504-N425H",
+    "ProductPartNumber": "P42265-001",
+    "ProductVersion": "218.0.170.8",
+    "SerialNumber": "VNE11500J2",
+    "Status": {
+        "Health": "OK",
+        "State": "Enabled"
+    }
+}

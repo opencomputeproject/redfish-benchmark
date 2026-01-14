@@ -1,0 +1,68 @@
+{
+    "@odata.context": "/redfish/v1/$metadata#Drive.Drive",
+    "@odata.etag": "W/\"0A4334BD\"",
+    "@odata.id": "/redfish/v1/Chassis/2/Drives/2",
+    "@odata.type": "#Drive.v1_16_0.Drive",
+    "Id": "2",
+    "Actions": {
+        "#Drive.Reset": {
+            "ResetValue@Redfish.AllowableValues": [
+                "ForceOff",
+                "ForceOn",
+                "PowerCycle"
+            ],
+            "target": "/redfish/v1/Chassis/2/Drives/2/Actions/Drive.Reset"
+        }
+    },
+    "BlockSizeBytes": 0,
+    "DriveFormFactor": "Drive3_5",
+    "HotspareType": "None",
+    "Identifiers": [],
+    "Links": {
+        "Chassis": {
+            "@odata.id": "/redfish/v1/Chassis/2"
+        }
+    },
+    "LocationIndicatorActive": false,
+    "Manufacturer": "",
+    "MediaType": "HDD",
+    "Model": "",
+    "Multipath": false,
+    "Name": "",
+    "Oem": {
+        "Hpe": {
+            "@odata.context": "/redfish/v1/$metadata#HpeiLODriveExt.HpeiLODriveExt",
+            "@odata.type": "#HpeiLODriveExt.v2_0_1.HpeiLODriveExt",
+            "CurrentTemperatureCelsius": 0,
+            "DriveStatus": {
+                "State": "Disabled"
+            },
+            "PowerOnHours": 0,
+            "TemperatureStatus": {
+                "Health": "OK",
+                "State": "Enabled"
+            },
+            "WearStatus": "Unknown"
+        }
+    },
+    "Operations": [
+        {
+            "OperationName": "",
+            "PercentageComplete": 0
+        }
+    ],
+    "PhysicalLocation": {
+        "PartLocation": {
+            "LocationOrdinalValue": 2,
+            "LocationType": "Bay",
+            "ServiceLabel": "Embedded:Port=1A:Box=3"
+        }
+    },
+    "Protocol": "SATA",
+    "Revision": "",
+    "SerialNumber": "",
+    "Status": {
+        "Health": null,
+        "State": "Disabled"
+    }
+}

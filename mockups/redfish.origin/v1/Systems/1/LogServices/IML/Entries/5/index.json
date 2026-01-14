@@ -1,0 +1,35 @@
+{
+    "@odata.context": "/redfish/v1/$metadata#LogEntry.LogEntry",
+    "@odata.etag": "W/\"2FF1318C\"",
+    "@odata.id": "/redfish/v1/Systems/1/LogServices/IML/Entries/5",
+    "@odata.type": "#LogEntry.v1_11_0.LogEntry",
+    "Id": "5",
+    "Created": "2024-08-07T04:47:27Z",
+    "EntryType": "Oem",
+    "Message": "iLO Security is disabled by the associated switch being set to the ON position.  Platform security is DISABLED.",
+    "MessageArgs": [],
+    "MessageId": "10.663",
+    "Name": "Integrated Management Log",
+    "Oem": {
+        "Hpe": {
+            "@odata.context": "/redfish/v1/$metadata#HpeLogEntry.HpeLogEntry",
+            "@odata.type": "#HpeLogEntry.v2_4_0.HpeLogEntry",
+            "Categories": [
+                "Security",
+                "Administration"
+            ],
+            "Class": 10,
+            "ClassDescription": "UEFI",
+            "Code": 663,
+            "Count": 1,
+            "EventNumber": 14369,
+            "LearnMoreLink": "http://www.hpe.com/support/class0x000acode0x0297-gen11",
+            "RecommendedAction": "Set this switch to the OFF position for normal operation.",
+            "Repaired": false,
+            "Severity": "Caution",
+            "Updated": "2024-08-07T04:47:27Z"
+        }
+    },
+    "OemRecordFormat": "Hpe-IML",
+    "Severity": "Warning"
+}

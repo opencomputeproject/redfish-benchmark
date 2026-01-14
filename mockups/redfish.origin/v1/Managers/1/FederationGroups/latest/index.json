@@ -1,0 +1,20 @@
+{
+    "@odata.context": "/redfish/v1/$metadata#HpeiLOFederationGroup.HpeiLOFederationGroup",
+    "@odata.etag": "W/\"6DAA3F77\"",
+    "@odata.id": "/redfish/v1/Managers/1/FederationGroups/latest",
+    "@odata.type": "#HpeiLOFederationGroup.v2_0_0.HpeiLOFederationGroup",
+    "Id": "latest",
+    "Name": "latest",
+    "Privileges": {
+        "HostBIOSConfigPriv": false,
+        "HostNICConfigPriv": false,
+        "HostStorageConfigPriv": false,
+        "LoginPriv": true,
+        "RemoteConsolePriv": false,
+        "SystemRecoveryConfigPriv": false,
+        "UserConfigPriv": false,
+        "VirtualMediaPriv": false,
+        "VirtualPowerAndResetPriv": false,
+        "iLOConfigPriv": true
+    }
+}

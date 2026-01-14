@@ -1,0 +1,33 @@
+diff --git a/encoding/protojson/encode.go b/encoding/protojson/encode.go
+index 0e72d853..6f0ce398 100644
+--- a/encoding/protojson/encode.go
++++ b/encoding/protojson/encode.go
+@@ -40,6 +40,8 @@ func Marshal(m proto.Message) ([]byte, error) {
+ 	return MarshalOptions{}.Marshal(m)
+ }
+ 
++type CustomEnumHandler func(desc protoreflect.EnumValueDescriptor) string
++
+ // MarshalOptions is a configurable JSON format marshaler.
+ type MarshalOptions struct {
+ 	pragma.NoUnkeyedLiterals
+@@ -60,6 +62,8 @@ type MarshalOptions struct {
+ 	// Marshal will return error if there are any missing required fields.
+ 	AllowPartial bool
+ 
++	CustomEnumHandler CustomEnumHandler
++
+ 	// UseProtoNames uses proto field name instead of lowerCamelCase name in JSON
+ 	// field names.
+ 	UseProtoNames bool
+@@ -329,7 +333,9 @@ func (e encoder) marshalSingular(val protoreflect.Value, fd protoreflect.FieldDe
+ 			e.WriteNull()
+ 		} else {
+ 			desc := fd.Enum().Values().ByNumber(val.Enum())
+-			if e.opts.UseEnumNumbers || desc == nil {
++			if e.opts.CustomEnumHandler != nil {
++				e.WriteString(e.opts.CustomEnumHandler(desc))
++			} else if e.opts.UseEnumNumbers || desc == nil {
+ 				e.WriteInt(int64(val.Enum()))
+ 			} else {
+ 				e.WriteString(string(desc.Name()))

@@ -1,0 +1,270 @@
+{
+    "@odata.context": "/redfish/v1/$metadata#ThermalMetrics.ThermalMetrics",
+    "@odata.etag": "W/\"48AF9A58\"",
+    "@odata.id": "/redfish/v1/Chassis/1/ThermalSubsystem/ThermalMetrics",
+    "@odata.type": "#ThermalMetrics.v1_3_1.ThermalMetrics",
+    "Id": "ThermalMetrics",
+    "Name": "ThermalMetrics",
+    "TemperatureReadingsCelsius": [
+        {
+            "DeviceName": "01-Inlet Ambient",
+            "PhysicalContext": "Intake",
+            "Reading": 26
+        },
+        {
+            "DeviceName": "02-CPU 1 PkgTmp",
+            "PhysicalContext": "CPU",
+            "Reading": 32
+        },
+        {
+            "DeviceName": "03-CPU 2 PkgTmp",
+            "PhysicalContext": "CPU",
+            "Reading": 0
+        },
+        {
+            "DeviceName": "04-P1 DIMM 1-6",
+            "PhysicalContext": "Memory",
+            "Reading": 0
+        },
+        {
+            "DeviceName": "06-P1 DIMM 7-12",
+            "PhysicalContext": "Memory",
+            "Reading": 29
+        },
+        {
+            "DeviceName": "08-P2 DIMM 1-6",
+            "PhysicalContext": "Memory",
+            "Reading": 0
+        },
+        {
+            "DeviceName": "10-P2 DIMM 7-12",
+            "PhysicalContext": "Memory",
+            "Reading": 0
+        },
+        {
+            "DeviceName": "12-VR P1",
+            "PhysicalContext": "SystemBoard",
+            "Reading": 38
+        },
+        {
+            "DeviceName": "13-VR P2",
+            "PhysicalContext": "SystemBoard",
+            "Reading": 0
+        },
+        {
+            "DeviceName": "14-HD Max",
+            "PhysicalContext": "SystemBoard",
+            "Reading": 0
+        },
+        {
+            "DeviceName": "15-AHCI HD Max",
+            "PhysicalContext": "SystemBoard",
+            "Reading": 0
+        },
+        {
+            "DeviceName": "16-Exp Bay Drive",
+            "PhysicalContext": "SystemBoard",
+            "Reading": 0
+        },
+        {
+            "DeviceName": "17-ExpBayBoot",
+            "PhysicalContext": "SystemBoard",
+            "Reading": 0
+        },
+        {
+            "DeviceName": "18-Stor Batt",
+            "PhysicalContext": "SystemBoard",
+            "Reading": 0
+        },
+        {
+            "DeviceName": "22-BMC",
+            "PhysicalContext": "SystemBoard",
+            "Reading": 50
+        },
+        {
+            "DeviceName": "23-P/S 1 Inlet",
+            "PhysicalContext": "PowerSupply",
+            "Reading": 28
+        },
+        {
+            "DeviceName": "24-P/S 1",
+            "PhysicalContext": "PowerSupply",
+            "Reading": 40
+        },
+        {
+            "DeviceName": "25-P/S 2 Inlet",
+            "PhysicalContext": "PowerSupply",
+            "Reading": 0
+        },
+        {
+            "DeviceName": "26-P/S 2",
+            "PhysicalContext": "PowerSupply",
+            "Reading": 0
+        },
+        {
+            "DeviceName": "27-E-Fuse",
+            "PhysicalContext": "SystemBoard",
+            "Reading": 28
+        },
+        {
+            "DeviceName": "29-Battery Zone",
+            "PhysicalContext": "SystemBoard",
+            "Reading": 34
+        },
+        {
+            "DeviceName": "30-OCP 2",
+            "PhysicalContext": "SystemBoard",
+            "Reading": 0
+        },
+        {
+            "DeviceName": "32-PCI 1",
+            "PhysicalContext": "SystemBoard",
+            "Reading": 0
+        },
+        {
+            "DeviceName": "34-PCI 2",
+            "PhysicalContext": "SystemBoard",
+            "Reading": 0
+        },
+        {
+            "DeviceName": "38-PCI 4",
+            "PhysicalContext": "SystemBoard",
+            "Reading": 0
+        },
+        {
+            "DeviceName": "40-PCI 5",
+            "PhysicalContext": "SystemBoard",
+            "Reading": 0
+        },
+        {
+            "DeviceName": "42-PCI 6",
+            "PhysicalContext": "SystemBoard",
+            "Reading": 0
+        },
+        {
+            "DeviceName": "44-PCI 7",
+            "PhysicalContext": "SystemBoard",
+            "Reading": 0
+        },
+        {
+            "DeviceName": "46-PCI 8",
+            "PhysicalContext": "SystemBoard",
+            "Reading": 0
+        },
+        {
+            "DeviceName": "48-Board Inlet",
+            "PhysicalContext": "SystemBoard",
+            "Reading": 28
+        },
+        {
+            "DeviceName": "51-Sys Exhaust 1",
+            "PhysicalContext": "SystemBoard",
+            "Reading": 27
+        },
+        {
+            "DeviceName": "52-P/S 2 Zone",
+            "PhysicalContext": "PowerSupply",
+            "Reading": 27
+        },
+        {
+            "DeviceName": "56-PCI 9",
+            "PhysicalContext": "SystemBoard",
+            "Reading": 0
+        },
+        {
+            "DeviceName": "58-PCI 10",
+            "PhysicalContext": "SystemBoard",
+            "Reading": 0
+        },
+        {
+            "DeviceName": "60-PCI 11",
+            "PhysicalContext": "SystemBoard",
+            "Reading": 0
+        },
+        {
+            "DeviceName": "62-PCI 12",
+            "PhysicalContext": "SystemBoard",
+            "Reading": 0
+        },
+        {
+            "DeviceName": "64-PCI 13",
+            "PhysicalContext": "SystemBoard",
+            "Reading": 0
+        },
+        {
+            "DeviceName": "66-PCI 14",
+            "PhysicalContext": "SystemBoard",
+            "Reading": 0
+        },
+        {
+            "DeviceName": "68-PCI 15",
+            "PhysicalContext": "SystemBoard",
+            "Reading": 0
+        },
+        {
+            "DeviceName": "70-PCI 16",
+            "PhysicalContext": "SystemBoard",
+            "Reading": 0
+        },
+        {
+            "DeviceName": "72-Sys Exhaust 2",
+            "PhysicalContext": "SystemBoard",
+            "Reading": 33
+        },
+        {
+            "DeviceName": "74-P/S 3 Inlet",
+            "PhysicalContext": "PowerSupply",
+            "Reading": 0
+        },
+        {
+            "DeviceName": "75-P/S 3",
+            "PhysicalContext": "PowerSupply",
+            "Reading": 0
+        },
+        {
+            "DeviceName": "76-P/S 4 Inlet",
+            "PhysicalContext": "PowerSupply",
+            "Reading": 0
+        },
+        {
+            "DeviceName": "77-P/S 4",
+            "PhysicalContext": "PowerSupply",
+            "Reading": 0
+        },
+        {
+            "DeviceName": "131-NV Switch 1",
+            "PhysicalContext": "SystemBoard",
+            "Reading": 0
+        },
+        {
+            "DeviceName": "132-NV Switch 2",
+            "PhysicalContext": "SystemBoard",
+            "Reading": 0
+        },
+        {
+            "DeviceName": "28.1-OCP 1-Network controller",
+            "PhysicalContext": "SystemBoard",
+            "Reading": 50
+        },
+        {
+            "DeviceName": "28.2-OCP 1-Connector",
+            "PhysicalContext": "SystemBoard",
+            "Reading": 36
+        },
+        {
+            "DeviceName": "36.1-PCI 3-Network controller",
+            "PhysicalContext": "SystemBoard",
+            "Reading": 48
+        },
+        {
+            "DeviceName": "36.2-PCI 3-Network controller",
+            "PhysicalContext": "SystemBoard",
+            "Reading": 40
+        }
+    ],
+    "TemperatureSummaryCelsius": {
+        "Ambient": {
+            "Reading": 26
+        }
+    }
+}

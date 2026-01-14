@@ -1,0 +1,25 @@
+{
+    "@odata.context": "/redfish/v1/$metadata#HpeServerDevice.HpeServerDevice",
+    "@odata.etag": "W/\"BAEBBB10\"",
+    "@odata.id": "/redfish/v1/Chassis/1/Devices/3",
+    "@odata.type": "#HpeServerDevice.v2_1_0.HpeServerDevice",
+    "Id": "3",
+    "ComponentIntegrityStatus": "Unsupported",
+    "DeviceType": "Backplane PIC",
+    "FirmwareVersion": {
+        "Current": {
+            "VersionString": "1.20"
+        }
+    },
+    "Location": "Embedded:Port=1A:Box=3",
+    "Manufacturer": "HPE",
+    "Name": "4 LFF 12G x1SAS UBM2 LP BP",
+    "PartNumber": "P40451-001",
+    "ProductPartNumber": "P12048-002",
+    "ProductVersion": "A1",
+    "SerialNumber": "",
+    "Status": {
+        "Health": "OK",
+        "State": "Enabled"
+    }
+}

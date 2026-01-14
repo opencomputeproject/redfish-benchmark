@@ -1,0 +1,485 @@
+{
+    "@odata.context": "/redfish/v1/$metadata#LogEntryCollection.LogEntryCollection",
+    "@odata.etag": "W/\"591B575D\"",
+    "@odata.id": "/redfish/v1/Systems/1/LogServices/IML/Entries",
+    "@odata.type": "#LogEntryCollection.LogEntryCollection",
+    "Description": "Integrated Management Logs view",
+    "Name": "Integrated Management Logs view",
+    "Members": [
+        {
+            "@odata.context": "/redfish/v1/$metadata#LogEntry.LogEntry",
+            "@odata.id": "/redfish/v1/Systems/1/LogServices/IML/Entries/1",
+            "@odata.type": "#LogEntry.v1_11_0.LogEntry",
+            "Id": "1",
+            "Created": "2024-08-07T04:36:28Z",
+            "EntryType": "Oem",
+            "Message": "IML Cleared (iLO user: Administrator)",
+            "MessageArgs": [],
+            "MessageId": "33.1",
+            "Name": "Integrated Management Log",
+            "Oem": {
+                "Hpe": {
+                    "@odata.context": "/redfish/v1/$metadata#HpeLogEntry.HpeLogEntry",
+                    "@odata.type": "#HpeLogEntry.v2_4_0.HpeLogEntry",
+                    "Categories": [
+                        "Maintenance",
+                        "Administration"
+                    ],
+                    "Class": 33,
+                    "ClassDescription": "Maintenance",
+                    "Code": 1,
+                    "Count": 1,
+                    "EventNumber": 14365,
+                    "Severity": "Informational",
+                    "Updated": "2024-08-07T04:36:28Z"
+                }
+            },
+            "OemRecordFormat": "Hpe-IML",
+            "Severity": "OK"
+        },
+        {
+            "@odata.context": "/redfish/v1/$metadata#LogEntry.LogEntry",
+            "@odata.id": "/redfish/v1/Systems/1/LogServices/IML/Entries/2",
+            "@odata.type": "#LogEntry.v1_11_0.LogEntry",
+            "Id": "2",
+            "Created": "2024-08-07T04:39:23Z",
+            "EntryType": "Oem",
+            "Message": "ConnectionEstablished (DE07A000, 1, all) Redfish event from /redfish/v1/Chassis/1/NetworkAdapters/DE07A000/Ports/1",
+            "MessageArgs": [],
+            "MessageId": "62.1",
+            "Name": "Integrated Management Log",
+            "Oem": {
+                "Hpe": {
+                    "@odata.context": "/redfish/v1/$metadata#HpeLogEntry.HpeLogEntry",
+                    "@odata.type": "#HpeLogEntry.v2_4_0.HpeLogEntry",
+                    "Categories": [
+                        "Hardware"
+                    ],
+                    "Class": 62,
+                    "ClassDescription": "Redfish Device Enablement",
+                    "Code": 1,
+                    "Count": 5,
+                    "EventNumber": 14366,
+                    "Severity": "Informational",
+                    "Updated": "2024-08-11T23:26:35Z"
+                }
+            },
+            "OemRecordFormat": "Hpe-IML",
+            "Severity": "OK"
+        },
+        {
+            "@odata.context": "/redfish/v1/$metadata#LogEntry.LogEntry",
+            "@odata.id": "/redfish/v1/Systems/1/LogServices/IML/Entries/3",
+            "@odata.type": "#LogEntry.v1_11_0.LogEntry",
+            "Id": "3",
+            "Created": "2024-08-07T04:39:23Z",
+            "EntryType": "Oem",
+            "Message": "ConnectionDropped (DE07A000, 1, all) Redfish event from /redfish/v1/Chassis/1/NetworkAdapters/DE07A000/Ports/1",
+            "MessageArgs": [],
+            "MessageId": "62.1",
+            "Name": "Integrated Management Log",
+            "Oem": {
+                "Hpe": {
+                    "@odata.context": "/redfish/v1/$metadata#HpeLogEntry.HpeLogEntry",
+                    "@odata.type": "#HpeLogEntry.v2_4_0.HpeLogEntry",
+                    "Categories": [
+                        "Hardware"
+                    ],
+                    "Class": 62,
+                    "ClassDescription": "Redfish Device Enablement",
+                    "Code": 1,
+                    "Count": 3,
+                    "EventNumber": 14367,
+                    "Severity": "Informational",
+                    "Updated": "2024-08-07T04:42:36Z"
+                }
+            },
+            "OemRecordFormat": "Hpe-IML",
+            "Severity": "OK"
+        },
+        {
+            "@odata.context": "/redfish/v1/$metadata#LogEntry.LogEntry",
+            "@odata.id": "/redfish/v1/Systems/1/LogServices/IML/Entries/4",
+            "@odata.type": "#LogEntry.v1_11_0.LogEntry",
+            "Id": "4",
+            "Created": "2024-08-07T04:39:24Z",
+            "EntryType": "Oem",
+            "Message": "BCM 57504 10/25GbE 4p SFP28 OCP3 Adptr Connectivity status changed to OK for adapter in slot 21, port 1",
+            "MessageArgs": [],
+            "MessageId": "17.10",
+            "Name": "Integrated Management Log",
+            "Oem": {
+                "Hpe": {
+                    "@odata.context": "/redfish/v1/$metadata#HpeLogEntry.HpeLogEntry",
+                    "@odata.type": "#HpeLogEntry.v2_4_0.HpeLogEntry",
+                    "Categories": [
+                        "Hardware"
+                    ],
+                    "Class": 17,
+                    "ClassDescription": "Network",
+                    "Code": 10,
+                    "Count": 1,
+                    "EventNumber": 14368,
+                    "LearnMoreLink": "http://www.hpe.com/support/class0x0011code0x000a-gen11",
+                    "RecommendedAction": "If the connection is lost, then check the physical connection from the server to its destination device such as interconnect ,blade, switch etc, including any cables. Refer to the NIC issues flowchart in the Troubleshooting Guide for more information.",
+                    "Repaired": true,
+                    "Severity": "Repaired",
+                    "Updated": "2024-08-07T04:39:24Z"
+                }
+            },
+            "OemRecordFormat": "Hpe-IML",
+            "Severity": "OK"
+        },
+        {
+            "@odata.context": "/redfish/v1/$metadata#LogEntry.LogEntry",
+            "@odata.id": "/redfish/v1/Systems/1/LogServices/IML/Entries/5",
+            "@odata.type": "#LogEntry.v1_11_0.LogEntry",
+            "Id": "5",
+            "Created": "2024-08-07T04:47:27Z",
+            "EntryType": "Oem",
+            "Message": "iLO Security is disabled by the associated switch being set to the ON position.  Platform security is DISABLED.",
+            "MessageArgs": [],
+            "MessageId": "10.663",
+            "Name": "Integrated Management Log",
+            "Oem": {
+                "Hpe": {
+                    "@odata.context": "/redfish/v1/$metadata#HpeLogEntry.HpeLogEntry",
+                    "@odata.type": "#HpeLogEntry.v2_4_0.HpeLogEntry",
+                    "Categories": [
+                        "Security",
+                        "Administration"
+                    ],
+                    "Class": 10,
+                    "ClassDescription": "UEFI",
+                    "Code": 663,
+                    "Count": 1,
+                    "EventNumber": 14369,
+                    "LearnMoreLink": "http://www.hpe.com/support/class0x000acode0x0297-gen11",
+                    "RecommendedAction": "Set this switch to the OFF position for normal operation.",
+                    "Repaired": false,
+                    "Severity": "Caution",
+                    "Updated": "2024-08-07T04:47:27Z"
+                }
+            },
+            "OemRecordFormat": "Hpe-IML",
+            "Severity": "Warning"
+        },
+        {
+            "@odata.context": "/redfish/v1/$metadata#LogEntry.LogEntry",
+            "@odata.id": "/redfish/v1/Systems/1/LogServices/IML/Entries/6",
+            "@odata.type": "#LogEntry.v1_11_0.LogEntry",
+            "Id": "6",
+            "Created": "2024-08-07T04:48:33Z",
+            "EntryType": "Oem",
+            "Message": "BCM 57504 10/25GbE 4p SFP28 OCP3 Adptr Connectivity status changed to OK for adapter in slot 21, port 1",
+            "MessageArgs": [],
+            "MessageId": "17.10",
+            "Name": "Integrated Management Log",
+            "Oem": {
+                "Hpe": {
+                    "@odata.context": "/redfish/v1/$metadata#HpeLogEntry.HpeLogEntry",
+                    "@odata.type": "#HpeLogEntry.v2_4_0.HpeLogEntry",
+                    "Categories": [
+                        "Hardware"
+                    ],
+                    "Class": 17,
+                    "ClassDescription": "Network",
+                    "Code": 10,
+                    "Count": 1,
+                    "EventNumber": 14370,
+                    "LearnMoreLink": "http://www.hpe.com/support/class0x0011code0x000a-gen11",
+                    "RecommendedAction": "If the connection is lost, then check the physical connection from the server to its destination device such as interconnect ,blade, switch etc, including any cables. Refer to the NIC issues flowchart in the Troubleshooting Guide for more information.",
+                    "Repaired": true,
+                    "Severity": "Repaired",
+                    "Updated": "2024-08-07T04:48:33Z"
+                }
+            },
+            "OemRecordFormat": "Hpe-IML",
+            "Severity": "OK"
+        },
+        {
+            "@odata.context": "/redfish/v1/$metadata#LogEntry.LogEntry",
+            "@odata.id": "/redfish/v1/Systems/1/LogServices/IML/Entries/7",
+            "@odata.type": "#LogEntry.v1_11_0.LogEntry",
+            "Id": "7",
+            "Created": "2024-08-07T04:48:33Z",
+            "EntryType": "Oem",
+            "Message": "Intel(R) Eth E810-XXVDA4T Connectivity status changed to OK for adapter in slot 3, port 1",
+            "MessageArgs": [],
+            "MessageId": "17.10",
+            "Name": "Integrated Management Log",
+            "Oem": {
+                "Hpe": {
+                    "@odata.context": "/redfish/v1/$metadata#HpeLogEntry.HpeLogEntry",
+                    "@odata.type": "#HpeLogEntry.v2_4_0.HpeLogEntry",
+                    "Categories": [
+                        "Hardware"
+                    ],
+                    "Class": 17,
+                    "ClassDescription": "Network",
+                    "Code": 10,
+                    "Count": 1,
+                    "EventNumber": 14371,
+                    "LearnMoreLink": "http://www.hpe.com/support/class0x0011code0x000a-gen11",
+                    "RecommendedAction": "If the connection is lost, then check the physical connection from the server to its destination device such as interconnect ,blade, switch etc, including any cables. Refer to the NIC issues flowchart in the Troubleshooting Guide for more information.",
+                    "Repaired": true,
+                    "Severity": "Repaired",
+                    "Updated": "2024-08-07T04:48:33Z"
+                }
+            },
+            "OemRecordFormat": "Hpe-IML",
+            "Severity": "OK"
+        },
+        {
+            "@odata.context": "/redfish/v1/$metadata#LogEntry.LogEntry",
+            "@odata.id": "/redfish/v1/Systems/1/LogServices/IML/Entries/8",
+            "@odata.type": "#LogEntry.v1_11_0.LogEntry",
+            "Id": "8",
+            "Created": "2024-08-07T05:00:19Z",
+            "EntryType": "Oem",
+            "Message": "Firmware flashed (Success : Device in slot 3 : active fw [4.50 (0x8001D8BB)], pending fw [N/A])",
+            "MessageArgs": [],
+            "MessageId": "32.2",
+            "Name": "Integrated Management Log",
+            "Oem": {
+                "Hpe": {
+                    "@odata.context": "/redfish/v1/$metadata#HpeLogEntry.HpeLogEntry",
+                    "@odata.type": "#HpeLogEntry.v2_4_0.HpeLogEntry",
+                    "Categories": [
+                        "Administration"
+                    ],
+                    "Class": 32,
+                    "ClassDescription": "System Revision",
+                    "Code": 2,
+                    "Count": 1,
+                    "EventNumber": 14372,
+                    "Severity": "Informational",
+                    "Updated": "2024-08-07T05:00:19Z"
+                }
+            },
+            "OemRecordFormat": "Hpe-IML",
+            "Severity": "OK"
+        },
+        {
+            "@odata.context": "/redfish/v1/$metadata#LogEntry.LogEntry",
+            "@odata.id": "/redfish/v1/Systems/1/LogServices/IML/Entries/9",
+            "@odata.type": "#LogEntry.v1_11_0.LogEntry",
+            "Id": "9",
+            "Created": "2024-08-07T05:00:19Z",
+            "EntryType": "Oem",
+            "Message": "Firmware flashed (Intel Firmware Package For E810-XXVDA4 Ethernet 10/25Gb 4-po... 4.50)",
+            "MessageArgs": [],
+            "MessageId": "32.2",
+            "Name": "Integrated Management Log",
+            "Oem": {
+                "Hpe": {
+                    "@odata.context": "/redfish/v1/$metadata#HpeLogEntry.HpeLogEntry",
+                    "@odata.type": "#HpeLogEntry.v2_4_0.HpeLogEntry",
+                    "Categories": [
+                        "Administration"
+                    ],
+                    "Class": 32,
+                    "ClassDescription": "System Revision",
+                    "Code": 2,
+                    "Count": 1,
+                    "EventNumber": 14373,
+                    "Severity": "Informational",
+                    "Updated": "2024-08-07T05:00:19Z"
+                }
+            },
+            "OemRecordFormat": "Hpe-IML",
+            "Severity": "OK"
+        },
+        {
+            "@odata.context": "/redfish/v1/$metadata#LogEntry.LogEntry",
+            "@odata.id": "/redfish/v1/Systems/1/LogServices/IML/Entries/10",
+            "@odata.type": "#LogEntry.v1_11_0.LogEntry",
+            "Id": "10",
+            "Created": "2024-08-07T05:00:19Z",
+            "EntryType": "Oem",
+            "Message": "ConnectionEstablished (DE082000, 0, 0) Redfish event from /redfish/v1/Chassis/1/NetworkAdapters/DE082000/Ports/0",
+            "MessageArgs": [],
+            "MessageId": "62.1",
+            "Name": "Integrated Management Log",
+            "Oem": {
+                "Hpe": {
+                    "@odata.context": "/redfish/v1/$metadata#HpeLogEntry.HpeLogEntry",
+                    "@odata.type": "#HpeLogEntry.v2_4_0.HpeLogEntry",
+                    "Categories": [
+                        "Hardware"
+                    ],
+                    "Class": 62,
+                    "ClassDescription": "Redfish Device Enablement",
+                    "Code": 1,
+                    "Count": 1,
+                    "EventNumber": 14374,
+                    "Severity": "Informational",
+                    "Updated": "2024-08-07T05:00:19Z"
+                }
+            },
+            "OemRecordFormat": "Hpe-IML",
+            "Severity": "OK"
+        },
+        {
+            "@odata.context": "/redfish/v1/$metadata#LogEntry.LogEntry",
+            "@odata.id": "/redfish/v1/Systems/1/LogServices/IML/Entries/11",
+            "@odata.type": "#LogEntry.v1_11_0.LogEntry",
+            "Id": "11",
+            "Created": "2024-08-11T23:19:41Z",
+            "EntryType": "Oem",
+            "Message": "Firmware flashed (Success : Device in slot 21 : active fw [230.1.116.0], pending fw [229.1.123.0])",
+            "MessageArgs": [],
+            "MessageId": "32.2",
+            "Name": "Integrated Management Log",
+            "Oem": {
+                "Hpe": {
+                    "@odata.context": "/redfish/v1/$metadata#HpeLogEntry.HpeLogEntry",
+                    "@odata.type": "#HpeLogEntry.v2_4_0.HpeLogEntry",
+                    "Categories": [
+                        "Administration"
+                    ],
+                    "Class": 32,
+                    "ClassDescription": "System Revision",
+                    "Code": 2,
+                    "Count": 1,
+                    "EventNumber": 14375,
+                    "Severity": "Informational",
+                    "Updated": "2024-08-11T23:19:41Z"
+                }
+            },
+            "OemRecordFormat": "Hpe-IML",
+            "Severity": "OK"
+        },
+        {
+            "@odata.context": "/redfish/v1/$metadata#LogEntry.LogEntry",
+            "@odata.id": "/redfish/v1/Systems/1/LogServices/IML/Entries/12",
+            "@odata.type": "#LogEntry.v1_11_0.LogEntry",
+            "Id": "12",
+            "Created": "2024-08-11T23:19:41Z",
+            "EntryType": "Oem",
+            "Message": "Firmware flashed (Broadcom Firmware Package for BCM5750x adapters 229.1.123.0)",
+            "MessageArgs": [],
+            "MessageId": "32.2",
+            "Name": "Integrated Management Log",
+            "Oem": {
+                "Hpe": {
+                    "@odata.context": "/redfish/v1/$metadata#HpeLogEntry.HpeLogEntry",
+                    "@odata.type": "#HpeLogEntry.v2_4_0.HpeLogEntry",
+                    "Categories": [
+                        "Administration"
+                    ],
+                    "Class": 32,
+                    "ClassDescription": "System Revision",
+                    "Code": 2,
+                    "Count": 1,
+                    "EventNumber": 14376,
+                    "Severity": "Informational",
+                    "Updated": "2024-08-11T23:19:41Z"
+                }
+            },
+            "OemRecordFormat": "Hpe-IML",
+            "Severity": "OK"
+        },
+        {
+            "@odata.context": "/redfish/v1/$metadata#LogEntry.LogEntry",
+            "@odata.id": "/redfish/v1/Systems/1/LogServices/IML/Entries/13",
+            "@odata.type": "#LogEntry.v1_11_0.LogEntry",
+            "Id": "13",
+            "Created": "2024-08-11T23:24:49Z",
+            "EntryType": "Oem",
+            "Message": "iLO Security is disabled by the associated switch being set to the ON position.  Platform security is DISABLED.",
+            "MessageArgs": [],
+            "MessageId": "10.663",
+            "Name": "Integrated Management Log",
+            "Oem": {
+                "Hpe": {
+                    "@odata.context": "/redfish/v1/$metadata#HpeLogEntry.HpeLogEntry",
+                    "@odata.type": "#HpeLogEntry.v2_4_0.HpeLogEntry",
+                    "Categories": [
+                        "Security",
+                        "Administration"
+                    ],
+                    "Class": 10,
+                    "ClassDescription": "UEFI",
+                    "Code": 663,
+                    "Count": 1,
+                    "EventNumber": 14377,
+                    "LearnMoreLink": "http://www.hpe.com/support/class0x000acode0x0297-gen11",
+                    "RecommendedAction": "Set this switch to the OFF position for normal operation.",
+                    "Repaired": false,
+                    "Severity": "Caution",
+                    "Updated": "2024-08-11T23:24:49Z"
+                }
+            },
+            "OemRecordFormat": "Hpe-IML",
+            "Severity": "Warning"
+        },
+        {
+            "@odata.context": "/redfish/v1/$metadata#LogEntry.LogEntry",
+            "@odata.id": "/redfish/v1/Systems/1/LogServices/IML/Entries/14",
+            "@odata.type": "#LogEntry.v1_11_0.LogEntry",
+            "Id": "14",
+            "Created": "2024-08-11T23:26:42Z",
+            "EntryType": "Oem",
+            "Message": "BCM 57504 10/25GbE 4p SFP28 OCP3 Adptr Connectivity status changed to OK for adapter in slot 21, port 1",
+            "MessageArgs": [],
+            "MessageId": "17.10",
+            "Name": "Integrated Management Log",
+            "Oem": {
+                "Hpe": {
+                    "@odata.context": "/redfish/v1/$metadata#HpeLogEntry.HpeLogEntry",
+                    "@odata.type": "#HpeLogEntry.v2_4_0.HpeLogEntry",
+                    "Categories": [
+                        "Hardware"
+                    ],
+                    "Class": 17,
+                    "ClassDescription": "Network",
+                    "Code": 10,
+                    "Count": 1,
+                    "EventNumber": 14378,
+                    "LearnMoreLink": "http://www.hpe.com/support/class0x0011code0x000a-gen11",
+                    "RecommendedAction": "If the connection is lost, then check the physical connection from the server to its destination device such as interconnect ,blade, switch etc, including any cables. Refer to the NIC issues flowchart in the Troubleshooting Guide for more information.",
+                    "Repaired": true,
+                    "Severity": "Repaired",
+                    "Updated": "2024-08-11T23:26:42Z"
+                }
+            },
+            "OemRecordFormat": "Hpe-IML",
+            "Severity": "OK"
+        },
+        {
+            "@odata.context": "/redfish/v1/$metadata#LogEntry.LogEntry",
+            "@odata.id": "/redfish/v1/Systems/1/LogServices/IML/Entries/15",
+            "@odata.type": "#LogEntry.v1_11_0.LogEntry",
+            "Id": "15",
+            "Created": "2024-08-11T23:26:42Z",
+            "EntryType": "Oem",
+            "Message": "Intel(R) Eth E810-XXVDA4T Connectivity status changed to OK for adapter in slot 3, port 1",
+            "MessageArgs": [],
+            "MessageId": "17.10",
+            "Name": "Integrated Management Log",
+            "Oem": {
+                "Hpe": {
+                    "@odata.context": "/redfish/v1/$metadata#HpeLogEntry.HpeLogEntry",
+                    "@odata.type": "#HpeLogEntry.v2_4_0.HpeLogEntry",
+                    "Categories": [
+                        "Hardware"
+                    ],
+                    "Class": 17,
+                    "ClassDescription": "Network",
+                    "Code": 10,
+                    "Count": 1,
+                    "EventNumber": 14379,
+                    "LearnMoreLink": "http://www.hpe.com/support/class0x0011code0x000a-gen11",
+                    "RecommendedAction": "If the connection is lost, then check the physical connection from the server to its destination device such as interconnect ,blade, switch etc, including any cables. Refer to the NIC issues flowchart in the Troubleshooting Guide for more information.",
+                    "Repaired": true,
+                    "Severity": "Repaired",
+                    "Updated": "2024-08-11T23:26:42Z"
+                }
+            },
+            "OemRecordFormat": "Hpe-IML",
+            "Severity": "OK"
+        }
+    ],
+    "Members@odata.count": 15
+}

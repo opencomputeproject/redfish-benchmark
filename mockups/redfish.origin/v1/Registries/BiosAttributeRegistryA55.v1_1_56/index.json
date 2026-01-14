@@ -1,0 +1,29 @@
+{
+    "@odata.context": "/redfish/v1/$metadata#MessageRegistryFile.MessageRegistryFile",
+    "@odata.etag": "W/\"9FC89410\"",
+    "@odata.id": "/redfish/v1/Registries/BiosAttributeRegistryA55.v1_1_56",
+    "@odata.type": "#MessageRegistryFile.v1_0_4.MessageRegistryFile",
+    "Id": "BiosAttributeRegistryA55.v1_1_56",
+    "Description": "Registry Definition File for BiosAttributeRegistryA55.v1_1_56",
+    "Languages": [
+        "en",
+        "ja",
+        "zh"
+    ],
+    "Location": [
+        {
+            "Language": "en",
+            "Uri": "/redfish/v1/registrystore/registries/en/biosattributeregistrya55.v1_1_56"
+        },
+        {
+            "Language": "ja",
+            "Uri": "/redfish/v1/registrystore/registries/ja/biosattributeregistrya55.v1_1_56"
+        },
+        {
+            "Language": "zh",
+            "Uri": "/redfish/v1/registrystore/registries/zh/biosattributeregistrya55.v1_1_56"
+        }
+    ],
+    "Name": "BiosAttributeRegistryA55.v1_1_56 Message Registry File",
+    "Registry": "BiosAttributeRegistryA55.v1_1_56"
+}

@@ -1,0 +1,19 @@
+syntax = "proto3";
+package GenericRPC;
+option go_package="../GenericRPC";
+
+import "google/protobuf/any.proto";
+
+// Generic service that can handle any resource
+service GenericResourceService {
+    rpc GetResource (GetResourceRequest) returns (GetResourceResponse) {}
+}
+
+message GetResourceRequest {
+    string id = 1;
+}
+
+message GetResourceResponse {
+    google.protobuf.Any resource = 1;
+    string resource_type = 2;
+}

@@ -1,0 +1,33 @@
+{
+    "@odata.context": "/redfish/v1/$metadata#LogEntry.LogEntry",
+    "@odata.etag": "W/\"36E75933\"",
+    "@odata.id": "/redfish/v1/Systems/1/LogServices/Event/Entries/53",
+    "@odata.type": "#LogEntry.v1_11_0.LogEntry",
+    "Id": "53",
+    "Created": "2024-08-07T04:48:35Z",
+    "EntryType": "Oem",
+    "EventId": "87740a38-1689-9e6c-bdd5-77c1a5377b45",
+    "EventTimestamp": "2024-08-07T04:48:35Z",
+    "Links": {
+        "OriginOfCondition": {
+            "@odata.id": "/redfish/v1/Systems/1"
+        }
+    },
+    "MessageArgs": [
+        "Warning",
+        "OK",
+        "Redundant",
+        "OK",
+        "Warning",
+        "OK",
+        "OK",
+        "False",
+        "OK",
+        "OK",
+        "OK"
+    ],
+    "MessageId": "iLOResourceEvents.1.3.AggregateHealthStatusChange",
+    "Name": "Event",
+    "OemRecordFormat": "Hpe-Event",
+    "Severity": "OK"
+}

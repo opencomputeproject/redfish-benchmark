@@ -1,0 +1,23 @@
+{
+    "@odata.context": "/redfish/v1/$metadata#Session.Session",
+    "@odata.etag": "W/\"FB076D13\"",
+    "@odata.id": "/redfish/v1/SessionService/Sessions/%5bnone%5d0000000066b947eb2000000",
+    "@odata.type": "#Session.v1_0_0.Session",
+    "Id": "%5bnone%5d0000000066b947eb2000000",
+    "Description": "Manager User Session",
+    "Name": "User Session",
+    "Oem": {
+        "Hpe": {
+            "@odata.context": "/redfish/v1/$metadata#HpeiLOSession.HpeiLOSession",
+            "@odata.type": "#HpeiLOSession.v2_1_0.HpeiLOSession",
+            "AccessTime": "2024-08-11T23:53:25Z",
+            "LoginTime": "2024-08-11T23:23:23Z",
+            "MySession": false,
+            "UserExpires": "2024-08-12T00:23:25Z",
+            "UserIP": "10.43.43.199",
+            "UserTag": "Remote Console",
+            "UserType": "Security Override"
+        }
+    },
+    "UserName": "[NONE]"
+}

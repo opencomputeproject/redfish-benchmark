@@ -1,0 +1,30 @@
+{
+    "@odata.context": "/redfish/v1/$metadata#HpeComponent.HpeComponent",
+    "@odata.etag": "W/\"CD21D410\"",
+    "@odata.id": "/redfish/v1/UpdateService/ComponentRepository/0d0c55ca",
+    "@odata.type": "#HpeComponent.v1_0_1.HpeComponent",
+    "Id": "0d0c55ca",
+    "Activates": "AfterDeviceReset",
+    "ComponentUri": "/fwrepo/ilo6_110_t285_p70.bin",
+    "Configuration": "",
+    "Created": "2023-03-09T05:36:03Z",
+    "Criticality": "Optional",
+    "DeviceClass": "2f317b9d-c9e3-4d76-bff6-b9d0d085a952",
+    "ExecutionParameters": "",
+    "Filename": "ilo6_110_t285_p70.bin",
+    "Filepath": "ilo6_110_t285_p70.bin",
+    "Locked": false,
+    "Name": "iLO 6",
+    "SizeBytes": 33557118,
+    "Targets": [
+        "e6d3c844-14a6-4f1f-84a3-c06013910406",
+        "e6d3c844-14a6-4f1f-84a3-c06013910306",
+        "e6d3c844-14a6-4f1f-84a3-c06013910206",
+        "e6d3c844-14a6-4f1f-84a3-c06013910106",
+        "e6d3c844-14a6-4f1f-84a3-c06013910006"
+    ],
+    "UpdatableBy": [
+        "Bmc"
+    ],
+    "Version": "1.10"
+}

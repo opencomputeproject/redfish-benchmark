@@ -1,0 +1,1013 @@
+{
+    "@odata.context": "/redfish/v1/$metadata#LogEntryCollection.LogEntryCollection",
+    "@odata.etag": "W/\"4B504233\"",
+    "@odata.id": "/redfish/v1/Systems/1/LogServices/SL/Entries",
+    "@odata.type": "#LogEntryCollection.LogEntryCollection",
+    "Description": "Security Logs view",
+    "Name": "Security Logs",
+    "Members": [
+        {
+            "@odata.context": "/redfish/v1/$metadata#LogEntry.LogEntry",
+            "@odata.id": "/redfish/v1/Systems/1/LogServices/SL/Entries/1",
+            "@odata.type": "#LogEntry.v1_11_0.LogEntry",
+            "Id": "1",
+            "Created": "2024-08-07T04:36:42Z",
+            "EntryType": "Oem",
+            "Message": "Security log cleared by: Administrator",
+            "MessageArgs": [],
+            "MessageId": "33.4",
+            "Name": "Security Log",
+            "Oem": {
+                "Hpe": {
+                    "@odata.context": "/redfish/v1/$metadata#HpeLogEntry.HpeLogEntry",
+                    "@odata.type": "#HpeLogEntry.v2_4_0.HpeLogEntry",
+                    "Categories": [
+                        "Security",
+                        "Maintenance"
+                    ],
+                    "Class": 33,
+                    "ClassDescription": "Maintenance",
+                    "Code": 4,
+                    "Count": 1,
+                    "EventNumber": 5606,
+                    "Severity": "Informational",
+                    "Updated": "2024-08-07T04:36:42Z",
+                    "UserAction": "Not Applicable"
+                }
+            },
+            "OemRecordFormat": "Hpe-SL",
+            "Severity": "OK"
+        },
+        {
+            "@odata.context": "/redfish/v1/$metadata#LogEntry.LogEntry",
+            "@odata.id": "/redfish/v1/Systems/1/LogServices/SL/Entries/2",
+            "@odata.type": "#LogEntry.v1_11_0.LogEntry",
+            "Id": "2",
+            "Created": "0000-00-00T00:00:00Z",
+            "EntryType": "Oem",
+            "Message": "Security jumper override detected at boot time.  Security disabled!",
+            "MessageArgs": [],
+            "MessageId": "33.7",
+            "Name": "Security Log",
+            "Oem": {
+                "Hpe": {
+                    "@odata.context": "/redfish/v1/$metadata#HpeLogEntry.HpeLogEntry",
+                    "@odata.type": "#HpeLogEntry.v2_4_0.HpeLogEntry",
+                    "Categories": [
+                        "Security"
+                    ],
+                    "Class": 33,
+                    "ClassDescription": "Maintenance",
+                    "Code": 7,
+                    "Count": 1,
+                    "EventNumber": 5607,
+                    "Severity": "Caution",
+                    "Updated": "0000-00-00T00:00:00Z",
+                    "UserAction": "None"
+                }
+            },
+            "OemRecordFormat": "Hpe-SL",
+            "Severity": "Warning"
+        },
+        {
+            "@odata.context": "/redfish/v1/$metadata#LogEntry.LogEntry",
+            "@odata.id": "/redfish/v1/Systems/1/LogServices/SL/Entries/3",
+            "@odata.type": "#LogEntry.v1_11_0.LogEntry",
+            "Id": "3",
+            "Created": "2024-08-07T04:38:04Z",
+            "EntryType": "Oem",
+            "Message": "PCR Measurements Changed, Component Type iLO PCR Index PCR0",
+            "MessageArgs": [],
+            "MessageId": "55.1607",
+            "Name": "Security Log",
+            "Oem": {
+                "Hpe": {
+                    "@odata.context": "/redfish/v1/$metadata#HpeLogEntry.HpeLogEntry",
+                    "@odata.type": "#HpeLogEntry.v2_4_0.HpeLogEntry",
+                    "Categories": [
+                        "Security",
+                        "Firmware",
+                        "Maintenance"
+                    ],
+                    "Class": 55,
+                    "ClassDescription": "Security Configuration",
+                    "Code": 1607,
+                    "Count": 1,
+                    "EventNumber": 5608,
+                    "Severity": "Caution",
+                    "Updated": "2024-08-07T04:38:04Z",
+                    "UserAction": "None"
+                }
+            },
+            "OemRecordFormat": "Hpe-SL",
+            "Severity": "Warning"
+        },
+        {
+            "@odata.context": "/redfish/v1/$metadata#LogEntry.LogEntry",
+            "@odata.id": "/redfish/v1/Systems/1/LogServices/SL/Entries/4",
+            "@odata.type": "#LogEntry.v1_11_0.LogEntry",
+            "Id": "4",
+            "Created": "2024-08-07T04:38:05Z",
+            "EntryType": "Oem",
+            "Message": "PCR Measurements Changed, Component Type iLO PCR Index PCR0",
+            "MessageArgs": [],
+            "MessageId": "55.1607",
+            "Name": "Security Log",
+            "Oem": {
+                "Hpe": {
+                    "@odata.context": "/redfish/v1/$metadata#HpeLogEntry.HpeLogEntry",
+                    "@odata.type": "#HpeLogEntry.v2_4_0.HpeLogEntry",
+                    "Categories": [
+                        "Security",
+                        "Firmware",
+                        "Maintenance"
+                    ],
+                    "Class": 55,
+                    "ClassDescription": "Security Configuration",
+                    "Code": 1607,
+                    "Count": 1,
+                    "EventNumber": 5609,
+                    "Severity": "Caution",
+                    "Updated": "2024-08-07T04:38:05Z",
+                    "UserAction": "None"
+                }
+            },
+            "OemRecordFormat": "Hpe-SL",
+            "Severity": "Warning"
+        },
+        {
+            "@odata.context": "/redfish/v1/$metadata#LogEntry.LogEntry",
+            "@odata.id": "/redfish/v1/Systems/1/LogServices/SL/Entries/5",
+            "@odata.type": "#LogEntry.v1_11_0.LogEntry",
+            "Id": "5",
+            "Created": "2024-08-07T04:38:05Z",
+            "EntryType": "Oem",
+            "Message": "PCR Measurements Changed, Component Type iLO PCR Index PCR0",
+            "MessageArgs": [],
+            "MessageId": "55.1607",
+            "Name": "Security Log",
+            "Oem": {
+                "Hpe": {
+                    "@odata.context": "/redfish/v1/$metadata#HpeLogEntry.HpeLogEntry",
+                    "@odata.type": "#HpeLogEntry.v2_4_0.HpeLogEntry",
+                    "Categories": [
+                        "Security",
+                        "Firmware",
+                        "Maintenance"
+                    ],
+                    "Class": 55,
+                    "ClassDescription": "Security Configuration",
+                    "Code": 1607,
+                    "Count": 1,
+                    "EventNumber": 5610,
+                    "Severity": "Caution",
+                    "Updated": "2024-08-07T04:38:05Z",
+                    "UserAction": "None"
+                }
+            },
+            "OemRecordFormat": "Hpe-SL",
+            "Severity": "Warning"
+        },
+        {
+            "@odata.context": "/redfish/v1/$metadata#LogEntry.LogEntry",
+            "@odata.id": "/redfish/v1/Systems/1/LogServices/SL/Entries/6",
+            "@odata.type": "#LogEntry.v1_11_0.LogEntry",
+            "Id": "6",
+            "Created": "2024-08-07T04:38:07Z",
+            "EntryType": "Oem",
+            "Message": "PCR Measurements Changed, Component Type iLO PCR Index PCR8",
+            "MessageArgs": [],
+            "MessageId": "55.1607",
+            "Name": "Security Log",
+            "Oem": {
+                "Hpe": {
+                    "@odata.context": "/redfish/v1/$metadata#HpeLogEntry.HpeLogEntry",
+                    "@odata.type": "#HpeLogEntry.v2_4_0.HpeLogEntry",
+                    "Categories": [
+                        "Security",
+                        "Firmware",
+                        "Maintenance"
+                    ],
+                    "Class": 55,
+                    "ClassDescription": "Security Configuration",
+                    "Code": 1607,
+                    "Count": 1,
+                    "EventNumber": 5611,
+                    "Severity": "Caution",
+                    "Updated": "2024-08-07T04:38:07Z",
+                    "UserAction": "None"
+                }
+            },
+            "OemRecordFormat": "Hpe-SL",
+            "Severity": "Warning"
+        },
+        {
+            "@odata.context": "/redfish/v1/$metadata#LogEntry.LogEntry",
+            "@odata.id": "/redfish/v1/Systems/1/LogServices/SL/Entries/7",
+            "@odata.type": "#LogEntry.v1_11_0.LogEntry",
+            "Id": "7",
+            "Created": "2024-08-07T04:38:08Z",
+            "EntryType": "Oem",
+            "Message": "PCR Measurements Changed, Component Type iLO PCR Index PCR8",
+            "MessageArgs": [],
+            "MessageId": "55.1607",
+            "Name": "Security Log",
+            "Oem": {
+                "Hpe": {
+                    "@odata.context": "/redfish/v1/$metadata#HpeLogEntry.HpeLogEntry",
+                    "@odata.type": "#HpeLogEntry.v2_4_0.HpeLogEntry",
+                    "Categories": [
+                        "Security",
+                        "Firmware",
+                        "Maintenance"
+                    ],
+                    "Class": 55,
+                    "ClassDescription": "Security Configuration",
+                    "Code": 1607,
+                    "Count": 1,
+                    "EventNumber": 5612,
+                    "Severity": "Caution",
+                    "Updated": "2024-08-07T04:38:08Z",
+                    "UserAction": "None"
+                }
+            },
+            "OemRecordFormat": "Hpe-SL",
+            "Severity": "Warning"
+        },
+        {
+            "@odata.context": "/redfish/v1/$metadata#LogEntry.LogEntry",
+            "@odata.id": "/redfish/v1/Systems/1/LogServices/SL/Entries/8",
+            "@odata.type": "#LogEntry.v1_11_0.LogEntry",
+            "Id": "8",
+            "Created": "2024-08-07T04:38:08Z",
+            "EntryType": "Oem",
+            "Message": "PCR Measurements Changed, Component Type iLO PCR Index PCR8",
+            "MessageArgs": [],
+            "MessageId": "55.1607",
+            "Name": "Security Log",
+            "Oem": {
+                "Hpe": {
+                    "@odata.context": "/redfish/v1/$metadata#HpeLogEntry.HpeLogEntry",
+                    "@odata.type": "#HpeLogEntry.v2_4_0.HpeLogEntry",
+                    "Categories": [
+                        "Security",
+                        "Firmware",
+                        "Maintenance"
+                    ],
+                    "Class": 55,
+                    "ClassDescription": "Security Configuration",
+                    "Code": 1607,
+                    "Count": 1,
+                    "EventNumber": 5613,
+                    "Severity": "Caution",
+                    "Updated": "2024-08-07T04:38:08Z",
+                    "UserAction": "None"
+                }
+            },
+            "OemRecordFormat": "Hpe-SL",
+            "Severity": "Warning"
+        },
+        {
+            "@odata.context": "/redfish/v1/$metadata#LogEntry.LogEntry",
+            "@odata.id": "/redfish/v1/Systems/1/LogServices/SL/Entries/9",
+            "@odata.type": "#LogEntry.v1_11_0.LogEntry",
+            "Id": "9",
+            "Created": "2024-08-07T04:38:18Z",
+            "EntryType": "Oem",
+            "Message": "The security state of \"SNMPv1\" parameter on security dashboard is \"Risk\". State is \"Enabled\" and ignore option is \"False\".",
+            "MessageArgs": [],
+            "MessageId": "55.2",
+            "Name": "Security Log",
+            "Oem": {
+                "Hpe": {
+                    "@odata.context": "/redfish/v1/$metadata#HpeLogEntry.HpeLogEntry",
+                    "@odata.type": "#HpeLogEntry.v2_4_0.HpeLogEntry",
+                    "Categories": [
+                        "Security",
+                        "Administration",
+                        "Configuration"
+                    ],
+                    "Class": 55,
+                    "ClassDescription": "Security Configuration",
+                    "Code": 2,
+                    "Count": 1,
+                    "EventNumber": 5614,
+                    "RecommendedAction": "Refer to iLO user manual or  Security Dashboard help page.",
+                    "Severity": "Critical",
+                    "Updated": "2024-08-07T04:38:18Z",
+                    "UserAction": "None"
+                }
+            },
+            "OemRecordFormat": "Hpe-SL",
+            "Severity": "Critical"
+        },
+        {
+            "@odata.context": "/redfish/v1/$metadata#LogEntry.LogEntry",
+            "@odata.id": "/redfish/v1/Systems/1/LogServices/SL/Entries/10",
+            "@odata.type": "#LogEntry.v1_11_0.LogEntry",
+            "Id": "10",
+            "Created": "2024-08-07T04:38:18Z",
+            "EntryType": "Oem",
+            "Message": "The security state of \"Global Component Integrity\" parameter on security dashboard is \"OK\". State is \"Enabled\" and ignore option is \"False\".",
+            "MessageArgs": [],
+            "MessageId": "55.2",
+            "Name": "Security Log",
+            "Oem": {
+                "Hpe": {
+                    "@odata.context": "/redfish/v1/$metadata#HpeLogEntry.HpeLogEntry",
+                    "@odata.type": "#HpeLogEntry.v2_4_0.HpeLogEntry",
+                    "Categories": [
+                        "Security",
+                        "Administration",
+                        "Configuration"
+                    ],
+                    "Class": 55,
+                    "ClassDescription": "Security Configuration",
+                    "Code": 2,
+                    "Count": 1,
+                    "EventNumber": 5615,
+                    "RecommendedAction": "Refer to iLO user manual or  Security Dashboard help page.",
+                    "Severity": "Informational",
+                    "Updated": "2024-08-07T04:38:18Z",
+                    "UserAction": "Not Applicable"
+                }
+            },
+            "OemRecordFormat": "Hpe-SL",
+            "Severity": "OK"
+        },
+        {
+            "@odata.context": "/redfish/v1/$metadata#LogEntry.LogEntry",
+            "@odata.id": "/redfish/v1/Systems/1/LogServices/SL/Entries/11",
+            "@odata.type": "#LogEntry.v1_11_0.LogEntry",
+            "Id": "11",
+            "Created": "2024-08-07T04:38:18Z",
+            "EntryType": "Oem",
+            "Message": "The overall security state of the system is at \"Risk\".",
+            "MessageArgs": [],
+            "MessageId": "55.5",
+            "Name": "Security Log",
+            "Oem": {
+                "Hpe": {
+                    "@odata.context": "/redfish/v1/$metadata#HpeLogEntry.HpeLogEntry",
+                    "@odata.type": "#HpeLogEntry.v2_4_0.HpeLogEntry",
+                    "Categories": [
+                        "Security",
+                        "Administration",
+                        "Configuration"
+                    ],
+                    "Class": 55,
+                    "ClassDescription": "Security Configuration",
+                    "Code": 5,
+                    "Count": 1,
+                    "EventNumber": 5616,
+                    "RecommendedAction": "Refer to iLO user manual or Security Dashboard help page.",
+                    "Severity": "Caution",
+                    "Updated": "2024-08-07T04:38:18Z",
+                    "UserAction": "None"
+                }
+            },
+            "OemRecordFormat": "Hpe-SL",
+            "Severity": "Warning"
+        },
+        {
+            "@odata.context": "/redfish/v1/$metadata#LogEntry.LogEntry",
+            "@odata.id": "/redfish/v1/Systems/1/LogServices/SL/Entries/12",
+            "@odata.type": "#LogEntry.v1_11_0.LogEntry",
+            "Id": "12",
+            "Created": "2024-08-07T04:46:43Z",
+            "EntryType": "Oem",
+            "Message": "SPDM device at location PCI-E Slot 3 could not be authenticated (reason SPDM GET_VERSION Unsupported)",
+            "MessageArgs": [],
+            "MessageId": "55.629",
+            "Name": "Security Log",
+            "Oem": {
+                "Hpe": {
+                    "@odata.context": "/redfish/v1/$metadata#HpeLogEntry.HpeLogEntry",
+                    "@odata.type": "#HpeLogEntry.v2_4_0.HpeLogEntry",
+                    "Categories": [
+                        "Security",
+                        "Hardware",
+                        "Firmware"
+                    ],
+                    "Class": 55,
+                    "ClassDescription": "Security Configuration",
+                    "Code": 629,
+                    "Count": 1,
+                    "EventNumber": 5617,
+                    "RecommendedAction": "1. Upgrade the FW of the adapter.\n2. Remove the un-authenticated adapter from the server.",
+                    "Severity": "Caution",
+                    "Updated": "2024-08-07T04:46:43Z",
+                    "UserAction": "None"
+                }
+            },
+            "OemRecordFormat": "Hpe-SL",
+            "Severity": "Warning"
+        },
+        {
+            "@odata.context": "/redfish/v1/$metadata#LogEntry.LogEntry",
+            "@odata.id": "/redfish/v1/Systems/1/LogServices/SL/Entries/13",
+            "@odata.type": "#LogEntry.v1_11_0.LogEntry",
+            "Id": "13",
+            "Created": "2024-08-07T04:47:18Z",
+            "EntryType": "Oem",
+            "Message": "iLO Debug Certificate Detected",
+            "MessageArgs": [],
+            "MessageId": "10.12685",
+            "Name": "Security Log",
+            "Oem": {
+                "Hpe": {
+                    "@odata.context": "/redfish/v1/$metadata#HpeLogEntry.HpeLogEntry",
+                    "@odata.type": "#HpeLogEntry.v2_4_0.HpeLogEntry",
+                    "Categories": [
+                        "Security",
+                        "Firmware",
+                        "Configuration"
+                    ],
+                    "Class": 10,
+                    "ClassDescription": "UEFI",
+                    "Code": 12685,
+                    "Count": 1,
+                    "EventNumber": 5618,
+                    "RecommendedAction": "Ensure that the change was expected.  Remove Debug Certificate from iLO.",
+                    "Severity": "Informational",
+                    "Updated": "2024-08-07T04:47:18Z",
+                    "UserAction": "Not Applicable"
+                }
+            },
+            "OemRecordFormat": "Hpe-SL",
+            "Severity": "OK"
+        },
+        {
+            "@odata.context": "/redfish/v1/$metadata#LogEntry.LogEntry",
+            "@odata.id": "/redfish/v1/Systems/1/LogServices/SL/Entries/14",
+            "@odata.type": "#LogEntry.v1_11_0.LogEntry",
+            "Id": "14",
+            "Created": "2024-08-07T02:47:35Z",
+            "EntryType": "Oem",
+            "Message": "SPDM Device at location OCP 3.0 Slot 21 is authentic",
+            "MessageArgs": [],
+            "MessageId": "55.630",
+            "Name": "Security Log",
+            "Oem": {
+                "Hpe": {
+                    "@odata.context": "/redfish/v1/$metadata#HpeLogEntry.HpeLogEntry",
+                    "@odata.type": "#HpeLogEntry.v2_4_0.HpeLogEntry",
+                    "Categories": [
+                        "Security",
+                        "Hardware",
+                        "Firmware"
+                    ],
+                    "Class": 55,
+                    "ClassDescription": "Security Configuration",
+                    "Code": 630,
+                    "Count": 1,
+                    "EventNumber": 5619,
+                    "Severity": "Informational",
+                    "Updated": "2024-08-07T02:47:35Z",
+                    "UserAction": "Not Applicable"
+                }
+            },
+            "OemRecordFormat": "Hpe-SL",
+            "Severity": "OK"
+        },
+        {
+            "@odata.context": "/redfish/v1/$metadata#LogEntry.LogEntry",
+            "@odata.id": "/redfish/v1/Systems/1/LogServices/SL/Entries/15",
+            "@odata.type": "#LogEntry.v1_11_0.LogEntry",
+            "Id": "15",
+            "Created": "2024-08-07T02:47:35Z",
+            "EntryType": "Oem",
+            "Message": "SPDM device at location PCI-E Slot 3 could not be authenticated (reason SPDM GET_VERSION Unsupported)",
+            "MessageArgs": [],
+            "MessageId": "55.629",
+            "Name": "Security Log",
+            "Oem": {
+                "Hpe": {
+                    "@odata.context": "/redfish/v1/$metadata#HpeLogEntry.HpeLogEntry",
+                    "@odata.type": "#HpeLogEntry.v2_4_0.HpeLogEntry",
+                    "Categories": [
+                        "Security",
+                        "Hardware",
+                        "Firmware"
+                    ],
+                    "Class": 55,
+                    "ClassDescription": "Security Configuration",
+                    "Code": 629,
+                    "Count": 1,
+                    "EventNumber": 5620,
+                    "RecommendedAction": "1. Upgrade the FW of the adapter.\n2. Remove the un-authenticated adapter from the server.",
+                    "Severity": "Caution",
+                    "Updated": "2024-08-07T02:47:35Z",
+                    "UserAction": "None"
+                }
+            },
+            "OemRecordFormat": "Hpe-SL",
+            "Severity": "Warning"
+        },
+        {
+            "@odata.context": "/redfish/v1/$metadata#LogEntry.LogEntry",
+            "@odata.id": "/redfish/v1/Systems/1/LogServices/SL/Entries/16",
+            "@odata.type": "#LogEntry.v1_11_0.LogEntry",
+            "Id": "16",
+            "Created": "2024-08-07T02:47:37Z",
+            "EntryType": "Oem",
+            "Message": "SPDM device at location PCI-E Slot 3 could not be authenticated (reason SPDM GET_VERSION Unsupported)",
+            "MessageArgs": [],
+            "MessageId": "55.629",
+            "Name": "Security Log",
+            "Oem": {
+                "Hpe": {
+                    "@odata.context": "/redfish/v1/$metadata#HpeLogEntry.HpeLogEntry",
+                    "@odata.type": "#HpeLogEntry.v2_4_0.HpeLogEntry",
+                    "Categories": [
+                        "Security",
+                        "Hardware",
+                        "Firmware"
+                    ],
+                    "Class": 55,
+                    "ClassDescription": "Security Configuration",
+                    "Code": 629,
+                    "Count": 1,
+                    "EventNumber": 5621,
+                    "RecommendedAction": "1. Upgrade the FW of the adapter.\n2. Remove the un-authenticated adapter from the server.",
+                    "Severity": "Caution",
+                    "Updated": "2024-08-07T02:47:37Z",
+                    "UserAction": "None"
+                }
+            },
+            "OemRecordFormat": "Hpe-SL",
+            "Severity": "Warning"
+        },
+        {
+            "@odata.context": "/redfish/v1/$metadata#LogEntry.LogEntry",
+            "@odata.id": "/redfish/v1/Systems/1/LogServices/SL/Entries/17",
+            "@odata.type": "#LogEntry.v1_11_0.LogEntry",
+            "Id": "17",
+            "Created": "2024-08-07T02:48:15Z",
+            "EntryType": "Oem",
+            "Message": "SPDM Device at location OCP 3.0 Slot 21 is authentic",
+            "MessageArgs": [],
+            "MessageId": "55.630",
+            "Name": "Security Log",
+            "Oem": {
+                "Hpe": {
+                    "@odata.context": "/redfish/v1/$metadata#HpeLogEntry.HpeLogEntry",
+                    "@odata.type": "#HpeLogEntry.v2_4_0.HpeLogEntry",
+                    "Categories": [
+                        "Security",
+                        "Hardware",
+                        "Firmware"
+                    ],
+                    "Class": 55,
+                    "ClassDescription": "Security Configuration",
+                    "Code": 630,
+                    "Count": 1,
+                    "EventNumber": 5622,
+                    "Severity": "Informational",
+                    "Updated": "2024-08-07T02:48:15Z",
+                    "UserAction": "Not Applicable"
+                }
+            },
+            "OemRecordFormat": "Hpe-SL",
+            "Severity": "OK"
+        },
+        {
+            "@odata.context": "/redfish/v1/$metadata#LogEntry.LogEntry",
+            "@odata.id": "/redfish/v1/Systems/1/LogServices/SL/Entries/18",
+            "@odata.type": "#LogEntry.v1_11_0.LogEntry",
+            "Id": "18",
+            "Created": "2024-08-07T02:48:15Z",
+            "EntryType": "Oem",
+            "Message": "SPDM device at location PCI-E Slot 3 could not be authenticated (reason SPDM GET_VERSION Unsupported)",
+            "MessageArgs": [],
+            "MessageId": "55.629",
+            "Name": "Security Log",
+            "Oem": {
+                "Hpe": {
+                    "@odata.context": "/redfish/v1/$metadata#HpeLogEntry.HpeLogEntry",
+                    "@odata.type": "#HpeLogEntry.v2_4_0.HpeLogEntry",
+                    "Categories": [
+                        "Security",
+                        "Hardware",
+                        "Firmware"
+                    ],
+                    "Class": 55,
+                    "ClassDescription": "Security Configuration",
+                    "Code": 629,
+                    "Count": 1,
+                    "EventNumber": 5623,
+                    "RecommendedAction": "1. Upgrade the FW of the adapter.\n2. Remove the un-authenticated adapter from the server.",
+                    "Severity": "Caution",
+                    "Updated": "2024-08-07T02:48:15Z",
+                    "UserAction": "None"
+                }
+            },
+            "OemRecordFormat": "Hpe-SL",
+            "Severity": "Warning"
+        },
+        {
+            "@odata.context": "/redfish/v1/$metadata#LogEntry.LogEntry",
+            "@odata.id": "/redfish/v1/Systems/1/LogServices/SL/Entries/19",
+            "@odata.type": "#LogEntry.v1_11_0.LogEntry",
+            "Id": "19",
+            "Created": "2024-08-07T02:48:17Z",
+            "EntryType": "Oem",
+            "Message": "SPDM device at location PCI-E Slot 3 could not be authenticated (reason SPDM GET_VERSION Unsupported)",
+            "MessageArgs": [],
+            "MessageId": "55.629",
+            "Name": "Security Log",
+            "Oem": {
+                "Hpe": {
+                    "@odata.context": "/redfish/v1/$metadata#HpeLogEntry.HpeLogEntry",
+                    "@odata.type": "#HpeLogEntry.v2_4_0.HpeLogEntry",
+                    "Categories": [
+                        "Security",
+                        "Hardware",
+                        "Firmware"
+                    ],
+                    "Class": 55,
+                    "ClassDescription": "Security Configuration",
+                    "Code": 629,
+                    "Count": 1,
+                    "EventNumber": 5624,
+                    "RecommendedAction": "1. Upgrade the FW of the adapter.\n2. Remove the un-authenticated adapter from the server.",
+                    "Severity": "Caution",
+                    "Updated": "2024-08-07T02:48:17Z",
+                    "UserAction": "None"
+                }
+            },
+            "OemRecordFormat": "Hpe-SL",
+            "Severity": "Warning"
+        },
+        {
+            "@odata.context": "/redfish/v1/$metadata#LogEntry.LogEntry",
+            "@odata.id": "/redfish/v1/Systems/1/LogServices/SL/Entries/20",
+            "@odata.type": "#LogEntry.v1_11_0.LogEntry",
+            "Id": "20",
+            "Created": "2024-08-07T04:48:29Z",
+            "EntryType": "Oem",
+            "Message": "PCR Measurements Changed, Component Type BIOS PCR Index PCR1",
+            "MessageArgs": [],
+            "MessageId": "55.1607",
+            "Name": "Security Log",
+            "Oem": {
+                "Hpe": {
+                    "@odata.context": "/redfish/v1/$metadata#HpeLogEntry.HpeLogEntry",
+                    "@odata.type": "#HpeLogEntry.v2_4_0.HpeLogEntry",
+                    "Categories": [
+                        "Security",
+                        "Firmware",
+                        "Maintenance"
+                    ],
+                    "Class": 55,
+                    "ClassDescription": "Security Configuration",
+                    "Code": 1607,
+                    "Count": 1,
+                    "EventNumber": 5625,
+                    "Severity": "Caution",
+                    "Updated": "2024-08-07T04:48:29Z",
+                    "UserAction": "None"
+                }
+            },
+            "OemRecordFormat": "Hpe-SL",
+            "Severity": "Warning"
+        },
+        {
+            "@odata.context": "/redfish/v1/$metadata#LogEntry.LogEntry",
+            "@odata.id": "/redfish/v1/Systems/1/LogServices/SL/Entries/21",
+            "@odata.type": "#LogEntry.v1_11_0.LogEntry",
+            "Id": "21",
+            "Created": "2024-08-11T23:23:55Z",
+            "EntryType": "Oem",
+            "Message": "SPDM device at location PCI-E Slot 3 could not be authenticated (reason SPDM GET_VERSION Unsupported)",
+            "MessageArgs": [],
+            "MessageId": "55.629",
+            "Name": "Security Log",
+            "Oem": {
+                "Hpe": {
+                    "@odata.context": "/redfish/v1/$metadata#HpeLogEntry.HpeLogEntry",
+                    "@odata.type": "#HpeLogEntry.v2_4_0.HpeLogEntry",
+                    "Categories": [
+                        "Security",
+                        "Hardware",
+                        "Firmware"
+                    ],
+                    "Class": 55,
+                    "ClassDescription": "Security Configuration",
+                    "Code": 629,
+                    "Count": 1,
+                    "EventNumber": 5626,
+                    "RecommendedAction": "1. Upgrade the FW of the adapter.\n2. Remove the un-authenticated adapter from the server.",
+                    "Severity": "Caution",
+                    "Updated": "2024-08-11T23:23:55Z",
+                    "UserAction": "None"
+                }
+            },
+            "OemRecordFormat": "Hpe-SL",
+            "Severity": "Warning"
+        },
+        {
+            "@odata.context": "/redfish/v1/$metadata#LogEntry.LogEntry",
+            "@odata.id": "/redfish/v1/Systems/1/LogServices/SL/Entries/22",
+            "@odata.type": "#LogEntry.v1_11_0.LogEntry",
+            "Id": "22",
+            "Created": "2024-08-11T23:24:41Z",
+            "EntryType": "Oem",
+            "Message": "iLO Debug Certificate Detected",
+            "MessageArgs": [],
+            "MessageId": "10.12685",
+            "Name": "Security Log",
+            "Oem": {
+                "Hpe": {
+                    "@odata.context": "/redfish/v1/$metadata#HpeLogEntry.HpeLogEntry",
+                    "@odata.type": "#HpeLogEntry.v2_4_0.HpeLogEntry",
+                    "Categories": [
+                        "Security",
+                        "Firmware",
+                        "Configuration"
+                    ],
+                    "Class": 10,
+                    "ClassDescription": "UEFI",
+                    "Code": 12685,
+                    "Count": 1,
+                    "EventNumber": 5627,
+                    "RecommendedAction": "Ensure that the change was expected.  Remove Debug Certificate from iLO.",
+                    "Severity": "Informational",
+                    "Updated": "2024-08-11T23:24:41Z",
+                    "UserAction": "Not Applicable"
+                }
+            },
+            "OemRecordFormat": "Hpe-SL",
+            "Severity": "OK"
+        },
+        {
+            "@odata.context": "/redfish/v1/$metadata#LogEntry.LogEntry",
+            "@odata.id": "/redfish/v1/Systems/1/LogServices/SL/Entries/23",
+            "@odata.type": "#LogEntry.v1_11_0.LogEntry",
+            "Id": "23",
+            "Created": "2024-08-11T21:25:07Z",
+            "EntryType": "Oem",
+            "Message": "SPDM Device at location OCP 3.0 Slot 21 is authentic",
+            "MessageArgs": [],
+            "MessageId": "55.630",
+            "Name": "Security Log",
+            "Oem": {
+                "Hpe": {
+                    "@odata.context": "/redfish/v1/$metadata#HpeLogEntry.HpeLogEntry",
+                    "@odata.type": "#HpeLogEntry.v2_4_0.HpeLogEntry",
+                    "Categories": [
+                        "Security",
+                        "Hardware",
+                        "Firmware"
+                    ],
+                    "Class": 55,
+                    "ClassDescription": "Security Configuration",
+                    "Code": 630,
+                    "Count": 1,
+                    "EventNumber": 5628,
+                    "Severity": "Informational",
+                    "Updated": "2024-08-11T21:25:07Z",
+                    "UserAction": "Not Applicable"
+                }
+            },
+            "OemRecordFormat": "Hpe-SL",
+            "Severity": "OK"
+        },
+        {
+            "@odata.context": "/redfish/v1/$metadata#LogEntry.LogEntry",
+            "@odata.id": "/redfish/v1/Systems/1/LogServices/SL/Entries/24",
+            "@odata.type": "#LogEntry.v1_11_0.LogEntry",
+            "Id": "24",
+            "Created": "2024-08-11T21:25:07Z",
+            "EntryType": "Oem",
+            "Message": "SPDM device at location PCI-E Slot 3 could not be authenticated (reason SPDM GET_VERSION Unsupported)",
+            "MessageArgs": [],
+            "MessageId": "55.629",
+            "Name": "Security Log",
+            "Oem": {
+                "Hpe": {
+                    "@odata.context": "/redfish/v1/$metadata#HpeLogEntry.HpeLogEntry",
+                    "@odata.type": "#HpeLogEntry.v2_4_0.HpeLogEntry",
+                    "Categories": [
+                        "Security",
+                        "Hardware",
+                        "Firmware"
+                    ],
+                    "Class": 55,
+                    "ClassDescription": "Security Configuration",
+                    "Code": 629,
+                    "Count": 1,
+                    "EventNumber": 5629,
+                    "RecommendedAction": "1. Upgrade the FW of the adapter.\n2. Remove the un-authenticated adapter from the server.",
+                    "Severity": "Caution",
+                    "Updated": "2024-08-11T21:25:07Z",
+                    "UserAction": "None"
+                }
+            },
+            "OemRecordFormat": "Hpe-SL",
+            "Severity": "Warning"
+        },
+        {
+            "@odata.context": "/redfish/v1/$metadata#LogEntry.LogEntry",
+            "@odata.id": "/redfish/v1/Systems/1/LogServices/SL/Entries/25",
+            "@odata.type": "#LogEntry.v1_11_0.LogEntry",
+            "Id": "25",
+            "Created": "2024-08-11T21:25:09Z",
+            "EntryType": "Oem",
+            "Message": "SPDM device at location PCI-E Slot 3 could not be authenticated (reason SPDM GET_VERSION Unsupported)",
+            "MessageArgs": [],
+            "MessageId": "55.629",
+            "Name": "Security Log",
+            "Oem": {
+                "Hpe": {
+                    "@odata.context": "/redfish/v1/$metadata#HpeLogEntry.HpeLogEntry",
+                    "@odata.type": "#HpeLogEntry.v2_4_0.HpeLogEntry",
+                    "Categories": [
+                        "Security",
+                        "Hardware",
+                        "Firmware"
+                    ],
+                    "Class": 55,
+                    "ClassDescription": "Security Configuration",
+                    "Code": 629,
+                    "Count": 1,
+                    "EventNumber": 5630,
+                    "RecommendedAction": "1. Upgrade the FW of the adapter.\n2. Remove the un-authenticated adapter from the server.",
+                    "Severity": "Caution",
+                    "Updated": "2024-08-11T21:25:09Z",
+                    "UserAction": "None"
+                }
+            },
+            "OemRecordFormat": "Hpe-SL",
+            "Severity": "Warning"
+        },
+        {
+            "@odata.context": "/redfish/v1/$metadata#LogEntry.LogEntry",
+            "@odata.id": "/redfish/v1/Systems/1/LogServices/SL/Entries/26",
+            "@odata.type": "#LogEntry.v1_11_0.LogEntry",
+            "Id": "26",
+            "Created": "2024-08-11T23:26:23Z",
+            "EntryType": "Oem",
+            "Message": "SPDM Device at location OCP 3.0 Slot 21 is authentic",
+            "MessageArgs": [],
+            "MessageId": "55.630",
+            "Name": "Security Log",
+            "Oem": {
+                "Hpe": {
+                    "@odata.context": "/redfish/v1/$metadata#HpeLogEntry.HpeLogEntry",
+                    "@odata.type": "#HpeLogEntry.v2_4_0.HpeLogEntry",
+                    "Categories": [
+                        "Security",
+                        "Hardware",
+                        "Firmware"
+                    ],
+                    "Class": 55,
+                    "ClassDescription": "Security Configuration",
+                    "Code": 630,
+                    "Count": 1,
+                    "EventNumber": 5631,
+                    "Severity": "Informational",
+                    "Updated": "2024-08-11T23:26:23Z",
+                    "UserAction": "Not Applicable"
+                }
+            },
+            "OemRecordFormat": "Hpe-SL",
+            "Severity": "OK"
+        },
+        {
+            "@odata.context": "/redfish/v1/$metadata#LogEntry.LogEntry",
+            "@odata.id": "/redfish/v1/Systems/1/LogServices/SL/Entries/27",
+            "@odata.type": "#LogEntry.v1_11_0.LogEntry",
+            "Id": "27",
+            "Created": "2024-08-11T23:26:24Z",
+            "EntryType": "Oem",
+            "Message": "SPDM device at location PCI-E Slot 3 could not be authenticated (reason SPDM GET_VERSION Unsupported)",
+            "MessageArgs": [],
+            "MessageId": "55.629",
+            "Name": "Security Log",
+            "Oem": {
+                "Hpe": {
+                    "@odata.context": "/redfish/v1/$metadata#HpeLogEntry.HpeLogEntry",
+                    "@odata.type": "#HpeLogEntry.v2_4_0.HpeLogEntry",
+                    "Categories": [
+                        "Security",
+                        "Hardware",
+                        "Firmware"
+                    ],
+                    "Class": 55,
+                    "ClassDescription": "Security Configuration",
+                    "Code": 629,
+                    "Count": 1,
+                    "EventNumber": 5632,
+                    "RecommendedAction": "1. Upgrade the FW of the adapter.\n2. Remove the un-authenticated adapter from the server.",
+                    "Severity": "Caution",
+                    "Updated": "2024-08-11T23:26:24Z",
+                    "UserAction": "None"
+                }
+            },
+            "OemRecordFormat": "Hpe-SL",
+            "Severity": "Warning"
+        },
+        {
+            "@odata.context": "/redfish/v1/$metadata#LogEntry.LogEntry",
+            "@odata.id": "/redfish/v1/Systems/1/LogServices/SL/Entries/28",
+            "@odata.type": "#LogEntry.v1_11_0.LogEntry",
+            "Id": "28",
+            "Created": "2024-08-11T23:26:25Z",
+            "EntryType": "Oem",
+            "Message": "SPDM device at location PCI-E Slot 3 could not be authenticated (reason SPDM GET_VERSION Unsupported)",
+            "MessageArgs": [],
+            "MessageId": "55.629",
+            "Name": "Security Log",
+            "Oem": {
+                "Hpe": {
+                    "@odata.context": "/redfish/v1/$metadata#HpeLogEntry.HpeLogEntry",
+                    "@odata.type": "#HpeLogEntry.v2_4_0.HpeLogEntry",
+                    "Categories": [
+                        "Security",
+                        "Hardware",
+                        "Firmware"
+                    ],
+                    "Class": 55,
+                    "ClassDescription": "Security Configuration",
+                    "Code": 629,
+                    "Count": 1,
+                    "EventNumber": 5633,
+                    "RecommendedAction": "1. Upgrade the FW of the adapter.\n2. Remove the un-authenticated adapter from the server.",
+                    "Severity": "Caution",
+                    "Updated": "2024-08-11T23:26:25Z",
+                    "UserAction": "None"
+                }
+            },
+            "OemRecordFormat": "Hpe-SL",
+            "Severity": "Warning"
+        },
+        {
+            "@odata.context": "/redfish/v1/$metadata#LogEntry.LogEntry",
+            "@odata.id": "/redfish/v1/Systems/1/LogServices/SL/Entries/29",
+            "@odata.type": "#LogEntry.v1_11_0.LogEntry",
+            "Id": "29",
+            "Created": "2024-08-11T23:26:26Z",
+            "EntryType": "Oem",
+            "Message": "PCR Measurements Changed, Component Type BIOS PCR Index PCR2",
+            "MessageArgs": [],
+            "MessageId": "55.1607",
+            "Name": "Security Log",
+            "Oem": {
+                "Hpe": {
+                    "@odata.context": "/redfish/v1/$metadata#HpeLogEntry.HpeLogEntry",
+                    "@odata.type": "#HpeLogEntry.v2_4_0.HpeLogEntry",
+                    "Categories": [
+                        "Security",
+                        "Firmware",
+                        "Maintenance"
+                    ],
+                    "Class": 55,
+                    "ClassDescription": "Security Configuration",
+                    "Code": 1607,
+                    "Count": 1,
+                    "EventNumber": 5634,
+                    "Severity": "Caution",
+                    "Updated": "2024-08-11T23:26:26Z",
+                    "UserAction": "None"
+                }
+            },
+            "OemRecordFormat": "Hpe-SL",
+            "Severity": "Warning"
+        },
+        {
+            "@odata.context": "/redfish/v1/$metadata#LogEntry.LogEntry",
+            "@odata.id": "/redfish/v1/Systems/1/LogServices/SL/Entries/30",
+            "@odata.type": "#LogEntry.v1_11_0.LogEntry",
+            "Id": "30",
+            "Created": "2024-08-11T23:26:26Z",
+            "EntryType": "Oem",
+            "Message": "PCR Measurements Changed, Component Type BIOS PCR Index PCR6",
+            "MessageArgs": [],
+            "MessageId": "55.1607",
+            "Name": "Security Log",
+            "Oem": {
+                "Hpe": {
+                    "@odata.context": "/redfish/v1/$metadata#HpeLogEntry.HpeLogEntry",
+                    "@odata.type": "#HpeLogEntry.v2_4_0.HpeLogEntry",
+                    "Categories": [
+                        "Security",
+                        "Firmware",
+                        "Maintenance"
+                    ],
+                    "Class": 55,
+                    "ClassDescription": "Security Configuration",
+                    "Code": 1607,
+                    "Count": 1,
+                    "EventNumber": 5635,
+                    "Severity": "Caution",
+                    "Updated": "2024-08-11T23:26:26Z",
+                    "UserAction": "None"
+                }
+            },
+            "OemRecordFormat": "Hpe-SL",
+            "Severity": "Warning"
+        }
+    ],
+    "Members@odata.count": 30
+}

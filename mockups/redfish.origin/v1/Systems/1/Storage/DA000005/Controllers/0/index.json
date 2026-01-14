@@ -1,0 +1,26 @@
+{
+    "@odata.context": "/redfish/v1/$metadata#StorageController.StorageController",
+    "@odata.etag": "W/\"10FC52E5\"",
+    "@odata.id": "/redfish/v1/Systems/1/Storage/DA000005/Controllers/0",
+    "@odata.type": "#StorageController.v1_0_0.StorageController",
+    "Id": "0",
+    "Description": "SATA Storage Controller",
+    "FirmwareVersion": null,
+    "Location": {
+        "PartLocation": {
+            "ServiceLabel": "System Board"
+        }
+    },
+    "Manufacturer": "",
+    "Model": "Embedded SATA Controller #1",
+    "Name": "SATA Storage Controller",
+    "PartNumber": "",
+    "SerialNumber": "",
+    "Status": {
+        "Health": null,
+        "State": null
+    },
+    "SupportedDeviceProtocols": [
+        "SATA"
+    ]
+}

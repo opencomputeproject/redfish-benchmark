@@ -1,0 +1,14 @@
+{
+    "@odata.context": "/redfish/v1/$metadata#SwitchCollection.SwitchCollection",
+    "@odata.etag": "W/\"AA6D42B0\"",
+    "@odata.id": "/redfish/v1/Fabrics/3/Switches",
+    "@odata.type": "#SwitchCollection.SwitchCollection",
+    "Description": "Switch Collection View",
+    "Name": "Switch Collection",
+    "Members": [
+        {
+            "@odata.id": "/redfish/v1/Fabrics/3/Switches/0"
+        }
+    ],
+    "Members@odata.count": 1
+}

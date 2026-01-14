@@ -1,0 +1,24 @@
+{
+    "@odata.context": "/redfish/v1/$metadata#LogEntry.LogEntry",
+    "@odata.etag": "W/\"18AEFDF9\"",
+    "@odata.id": "/redfish/v1/Systems/1/LogServices/Event/Entries/33",
+    "@odata.type": "#LogEntry.v1_11_0.LogEntry",
+    "Id": "33",
+    "Created": "2024-08-07T02:47:35Z",
+    "EntryType": "Oem",
+    "EventId": "a8dba721-32e4-333d-d631-1999c88d1130",
+    "EventTimestamp": "2024-08-07T02:47:35Z",
+    "Links": {
+        "OriginOfCondition": {
+            "@odata.id": "/redfish/v1/Managers/1/SecurityService/"
+        }
+    },
+    "MessageArgs": [
+        "PCI-E Slot 3",
+        "SPDM GET_VERSION Unsupported"
+    ],
+    "MessageId": "iLOEvents.6.7.SPDMAuthFailure",
+    "Name": "Event",
+    "OemRecordFormat": "Hpe-Event",
+    "Severity": "Warning"
+}

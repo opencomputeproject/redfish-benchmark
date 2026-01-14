@@ -1,0 +1,11 @@
+{
+    "@odata.context": "/redfish/v1/$metadata#ThermalSubsystem.ThermalSubsystem",
+    "@odata.etag": "W/\"DA6B8055\"",
+    "@odata.id": "/redfish/v1/Chassis/1/ThermalSubsystem",
+    "@odata.type": "#ThermalSubsystem.v1_3_1.ThermalSubsystem",
+    "Id": "ThermalSubsystem",
+    "Name": "ThermalSubsystem",
+    "ThermalMetrics": {
+        "@odata.id": "/redfish/v1/Chassis/1/ThermalSubsystem/ThermalMetrics"
+    }
+}

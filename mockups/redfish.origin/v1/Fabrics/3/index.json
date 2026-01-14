@@ -1,0 +1,12 @@
+{
+    "@odata.context": "/redfish/v1/$metadata#Fabric.Fabric",
+    "@odata.etag": "W/\"E9168E33\"",
+    "@odata.id": "/redfish/v1/Fabrics/3",
+    "@odata.type": "#Fabric.v1_3_0.Fabric",
+    "Id": "3",
+    "FabricType": "MultiProtocol",
+    "Name": "4 LFF 12G x1SAS UBM2 LP BP",
+    "Switches": {
+        "@odata.id": "/redfish/v1/Fabrics/3/Switches"
+    }
+}

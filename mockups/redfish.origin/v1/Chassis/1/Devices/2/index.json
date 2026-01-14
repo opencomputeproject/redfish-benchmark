@@ -1,0 +1,25 @@
+{
+    "@odata.context": "/redfish/v1/$metadata#HpeServerDevice.HpeServerDevice",
+    "@odata.etag": "W/\"42EFBDBE\"",
+    "@odata.id": "/redfish/v1/Chassis/1/Devices/2",
+    "@odata.type": "#HpeServerDevice.v2_1_0.HpeServerDevice",
+    "Id": "2",
+    "ComponentIntegrityStatus": "Unsupported",
+    "DeviceType": "Unknown",
+    "FirmwareVersion": {
+        "Current": {
+            "VersionString": "N/A"
+        }
+    },
+    "Location": "OCP 3.0 Slot 22",
+    "Manufacturer": "Broadcom",
+    "Name": "10/25Gb 2-port SFP28 BCM57414 OCP3 Adapter",
+    "PartNumber": "BCM957414N4140C",
+    "ProductPartNumber": "BCM957414N4140C",
+    "ProductVersion": "216.0.333.11",
+    "SerialNumber": "VNM2350354",
+    "Status": {
+        "Health": "Warning",
+        "State": "Absent"
+    }
+}
