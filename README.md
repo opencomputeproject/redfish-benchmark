@@ -2,6 +2,9 @@
 
 A comprehensive benchmarking tool for measuring and comparing the performance characteristics of HTTP/1.1, HTTP/2, and gRPC protocols when serving Redfish management API resources. This project provides both client and server implementations with integrated OpenTelemetry observability for detailed performance analysis and metrics collection.
 
+## Acknowledgements
+This code was developed at HPE by Bailey Hollis during his internship.
+
 ## Features
 
 ### Benchmarking Capabilities
